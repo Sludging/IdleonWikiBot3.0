@@ -1007,6 +1007,14 @@
         "bonus": 15,
         "order": 35
     },
+    "SpelunkingCard6": {
+        "cardID": "F51",
+        "category": "Hard Resources",
+        "perTier": 4e+06,
+        "effect": "+{% Spelunking EXP",
+        "bonus": 30,
+        "order": 36
+    },
     "mushP": {
         "cardID": "G1",
         "category": "Hyperion Nebula",
@@ -1547,8 +1555,8 @@
         "cardID": "J22",
         "category": "Shimmerfin Deep",
         "perTier": 3e+07,
-        "effect": "+{% Drop Rate Multi",
-        "bonus": 1,
+        "effect": "+{% Lumi Hourly Gains (Passive)",
+        "bonus": 5,
         "order": 22
     },
     "w7b11": {

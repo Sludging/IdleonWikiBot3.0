@@ -207,21 +207,21 @@
         "barType": -1
     },
     {
-        "effect": "+{% Trapping Critters",
+        "effect": "}x Trapping Critters",
         "x1": 30,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Critters",
+        "lvlUpText": "}x Critters",
         "barType": -1
     },
     {
-        "effect": "+{% Worship Souls",
+        "effect": "}x Worship Souls",
         "x1": 30,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Souls",
+        "lvlUpText": "}x Souls",
         "barType": -1
     },
     {
@@ -252,12 +252,12 @@
         "barType": -1
     },
     {
-        "effect": "+{% Cook SPD multi",
+        "effect": "}x Cooking Speed",
         "x1": 40,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% SPD",
+        "lvlUpText": "}x Cook SPD",
         "barType": -1
     },
     {
@@ -342,12 +342,12 @@
         "barType": -1
     },
     {
-        "effect": "+{% Villager XP multi",
+        "effect": "}x Villager XP multi",
         "x1": 40,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% XP multi",
+        "lvlUpText": "}x XP multi",
         "barType": -1
     },
     {
@@ -387,12 +387,12 @@
         "barType": -1
     },
     {
-        "effect": "+{% Sigil Speed",
+        "effect": "}x Sigil EXP gains",
         "x1": 1,
         "x2": 0,
         "func": "add",
         "type": "%",
-        "lvlUpText": "+{% Speed",
+        "lvlUpText": "}x Sigil EXP",
         "barType": -1
     },
     {
@@ -432,21 +432,21 @@
         "barType": -1
     },
     {
-        "effect": "+{% Medallion Chance",
+        "effect": "}x Medallion Chance",
         "x1": 0.5,
         "x2": 0,
         "func": "add",
         "type": "%",
-        "lvlUpText": "+{% Chance",
+        "lvlUpText": "}x Chance",
         "barType": -1
     },
     {
-        "effect": "+{% Breedability Rate",
+        "effect": "}x Breedability Rate",
         "x1": 100,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Breed Rate",
+        "lvlUpText": "}x Breed Rate",
         "barType": -1
     },
     {
@@ -477,12 +477,12 @@
         "barType": 29
     },
     {
-        "effect": "+{% Summon XP multi",
+        "effect": "}x Summon XP multi",
         "x1": 100,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% XP multi",
+        "lvlUpText": "}x XP multi",
         "barType": 23
     },
     {
@@ -495,12 +495,12 @@
         "barType": 21
     },
     {
-        "effect": "+{% Spelunking Amber",
+        "effect": "}x Spelunking Amber",
         "x1": 50,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Amber",
+        "lvlUpText": "}x Amber",
         "barType": 28
     },
     {
@@ -558,21 +558,21 @@
         "barType": 22
     },
     {
-        "effect": "+{% Minehead Currency",
+        "effect": "}x Minehead Currency",
         "x1": 25,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Currency",
+        "lvlUpText": "}x Currency",
         "barType": 9
     },
     {
-        "effect": "+{% Research XP",
+        "effect": "}x Research XP",
         "x1": 20,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% XP",
+        "lvlUpText": "}x XP",
         "barType": 37
     },
     {
@@ -603,21 +603,21 @@
         "barType": 31
     },
     {
-        "effect": "+{% Sushi Bucks",
+        "effect": "}x Sushi Bucks",
         "x1": 25,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Bucks",
+        "lvlUpText": "}x Bucks",
         "barType": 35
     },
     {
-        "effect": "+{% Fountain Speed",
+        "effect": "}x Fountain Speed",
         "x1": 30,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Fill Spd",
+        "lvlUpText": "}x Fill Spd",
         "barType": 35
     },
     {
@@ -648,12 +648,75 @@
         "barType": 35
     },
     {
-        "effect": "+{% Jelly Bloodcells",
+        "effect": "}x Jelly Bloodcells",
         "x1": 5,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% Bloodcells",
+        "lvlUpText": "}x Bloodcells",
+        "barType": 42
+    },
+    {
+        "effect": "}x hourly Lumi Gain",
+        "x1": 40,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "}x Lumi Gains",
+        "barType": 49
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
+        "barType": 42
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
+        "barType": 42
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
+        "barType": 42
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
+        "barType": 42
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
+        "barType": 42
+    },
+    {
+        "effect": "+{% who knows",
+        "x1": 5,
+        "x2": 100,
+        "func": "decay",
+        "type": "%",
+        "lvlUpText": "+{% who knows",
         "barType": 42
     }
 ]

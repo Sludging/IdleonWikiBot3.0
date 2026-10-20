@@ -144,6 +144,12 @@ from repositories.misc.world7.BubbaMegafleshRepo import BubbaMegafleshRepo
 from repositories.misc.world7.ClamworksBonusRepo import ClamworksBonusRepo
 from repositories.misc.world7.CoralReefUpgradeRepo import CoralReefUpgradeRepo
 from repositories.misc.world7.DancingCoralBonusRepo import DancingCoralBonusRepo
+from repositories.misc.world7.MenagerieMissionRepo import MenagerieMissionRepo
+from repositories.misc.world7.MenagerieUnlockRepo import MenagerieUnlockRepo
+from repositories.misc.world7.MenagerieBonusRepo import MenagerieBonusRepo
+from repositories.misc.world7.MenagerieJellyfishRepo import MenagerieJellyfishRepo
+from repositories.misc.world7.CoralKidUpgradeRepo import CoralKidUpgradeRepo
+from repositories.misc.world7.CoralReefFishRepo import CoralReefFishRepo
 from repositories.misc.world7.TomeEpilogueBonusRepo import TomeEpilogueBonusRepo
 from repositories.misc.world7.VoteBonusRepo import VoteBonusRepo
 from repositories.misc.world7.MeritocratyBonusRepo import MeritocratyBonusRepo
@@ -178,6 +184,8 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             OrbletMarketBonusRepo,
             LegendTalentsRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo,
             CoralReefUpgradeRepo, DancingCoralBonusRepo, TomeEpilogueBonusRepo, VoteBonusRepo, MeritocratyBonusRepo,
+            MenagerieMissionRepo, MenagerieUnlockRepo, MenagerieBonusRepo, CoralKidUpgradeRepo, CoralReefFishRepo,
+            MenagerieJellyfishRepo,
             EventShopBonusRepo, HoleJarRepo, HoleJarBonusRepo, OrionUpgradeRepo, PoppyUpgradeRepo,
             OrionMegafeatherRepo, PoppyMegafishRepo
             ]

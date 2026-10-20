@@ -5060,12 +5060,14 @@
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
             {"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"},
             {"wikiName": "[[Decaying Crevasse]]", "txtName": "Decaying Crevasse"},
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
             {"wikiName": "[[DropTable1]]", "txtName": "DropTable1"},
             {"wikiName": "[[DropTable2]]", "txtName": "DropTable2"},
             {"wikiName": "[[DropTable3]]", "txtName": "DropTable3"},
@@ -5351,7 +5353,8 @@
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -9656,6 +9659,13 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "Coral6": {
+        "sources": [
+            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "w7B11": {
         "sources": [
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"}
@@ -11887,7 +11897,8 @@
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -12059,6 +12070,13 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "CardsF51": {
+        "sources": [
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "Spelunking0": {
         "sources": [
             {"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"}
@@ -12097,6 +12115,13 @@
     "Spelunking5": {
         "sources": [
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Spelunking6": {
+        "sources": [
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -17073,7 +17098,8 @@
             {
                 "wikiName": "[[Toobus Goobus#RESEARCH STUDIES|RESEARCH STUDIES]]",
                 "txtName": "Toobus Goobus: RESEARCH STUDIES"
-            }
+            },
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -17532,33 +17558,42 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "EquipmentPendant33": {
+    "EquipmentNametag13": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
-    "EquipmentHats122": {
+    "EquipmentHats35": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
-    "EquipmentKeychain11": {
+    "EquipmentRings31": {
         "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-            {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
-            {
-                "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
-                "txtName": "Dungeons: Flurbo Shop"
-            }
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
-    "GemP35": {
+    "EquipmentRings32": {
+        "sources": [
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentRings34": {
+        "sources": [
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentRings37": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
@@ -18326,6 +18361,17 @@
         "questAss": []
     },
     "EquipmentKeychain10": {
+        "sources": [
+            {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
+            {
+                "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
+                "txtName": "Dungeons: Flurbo Shop"
+            }
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentKeychain11": {
         "sources": [
             {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
             {

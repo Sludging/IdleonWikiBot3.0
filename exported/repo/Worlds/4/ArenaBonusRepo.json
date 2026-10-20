@@ -14,5 +14,21 @@
     "12": {"desc": "Unlocks 6Th Mob Battle Slot"},
     "13": {"desc": "+20% Line Width For All Players"},
     "14": {"desc": "2X Monster Cash"},
-    "15": {"desc": "1.40X Total Damage"}
+    "15": {"desc": "1.40X Total Damage"},
+    "16": {"desc": "1.25X Grey Dna From Trashing"},
+    "17": {"desc": "5X Orion Feather Gains"},
+    "18": {"desc": "+25% Research Exp Gains"},
+    "19": {"desc": "1.30X Total Spelunking Pow"},
+    "20": {"desc": "+10% Hourly Lumi Gains"},
+    "21": {"desc": "10X Cooking Speed"},
+    "22": {"desc": "1.25X Grey Dna From Trashing"},
+    "23": {"desc": "4X Poppy Fish Gains"},
+    "24": {"desc": "1.50X Total Spelunking Pow"},
+    "25": {"desc": "35% Research Exp Gains"},
+    "26": {"desc": "3X Bubba Meat Gains"},
+    "27": {"desc": "1.25X Grey Dna From Trashing"},
+    "28": {"desc": "20X Cooking Speed"},
+    "29": {"desc": "1.25X Grey Dna From Trashing"},
+    "30": {"desc": "+25% Hourly Lumi Gains"},
+    "31": {"desc": "1.20X Class Exp"}
 }

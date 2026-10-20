@@ -245,6 +245,8 @@ class IdleonReader:
 		self.codeReader.addSection("RG_KillReq = function ()", "RG_KillReq")
 		self.codeReader.addSection("OrbletMarket = function ()", "OrbletMarket", "}),")
 		self.codeReader.addSection("MineheadUPG = function ()", "MineheadUpgrades")
+		# Upgrade schedules are embedded in Minehead's UI description logic.
+		self.codeReader.addSection('"RESEARCH_LV_"', "MineheadUpgradeDescriptions", '"Numbahs" ==')
 		# Research
 		self.codeReader.addSection("JellyUPG = function ()", "JellyOperatorUpgrades")
 		self.codeReader.addSection("_customBlock_IsXYmouseWithinBounds(0, 133, 47, 442)", "JellyCellNames", '"MainAtkCD",')
@@ -270,6 +272,11 @@ class IdleonReader:
 		self.codeReader.addSection('"Button_BonusPerTime"', "ButtonBonuses", ";")
 		self.codeReader.addSection("ButtonTasks = function ()", "ButtonTasks")
 		self.codeReader.addSection("Research = function ()", "Research")
+		self.codeReader.addSection('"CostExponent" ==', "MenagerieBonusCostExponent", ";")
+		# Menagerie side jellyfish
+		self.codeReader.addSection('"SideJellyUnlocked" ==', "JellyfishUnlocks", ";")
+		self.codeReader.addSection('"ConstBuildBONUSES" ==', "JellyfishConstructionBonuses", ";")
+		self.codeReader.addSection('"Jelliefish" == this.actor.getAnimation() && 0 != this._PersonalNUM', "JellyfishActions", '"Jelliefish" !=')
 		self.codeReader.addSection('"StatueUpgOdds"', "RoyalStatueUnlockOdds", ";")
 		self.codeReader.addSection('"Statue_Cost" == e) return', "RoyalStatueAttemptCost", ";")
 

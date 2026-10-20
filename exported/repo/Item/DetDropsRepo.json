@@ -57,6 +57,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0},
             {"source": "OakTree", "quantity": 1, "chance": 0},
             {"source": "BirchTree", "quantity": 1, "chance": 0},
@@ -120,6 +121,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0},
             {"source": "OakTree", "quantity": 1, "chance": 0},
             {"source": "BirchTree", "quantity": 1, "chance": 0},
@@ -855,12 +857,14 @@
             {"source": "Spelunking3", "quantity": 0, "chance": 0},
             {"source": "Spelunking4", "quantity": 0, "chance": 0},
             {"source": "Spelunking5", "quantity": 0, "chance": 0},
+            {"source": "Spelunking6", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard0", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard1", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard2", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard3", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard4", "quantity": 0, "chance": 0},
-            {"source": "SpelunkingCard5", "quantity": 0, "chance": 0}
+            {"source": "SpelunkingCard5", "quantity": 0, "chance": 0},
+            {"source": "SpelunkingCard6", "quantity": 0, "chance": 0}
         ]
     },
     "SmithingRecipes1": {
@@ -1203,6 +1207,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.003},
             {"source": "OakTree", "quantity": 1, "chance": 4.8e-05},
             {"source": "BirchTree", "quantity": 1, "chance": 5.1e-05},
@@ -1409,6 +1414,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "ChestA1", "quantity": 1, "chance": 0.09}
         ]
     },
@@ -1437,6 +1443,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.015},
             {"source": "OakTree", "quantity": 1, "chance": 0.00024},
             {"source": "BirchTree", "quantity": 1, "chance": 0.000255},
@@ -1476,7 +1483,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "FoodPotGr1": {
@@ -1503,7 +1511,8 @@
             {"source": "Spelunking2", "quantity": 5, "chance": 0},
             {"source": "Spelunking3", "quantity": 5, "chance": 0},
             {"source": "Spelunking4", "quantity": 5, "chance": 0},
-            {"source": "Spelunking5", "quantity": 5, "chance": 0}
+            {"source": "Spelunking5", "quantity": 5, "chance": 0},
+            {"source": "Spelunking6", "quantity": 5, "chance": 0}
         ]
     },
     "StampA13": {
@@ -1530,7 +1539,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "ObolBronze3": {
@@ -1557,7 +1567,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "Leaf1": {
@@ -1681,6 +1692,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9e-07},
             {"source": "OakTree", "quantity": 1, "chance": 1.44e-08},
             {"source": "BirchTree", "quantity": 1, "chance": 1.53e-08},
@@ -1933,6 +1945,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.00021},
             {"source": "OakTree", "quantity": 1, "chance": 3.36e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 3.57e-06},
@@ -2185,6 +2198,7 @@
             {"source": "Spelunking3", "quantity": 3623100, "chance": 0},
             {"source": "Spelunking4", "quantity": 3623100, "chance": 0},
             {"source": "Spelunking5", "quantity": 3623100, "chance": 0},
+            {"source": "Spelunking6", "quantity": 3623100, "chance": 0},
             {"source": "Crystal0", "quantity": 3623100, "chance": 0.0003},
             {"source": "OakTree", "quantity": 3623100, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 3623100, "chance": 5.1e-06},
@@ -2248,6 +2262,7 @@
             {"source": "Spelunking3", "quantity": 362450, "chance": 0},
             {"source": "Spelunking4", "quantity": 362450, "chance": 0},
             {"source": "Spelunking5", "quantity": 362450, "chance": 0},
+            {"source": "Spelunking6", "quantity": 362450, "chance": 0},
             {"source": "Crystal0", "quantity": 362450, "chance": 0.0003},
             {"source": "OakTree", "quantity": 362450, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 362450, "chance": 5.1e-06},
@@ -2324,6 +2339,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.0003},
             {"source": "OakTree", "quantity": 1, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 5.1e-06},
@@ -2542,6 +2558,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.0015},
             {"source": "OakTree", "quantity": 1, "chance": 2.4e-05},
             {"source": "BirchTree", "quantity": 1, "chance": 2.55e-05},
@@ -2610,6 +2627,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.45e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.512e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.6065e-06},
@@ -2677,6 +2695,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.765e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.5624e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.66005e-06},
@@ -2744,6 +2763,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.135e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.4616e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.55295e-06},
@@ -2811,6 +2831,7 @@
             {"source": "Spelunking3", "quantity": 2, "chance": 0},
             {"source": "Spelunking4", "quantity": 2, "chance": 0},
             {"source": "Spelunking5", "quantity": 2, "chance": 0},
+            {"source": "Spelunking6", "quantity": 2, "chance": 0},
             {"source": "Crystal0", "quantity": 2, "chance": 0.00255},
             {"source": "OakTree", "quantity": 2, "chance": 4.08e-05},
             {"source": "BirchTree", "quantity": 2, "chance": 4.335e-05},
@@ -5400,7 +5421,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "DropTable5": {
@@ -7222,13 +7244,16 @@
         {"source": "w7b9", "quantity": 1, "chance": 1.5e-07}
     ]},
     "Coral5": {"sources": [
-        {"source": "w7b9", "quantity": 1, "chance": 2e-09}
+        {"source": "w7b9", "quantity": 1, "chance": 1e-08}
     ]},
     "w7B10": {"sources": [
-        {"source": "w7b10", "quantity": 1, "chance": 0.0001}
+        {"source": "w7b10", "quantity": 1, "chance": 1e-08}
     ]},
     "CardsJ22": {"sources": [
         {"source": "w7b10", "quantity": 1, "chance": 1e-07}
+    ]},
+    "Coral6": {"sources": [
+        {"source": "w7b10", "quantity": 1, "chance": 4e-09}
     ]},
     "w7B11": {"sources": [
         {"source": "w7b11", "quantity": 1, "chance": 0.001}
@@ -7982,7 +8007,8 @@
             {"source": "SpelunkingCard2", "quantity": 1, "chance": 0},
             {"source": "SpelunkingCard3", "quantity": 1, "chance": 0},
             {"source": "SpelunkingCard4", "quantity": 1, "chance": 0},
-            {"source": "SpelunkingCard5", "quantity": 1, "chance": 0}
+            {"source": "SpelunkingCard5", "quantity": 1, "chance": 0},
+            {"source": "SpelunkingCard6", "quantity": 1, "chance": 0}
         ]
     },
     "CardsD9": {
@@ -8074,6 +8100,9 @@
     "CardsF50": {"sources": [
         {"source": "Spelunking5", "quantity": 1, "chance": 3e-07}
     ]},
+    "CardsF51": {"sources": [
+        {"source": "Spelunking6", "quantity": 1, "chance": 2e-07}
+    ]},
     "Spelunking0": {"sources": [
         {"source": "SpelunkingCard0", "quantity": 1, "chance": 1}
     ]},
@@ -8091,5 +8120,8 @@
     ]},
     "Spelunking5": {"sources": [
         {"source": "SpelunkingCard5", "quantity": 1, "chance": 1}
+    ]},
+    "Spelunking6": {"sources": [
+        {"source": "SpelunkingCard6", "quantity": 1, "chance": 1}
     ]}
 }

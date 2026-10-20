@@ -14,7 +14,9 @@
         "omnipotentBonus": "All shrines level up +400% faster!",
         "omnipotentBonusQty": 400,
         "transcendentBonus": "All shrines level up +500% faster!",
-        "transcendentBonusQty": 500
+        "transcendentBonusQty": 500,
+        "verisimilitudeBonus": "All shrines level up +750% faster!",
+        "verisimilitudeBonusQty": 750
     },
     "Maneki Kat": {
         "name": "Maneki Kat",
@@ -31,7 +33,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Ruble Cuble": {
         "name": "Ruble Cuble",
@@ -48,7 +52,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Fauxory Tusk": {
         "name": "Fauxory Tusk",
@@ -65,7 +71,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Gold Relic": {
         "name": "Gold Relic",
@@ -82,7 +90,9 @@
         "omnipotentBonus": "Samples grow by 6% for 120 days instead!",
         "omnipotentBonusQty": 4,
         "transcendentBonus": "Samples grow by 7% for 140 days instead!",
-        "transcendentBonusQty": 5
+        "transcendentBonusQty": 5,
+        "verisimilitudeBonus": "Samples grow by 10% for 160 days instead!",
+        "verisimilitudeBonusQty": 8
     },
     "Genie Lamp": {
         "name": "Genie Lamp",
@@ -99,7 +109,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Silver Ankh": {
         "name": "Silver Ankh",
@@ -116,7 +128,9 @@
         "omnipotentBonus": "90% chance for +1 box when completing post office orders!",
         "omnipotentBonusQty": 90,
         "transcendentBonus": "95% chance for +1 box when completing post office orders!",
-        "transcendentBonusQty": 95
+        "transcendentBonusQty": 95,
+        "verisimilitudeBonus": "99% chance for +1 box when completing post office orders!",
+        "verisimilitudeBonusQty": 99
     },
     "Emerald Relic": {
         "name": "Emerald Relic",
@@ -133,7 +147,9 @@
         "omnipotentBonus": "Get 2.50x more gold bars from converting!",
         "omnipotentBonusQty": 170,
         "transcendentBonus": "Get 3.20x more gold bars from converting!",
-        "transcendentBonusQty": 240
+        "transcendentBonusQty": 240,
+        "verisimilitudeBonus": "Get 5.00x more gold bars from converting!",
+        "verisimilitudeBonusQty": 420
     },
     "Fun Hippoete": {
         "name": "Fun Hippoete",
@@ -150,7 +166,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Arrowhead": {
         "name": "Arrowhead",
@@ -167,7 +185,9 @@
         "omnipotentBonus": "1.90x higher chance to get rare chests!",
         "omnipotentBonusQty": 90,
         "transcendentBonus": "2.10x higher chance to get rare chests!",
-        "transcendentBonusQty": 110
+        "transcendentBonusQty": 110,
+        "verisimilitudeBonus": "2.50x higher chance to get rare chests!",
+        "verisimilitudeBonusQty": 150
     },
     "10 AD Tablet": {
         "name": "10 AD Tablet",
@@ -184,7 +204,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Ashen Urn": {
         "name": "Ashen Urn",
@@ -201,7 +223,9 @@
         "omnipotentBonus": "Applies up to character level 1000 instead!",
         "omnipotentBonusQty": 800,
         "transcendentBonus": "Applies up to character level 1200 instead!",
-        "transcendentBonusQty": 1000
+        "transcendentBonusQty": 1000,
+        "verisimilitudeBonus": "Applies up to character level 1600 instead!",
+        "verisimilitudeBonusQty": 1400
     },
     "Amberite": {
         "name": "Amberite",
@@ -218,7 +242,9 @@
         "omnipotentBonus": "Affects +4 additional bubbles per day!",
         "omnipotentBonusQty": 4,
         "transcendentBonus": "Affects +5 additional bubbles per day!",
-        "transcendentBonusQty": 5
+        "transcendentBonusQty": 5,
+        "verisimilitudeBonus": "Affects +6 additional bubbles per day!",
+        "verisimilitudeBonusQty": 6
     },
     "Triagulon": {
         "name": "Triagulon",
@@ -235,7 +261,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Billcye Tri": {
         "name": "Billcye Tri",
@@ -252,7 +280,9 @@
         "omnipotentBonus": "90% chance for +1 box when completing post office orders!",
         "omnipotentBonusQty": 90,
         "transcendentBonus": "95% chance for +1 box when completing post office orders!",
-        "transcendentBonusQty": 95
+        "transcendentBonusQty": 95,
+        "verisimilitudeBonus": "99% chance for +1 box when completing post office orders!",
+        "verisimilitudeBonusQty": 99
     },
     "Frost Relic": {
         "name": "Frost Relic",
@@ -269,7 +299,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Chilled Yarn": {
         "name": "Chilled Yarn",
@@ -286,7 +318,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Causticolumn": {
         "name": "Causticolumn",
@@ -303,7 +337,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Jade Rock": {
         "name": "Jade Rock",
@@ -320,7 +356,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Dreamcatcher": {
         "name": "Dreamcatcher",
@@ -337,7 +375,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Gummy Orb": {
         "name": "Gummy Orb",
@@ -354,7 +394,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Fury Relic": {
         "name": "Fury Relic",
@@ -371,7 +413,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Cloud Urn": {
         "name": "Cloud Urn",
@@ -388,7 +432,9 @@
         "omnipotentBonus": "95% chance for +1 box when completing post office orders!",
         "omnipotentBonusQty": 95,
         "transcendentBonus": "97% chance for +1 box when completing post office orders!",
-        "transcendentBonusQty": 97
+        "transcendentBonusQty": 97,
+        "verisimilitudeBonus": "99% chance for +1 box when completing post office orders!",
+        "verisimilitudeBonusQty": 99
     },
     "Weatherbook": {
         "name": "Weatherbook",
@@ -405,7 +451,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Giants Eye": {
         "name": "Giants Eye",
@@ -422,7 +470,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Crystal Steak": {
         "name": "Crystal Steak",
@@ -439,7 +489,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Trilobite Rock": {
         "name": "Trilobite Rock",
@@ -456,7 +508,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Opera Mask": {
         "name": "Opera Mask",
@@ -473,7 +527,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Socrates": {
         "name": "Socrates",
@@ -490,7 +546,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "The True Lantern": {
         "name": "The True Lantern",
@@ -507,7 +565,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "The Onyx Lantern": {
         "name": "The Onyx Lantern",
@@ -524,7 +584,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "The Shim Lantern": {
         "name": "The Shim Lantern",
@@ -541,7 +603,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "The Winz Lantern": {
         "name": "The Winz Lantern",
@@ -558,7 +622,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Deathskull": {
         "name": "Deathskull",
@@ -575,7 +641,9 @@
         "omnipotentBonus": "The artifact also gives +2 Grades to a Gallery Slot!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact also gives +3 Grades to a Gallery Slot!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact also gives +3 Grades to a 2nd Gallery Slot!",
+        "verisimilitudeBonusQty": 1
     },
     "Obsidian": {
         "name": "Obsidian",
@@ -592,7 +660,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Pointagon": {
         "name": "Pointagon",
@@ -609,7 +679,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Ender Pearl": {
         "name": "Ender Pearl",
@@ -626,7 +698,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Fang of the Gods": {
         "name": "Fang of the Gods",
@@ -643,7 +717,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Nomenclature": {
         "name": "Nomenclature",
@@ -660,7 +736,9 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
     "Me First Dollar": {
         "name": "Me First Dollar",
@@ -677,14 +755,16 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     },
-    "Enigma Fragment": {
-        "name": "Enigma Fragment",
+    "Bloodclot": {
+        "name": "Bloodclot",
         "baseBonus": 10,
         "baseFindChance": 1500000000,
-        "qtyBonus": 25,
-        "bonus": "The Maw has its secrets to keep... this is one of them...",
+        "qtyBonus": 10,
+        "bonus": "All damage dealt during Jelly Operations is 1.10x bigger",
         "ancientBonus": "The artifact's main bonus is doubled!",
         "ancientBonusQty": 1,
         "eldritchBonus": "The artifact's main bonus is tripled!",
@@ -694,6 +774,8 @@
         "omnipotentBonus": "The artifact's main bonus is quintupled!",
         "omnipotentBonusQty": 1,
         "transcendentBonus": "The artifact's main bonus is sixtupled!",
-        "transcendentBonusQty": 1
+        "transcendentBonusQty": 1,
+        "verisimilitudeBonus": "The artifact's main bonus is seventupled!",
+        "verisimilitudeBonusQty": 1
     }
 }

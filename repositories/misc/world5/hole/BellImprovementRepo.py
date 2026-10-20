@@ -23,6 +23,7 @@ class BellImprovementRepo(Repository[BellImprovement]):
 		# Get bell improvement data from holesInfo array
 		baseValues = data[HoleOrder.BellImprovementCosts.value]
 		bonuses = data[HoleOrder.BellImprovementCharges.value]
+		quantityCoefficients = data[HoleOrder.BellImprovementQuantityCoefficients.value]
 		
 		# Define the 6 resources required for improvements
 		resources = [
@@ -40,8 +41,9 @@ class BellImprovementRepo(Repository[BellImprovement]):
 				index=i,
 				baseValue=baseValues[i] if i < len(baseValues) else "0",
 				bonus=replaceUnderscores(bonuses[i]) if i < len(bonuses) else "",
-				resource=resources[i]
+				resource=resources[i],
+				quantityCoefficient=quantityCoefficients[i]
 			)
 			cls.addList(bellImprovement)
-			cls.add(bellImprovement.index, bellImprovement)
+			cls.add(str(bellImprovement.index), bellImprovement)
 		

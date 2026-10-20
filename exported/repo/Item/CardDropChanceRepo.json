@@ -200,6 +200,7 @@
     "CardsF48": {"dropChance": 5e-06},
     "CardsF49": {"dropChance": 1e-06},
     "CardsF50": {"dropChance": 3e-07},
+    "CardsF51": {"dropChance": 2e-07},
     "CardsC8": {"dropChance": 1e-08},
     "CardsC9": {"dropChance": 0.0018},
     "CardsC10": {"dropChance": 0.0016},

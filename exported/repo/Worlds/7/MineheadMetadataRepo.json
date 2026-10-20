@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "gridSizesByLevel": [
+            {"width": 3, "height": 3},
+            {"width": 4, "height": 3},
+            {"width": 5, "height": 3},
+            {"width": 4, "height": 4},
+            {"width": 6, "height": 3},
+            {"width": 5, "height": 4},
+            {"width": 6, "height": 4},
+            {"width": 7, "height": 4},
+            {"width": 6, "height": 5},
+            {"width": 7, "height": 5},
+            {"width": 8, "height": 5},
+            {"width": 9, "height": 5},
+            {"width": 10, "height": 5},
+            {"width": 9, "height": 6},
+            {"width": 10, "height": 6},
+            {"width": 11, "height": 6},
+            {"width": 12, "height": 6}
+        ],
+        "damageMultiplierByQuantity": [
+            1,
+            1.2,
+            1.4,
+            1.6,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8,
+            8,
+            8
+        ],
+        "additivePercentByQuantity": [
+            0,
+            10,
+            20,
+            50,
+            100,
+            200,
+            500,
+            1000,
+            2000,
+            5000,
+            10000
+        ]
+    }
+}

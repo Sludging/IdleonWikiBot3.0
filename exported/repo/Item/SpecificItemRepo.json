@@ -942,7 +942,7 @@
     },
     "Spelunking6": {
         "internalName": "Spelunking6",
-        "displayName": "Chapter Seven 'FILLER'",
+        "displayName": "Chapter Seven 'Burning Crusade'",
         "sellPrice": 70,
         "typeGen": "bCraft",
         "Type": "Spelunky Page",
@@ -19730,6 +19730,27 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentGown9": {
+        "internalName": "EquipmentGown9",
+        "displayName": "Celebration Gown",
+        "sellPrice": 1,
+        "typeGen": "aGown",
+        "Type": "Attire",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 25,
+        "STR": 15,
+        "AGI": 15,
+        "WIS": 15,
+        "LUK": 20,
+        "Defence": 20,
+        "miscUp1": "200% Bonus Drop Rate",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentKeychain0": {
         "internalName": "EquipmentKeychain0",
         "displayName": "Simple Key Chain",
@@ -24009,6 +24030,14 @@
         "Type": "Currency",
         "description": "Spend these in the Lil' Orblet Shop, opened by using the Royal Guardian talent! "
     },
+    "CKsing": {
+        "internalName": "CKsing",
+        "displayName": "Singularity Spiral",
+        "sellPrice": 1,
+        "typeGen": "dQuest",
+        "Type": "Currency",
+        "description": "Give these to the Coral Kid, he wants them real bad... "
+    },
     "EquipmentSmithingTabs2": {
         "internalName": "EquipmentSmithingTabs2",
         "displayName": "Anvil Tab 2",
@@ -24563,7 +24592,15 @@
     },
     "WWcoin": {
         "internalName": "WWcoin",
-        "displayName": "Commemorative Coin",
+        "displayName": "Medallion",
+        "sellPrice": 50,
+        "typeGen": "dQuest",
+        "Type": "Dungeon Evaporate",
+        "description": "You shouldnt be reading this... "
+    },
+    "ArcBallOmega": {
+        "internalName": "ArcBallOmega",
+        "displayName": "Omega Arcade Ball",
         "sellPrice": 50,
         "typeGen": "dQuest",
         "Type": "Dungeon Evaporate",
@@ -31245,6 +31282,27 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentNametagReplica43": {
+        "internalName": "EquipmentNametagReplica43",
+        "displayName": "Tome Immortal Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Replica Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "100% Best Ever",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentHats31": {
         "internalName": "EquipmentHats31",
         "displayName": "Smitty's Bubble Blowing Hat",
@@ -34993,12 +35051,19 @@
     },
     "CardsF51": {
         "internalName": "CardsF51",
-        "displayName": "FILLER",
+        "displayName": "Burned Tunnel Card",
         "sellPrice": 1,
         "typeGen": "dCard",
         "Type": "Card",
-        "cardData": null,
-        "dropChance": 1
+        "cardData": {
+            "cardID": "F51",
+            "category": "Hard Resources",
+            "perTier": 4e+06,
+            "effect": "+{% Spelunking EXP",
+            "bonus": 30,
+            "order": 36
+        },
+        "dropChance": 2e-07
     },
     "CardsG1": {
         "internalName": "CardsG1",
@@ -36082,8 +36147,8 @@
             "cardID": "J22",
             "category": "Shimmerfin Deep",
             "perTier": 3e+07,
-            "effect": "+{% Drop Rate Multi",
-            "bonus": 1,
+            "effect": "+{% Lumi Hourly Gains (Passive)",
+            "bonus": 5,
             "order": 22
         },
         "dropChance": 1e-07

@@ -66,7 +66,8 @@
             {"name": "Spelunking2", "chance": 0, "quantity": 1},
             {"name": "Spelunking3", "chance": 0, "quantity": 1},
             {"name": "Spelunking4", "chance": 0, "quantity": 1},
-            {"name": "Spelunking5", "chance": 0, "quantity": 1}
+            {"name": "Spelunking5", "chance": 0, "quantity": 1},
+            {"name": "Spelunking6", "chance": 0, "quantity": 1}
         ]
     },
     "DropTable5": {
@@ -495,6 +496,7 @@
             {"name": "Spelunking3", "chance": 0, "quantity": 1},
             {"name": "Spelunking4", "chance": 0, "quantity": 1},
             {"name": "Spelunking5", "chance": 0, "quantity": 1},
+            {"name": "Spelunking6", "chance": 0, "quantity": 1},
             {"name": "Crystal0", "chance": 0.003, "quantity": 1},
             {"name": "OakTree", "chance": 4.8e-05, "quantity": 1},
             {"name": "BirchTree", "chance": 5.1e-05, "quantity": 1},

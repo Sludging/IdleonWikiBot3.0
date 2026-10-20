@@ -2594,7 +2594,7 @@
     {
         "enemy": "w7b10",
         "world": "Shimmerfin Deep",
-        "map": {"intName": "uAquaB10", "name": "fillername", "id": 324},
+        "map": {"intName": "uAquaB10", "name": "Molten Edge", "id": 324},
         "portalRequirements": [1000000000],
         "x": 729,
         "y": 213
