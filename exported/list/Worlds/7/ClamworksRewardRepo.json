@@ -1,0 +1,30 @@
+[
+    {
+        "index": 0,
+        "description": "+1 Grade for 2 Gallery Slots",
+        "requiredWorkerClassLevel": 1
+    },
+    {"index": 1, "description": "+1 Legend Talent PTS", "requiredWorkerClassLevel": 2},
+    {
+        "index": 2,
+        "description": "+10 LV/day for Kattlekruk bubbles",
+        "requiredWorkerClassLevel": 3
+    },
+    {
+        "index": 3,
+        "description": "+5% Meritocracy Multi bonus",
+        "requiredWorkerClassLevel": 4
+    },
+    {"index": 4, "description": "+1 Legend Talent PTS", "requiredWorkerClassLevel": 5},
+    {"index": 5, "description": "+20% extra Daily Coral", "requiredWorkerClassLevel": 6},
+    {
+        "index": 6,
+        "description": "+15 LV/day from Brain Coral",
+        "requiredWorkerClassLevel": 7
+    },
+    {"index": 7, "description": "+3% Gallery Bonus Multi", "requiredWorkerClassLevel": 8},
+    {"index": 8, "description": "+25% Lumi Gains Rate", "requiredWorkerClassLevel": 9},
+    {"index": 9, "description": "1.25x Research EXP gain", "requiredWorkerClassLevel": 10},
+    {"index": 10, "description": "10x Cooking Speed", "requiredWorkerClassLevel": 11},
+    {"index": 11, "description": "2x Spelunking POW", "requiredWorkerClassLevel": 12}
+]
