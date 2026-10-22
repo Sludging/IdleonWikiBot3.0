@@ -527,6 +527,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0},
             {"source": "w7b11", "quantity": 1, "chance": 0},
             {"source": "w7b12", "quantity": 1, "chance": 0},
+            {"source": "w7c3", "quantity": 1, "chance": 0},
             {"source": "w7d1", "quantity": 1, "chance": 0},
             {"source": "Crystal6", "quantity": 1, "chance": 0},
             {"source": "w7a1", "quantity": 1, "chance": 0},
@@ -552,6 +553,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0},
             {"source": "w7b11", "quantity": 1, "chance": 0},
             {"source": "w7b12", "quantity": 1, "chance": 0},
+            {"source": "w7c3", "quantity": 1, "chance": 0},
             {"source": "w7d1", "quantity": 1, "chance": 0},
             {"source": "caveD", "quantity": 1, "chance": 0},
             {"source": "frogGG", "quantity": 25000, "chance": 1},
@@ -722,6 +724,7 @@
             {"source": "w7b10", "quantity": 5000000000, "chance": 0.5},
             {"source": "w7b11", "quantity": 500000000, "chance": 0.5},
             {"source": "w7b12", "quantity": 2000000000, "chance": 0.5},
+            {"source": "w7c3", "quantity": 5000000000, "chance": 0.5},
             {"source": "w7d1", "quantity": 65000, "chance": 0.5},
             {"source": "ChestA1", "quantity": 100, "chance": 1},
             {"source": "ChestB1", "quantity": 400, "chance": 1},
@@ -767,6 +770,7 @@
             {"source": "luckEvent1", "quantity": 69, "chance": 0.5},
             {"source": "luckEvent2", "quantity": 69, "chance": 0.5},
             {"source": "anni5Event1", "quantity": 69, "chance": 0.5},
+            {"source": "fallEvent2", "quantity": 69, "chance": 0.5},
             {"source": "Copper", "quantity": 0, "chance": 0},
             {"source": "Iron", "quantity": 0, "chance": 0},
             {"source": "Gold", "quantity": 0, "chance": 0},
@@ -1133,6 +1137,7 @@
             {"source": "w7b10", "quantity": 8, "chance": 0.0005},
             {"source": "w7b11", "quantity": 8, "chance": 0.0005},
             {"source": "w7b12", "quantity": 8, "chance": 0.0005},
+            {"source": "w7c3", "quantity": 8, "chance": 0.0005},
             {"source": "w7d1", "quantity": 8, "chance": 0.00125}
         ]
     },
@@ -3431,7 +3436,8 @@
             {"source": "anni4Event1", "quantity": 1, "chance": 0.2},
             {"source": "cropfallEvent1", "quantity": 1, "chance": 0.2},
             {"source": "luckEvent1", "quantity": 1, "chance": 0.2},
-            {"source": "anni5Event1", "quantity": 1, "chance": 0.2}
+            {"source": "anni5Event1", "quantity": 1, "chance": 0.2},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.2}
         ]
     },
     "Timecandy1": {
@@ -3938,6 +3944,7 @@
             {"source": "w7b10", "quantity": 3, "chance": 0.0002},
             {"source": "w7b11", "quantity": 3, "chance": 0.0002},
             {"source": "w7b12", "quantity": 3, "chance": 0.0002},
+            {"source": "w7c3", "quantity": 3, "chance": 0.0002},
             {"source": "w7d1", "quantity": 3, "chance": 0.0005},
             {"source": "poopSmall", "quantity": 1, "chance": 0.23},
             {"source": "poopSmall", "quantity": 1, "chance": 0.23},
@@ -5162,6 +5169,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 4e-07},
             {"source": "w7b11", "quantity": 1, "chance": 4e-07},
             {"source": "w7b12", "quantity": 1, "chance": 4e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 4e-07},
             {"source": "w7d1", "quantity": 1, "chance": 1e-06}
         ]
     },
@@ -5191,6 +5199,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 8e-07},
             {"source": "w7b11", "quantity": 1, "chance": 8e-07},
             {"source": "w7b12", "quantity": 1, "chance": 8e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 8e-07},
             {"source": "w7d1", "quantity": 1, "chance": 2e-06}
         ]
     },
@@ -5220,6 +5229,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 5e-06},
             {"source": "w7b11", "quantity": 1, "chance": 5e-06},
             {"source": "w7b12", "quantity": 1, "chance": 5e-06},
+            {"source": "w7c3", "quantity": 1, "chance": 5e-06},
             {"source": "w7d1", "quantity": 1, "chance": 1.25e-05}
         ]
     },
@@ -5249,6 +5259,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 5e-09},
             {"source": "w7b11", "quantity": 1, "chance": 5e-09},
             {"source": "w7b12", "quantity": 1, "chance": 5e-09},
+            {"source": "w7c3", "quantity": 1, "chance": 5e-09},
             {"source": "w7d1", "quantity": 1, "chance": 1.25e-08}
         ]
     },
@@ -5278,6 +5289,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 1e-12},
             {"source": "w7b11", "quantity": 1, "chance": 1e-12},
             {"source": "w7b12", "quantity": 1, "chance": 1e-12},
+            {"source": "w7c3", "quantity": 1, "chance": 1e-12},
             {"source": "w7d1", "quantity": 1, "chance": 2.5e-12}
         ]
     },
@@ -5755,6 +5767,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0.001},
             {"source": "w7b11", "quantity": 1, "chance": 0.001},
             {"source": "w7b12", "quantity": 1, "chance": 0.001},
+            {"source": "w7c3", "quantity": 1, "chance": 0.001},
             {"source": "w7d1", "quantity": 1, "chance": 0.0025}
         ]
     },
@@ -5798,6 +5811,7 @@
     "Grasslands2": {
         "sources": [
             {"source": "frogG", "quantity": 1, "chance": 0.21},
+            {"source": "w7c3", "quantity": 1, "chance": 0.01},
             {"source": "BugNest1", "quantity": 2, "chance": 0},
             {"source": "BugNest2", "quantity": 2, "chance": 0},
             {"source": "BugNest3", "quantity": 2, "chance": 0},
@@ -7102,7 +7116,8 @@
             {"source": "w7b9", "quantity": 0, "chance": 8e-07},
             {"source": "w7b10", "quantity": 0, "chance": 8e-07},
             {"source": "w7b11", "quantity": 0, "chance": 8e-07},
-            {"source": "w7b12", "quantity": 0, "chance": 8e-07}
+            {"source": "w7b12", "quantity": 0, "chance": 8e-07},
+            {"source": "w7c3", "quantity": 0, "chance": 8e-07}
         ]
     },
     "w7A2": {"sources": [
@@ -7249,12 +7264,18 @@
     "w7B10": {"sources": [
         {"source": "w7b10", "quantity": 1, "chance": 1e-08}
     ]},
-    "CardsJ22": {"sources": [
-        {"source": "w7b10", "quantity": 1, "chance": 1e-07}
-    ]},
-    "Coral6": {"sources": [
-        {"source": "w7b10", "quantity": 1, "chance": 4e-09}
-    ]},
+    "CardsJ22": {
+        "sources": [
+            {"source": "w7b10", "quantity": 1, "chance": 1e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 1e-07}
+        ]
+    },
+    "Coral6": {
+        "sources": [
+            {"source": "w7b10", "quantity": 1, "chance": 4e-09},
+            {"source": "w7c3", "quantity": 1, "chance": 4e-09}
+        ]
+    },
     "w7B11": {"sources": [
         {"source": "w7b11", "quantity": 1, "chance": 0.001}
     ]},
@@ -7618,13 +7639,15 @@
     "EquipmentHats88": {
         "sources": [
             {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
-            {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats85": {
         "sources": [
             {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
-            {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats111": {"sources": [
@@ -7761,7 +7784,8 @@
             {"source": "cropfallEvent1", "quantity": 1, "chance": 0},
             {"source": "luckEvent1", "quantity": 1, "chance": 0},
             {"source": "luckEvent2", "quantity": 1, "chance": 0},
-            {"source": "anni5Event1", "quantity": 1, "chance": 0}
+            {"source": "anni5Event1", "quantity": 1, "chance": 0},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0}
         ]
     },
     "Quest71": {"sources": [
@@ -7794,13 +7818,17 @@
     "Timecandy8": {"sources": [
         {"source": "fallEvent1", "quantity": 1, "chance": 0.1}
     ]},
-    "EquipmentHats86": {"sources": [
-        {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
-    ]},
+    "EquipmentHats86": {
+        "sources": [
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+        ]
+    },
     "EquipmentHats87": {
         "sources": [
             {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
-            {"source": "luckEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "luckEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats31": {"sources": [
@@ -7886,6 +7914,15 @@
     ]},
     "EquipmentHats80": {"sources": [
         {"source": "anni5Event1", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats145": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats146": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats36": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.0005}
     ]},
     "CardsC1": {"sources": [
         {"source": "Copper", "quantity": 1, "chance": 0.0002}

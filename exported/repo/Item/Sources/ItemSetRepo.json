@@ -630,5 +630,8 @@
     "EquipmentHats138": {"set": "Gold"},
     "EquipmentHats142": {"set": "Bronze"},
     "EquipmentHats143": {"set": "Silver"},
-    "EquipmentHats144": {"set": "Gold"}
+    "EquipmentHats144": {"set": "Gold"},
+    "EquipmentHats148": {"set": "Bronze"},
+    "EquipmentHats149": {"set": "Silver"},
+    "EquipmentHats150": {"set": "Gold"}
 }

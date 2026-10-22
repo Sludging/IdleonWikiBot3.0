@@ -1812,6 +1812,16 @@
             {"item": "DropTable34", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
         ]
     },
+    "w7c3": {
+        "drops": [
+            {"item": "COIN", "quantity": 5e+09, "chance": 0.5, "questLink": "N/A"},
+            {"item": "Grasslands2", "quantity": 1, "chance": 0.01, "questLink": "N/A"},
+            {"item": "CardsJ22", "quantity": 1, "chance": 1e-07, "questLink": "N/A"},
+            {"item": "Coral6", "quantity": 1, "chance": 4e-09, "questLink": "N/A"},
+            {"item": "SmithingRecipes7", "quantity": 0, "chance": 8e-07, "questLink": "N/A"},
+            {"item": "DropTable34", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
+        ]
+    },
     "w7d1": {
         "drops": [
             {"item": "COIN", "quantity": 65000, "chance": 0.5, "questLink": "N/A"},
@@ -2369,6 +2379,20 @@
             {"item": "EquipmentHats115", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
             {"item": "EquipmentHats109", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
             {"item": "EquipmentHats80", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
+        ]
+    },
+    "fallEvent2": {
+        "drops": [
+            {"item": "COIN", "quantity": 69, "chance": 0.5, "questLink": "N/A"},
+            {"item": "CardsY2", "quantity": 1, "chance": 0, "questLink": "N/A"},
+            {"item": "PremiumGem", "quantity": 1, "chance": 0.2, "questLink": "N/A"},
+            {"item": "EquipmentHats145", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats146", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats85", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats87", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats88", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats86", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats36", "quantity": 1, "chance": 0.0005, "questLink": "N/A"}
         ]
     },
     "Copper": {

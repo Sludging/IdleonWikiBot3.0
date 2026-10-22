@@ -142,6 +142,7 @@ from repositories.misc.world7.BubbaCharismaBonusRepo import BubbaCharismaBonusRe
 from repositories.misc.world7.BubbaGiftRepo import BubbaGiftRepo
 from repositories.misc.world7.BubbaMegafleshRepo import BubbaMegafleshRepo
 from repositories.misc.world7.ClamworksBonusRepo import ClamworksBonusRepo
+from repositories.misc.world7.ClamworksRewardRepo import ClamworksRewardRepo
 from repositories.misc.world7.CoralReefUpgradeRepo import CoralReefUpgradeRepo
 from repositories.misc.world7.DancingCoralBonusRepo import DancingCoralBonusRepo
 from repositories.misc.world7.MenagerieMissionRepo import MenagerieMissionRepo
@@ -160,6 +161,7 @@ from repositories.misc.world7.OrionUpgradeRepo import OrionUpgradeRepo
 from repositories.misc.world7.PoppyUpgradeRepo import PoppyUpgradeRepo
 from repositories.misc.world7.OrionMegafeatherRepo import OrionMegafeatherRepo
 from repositories.misc.world7.PoppyMegafishRepo import PoppyMegafishRepo
+from repositories.misc.world7.GlimboTradeRepo import GlimboTradeRepo
 
 AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo, CosmoUpgradeRepo, SpecificItemRepo, EnemyRepo, DropTableRepo, NpcRepo, QuestMetadataRepo, RecipeRepo, BubbleRepo, AlchemyVialRepo, TalentTreeRepo, ClassProgressionRepo,
             UpgradeVaultRepo, GrimoireUpgradeRepo, CompassUpgradeRepo, TesseractUpgradeRepo, EmperorBonusRepo, PostOfficeUpgradesRepo, PostOfficeRepo, VendorRepo, PrayerRepo, GemShopRepo, BuildingRepo, ShrineRepo,
@@ -182,10 +184,10 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             ExoticMarketRepo, RoyalResourceRepo, RoyalGuardianMetadataRepo, TournamentRaidRepo,
             RoyalArmoryUpgradeRepo, RoyalStatueRepo,
             OrbletMarketBonusRepo,
-            LegendTalentsRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo,
+            LegendTalentsRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo, ClamworksRewardRepo,
             CoralReefUpgradeRepo, DancingCoralBonusRepo, TomeEpilogueBonusRepo, VoteBonusRepo, MeritocratyBonusRepo,
             MenagerieMissionRepo, MenagerieUnlockRepo, MenagerieBonusRepo, CoralKidUpgradeRepo, CoralReefFishRepo,
             MenagerieJellyfishRepo,
             EventShopBonusRepo, HoleJarRepo, HoleJarBonusRepo, OrionUpgradeRepo, PoppyUpgradeRepo,
-            OrionMegafeatherRepo, PoppyMegafishRepo
+            OrionMegafeatherRepo, PoppyMegafishRepo, GlimboTradeRepo,
             ]

@@ -7163,6 +7163,40 @@
         },
         "bossData": null
     },
+    "w7c3": {
+        "details": {
+            "Name": "Guppy",
+            "AFKtype": "Fighting",
+            "MonsterFace": 113,
+            "MonsterOffsetX": 34,
+            "MonsterOffsetY": 49,
+            "HeightOfMonster": 94,
+            "MonsterMoving": 1,
+            "MovingFrame": 9,
+            "RespawnTime": 45,
+            "DeathFrame": 19,
+            "MonsterHPTotal": 2e+36,
+            "Type": "monsterType",
+            "SpecialType": "",
+            "ExpGiven": 3.5e+13,
+            "ExpType": 0,
+            "Defence": 2500000,
+            "MoveSPEED": 3,
+            "Damages": [600000, 1],
+            "DefFor0": 333313
+        },
+        "drops": [
+            {"item": "COIN", "quantity": 5e+09, "chance": 0.5, "questLink": "N/A"},
+            {"item": "Grasslands2", "quantity": 1, "chance": 0.01, "questLink": "N/A"},
+            {"item": "CardsJ22", "quantity": 1, "chance": 1e-07, "questLink": "N/A"},
+            {"item": "Coral6", "quantity": 1, "chance": 4e-09, "questLink": "N/A"},
+            {"item": "SmithingRecipes7", "quantity": 0, "chance": 8e-07, "questLink": "N/A"},
+            {"item": "DropTable34", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
+        ],
+        "mapData": null,
+        "navigation": null,
+        "bossData": null
+    },
     "w7e1": {
         "details": {
             "Name": "Whallamus",
@@ -9258,7 +9292,7 @@
     },
     "fallEvent1": {
         "details": {
-            "Name": "Falloween Pumpkin",
+            "Name": "Halloween Pumpkin",
             "AFKtype": "Fighting",
             "MonsterFace": 4,
             "MonsterOffsetX": 42,
@@ -9471,6 +9505,44 @@
             {"item": "EquipmentHats115", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
             {"item": "EquipmentHats109", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
             {"item": "EquipmentHats80", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
+        ],
+        "mapData": null,
+        "navigation": null,
+        "bossData": null
+    },
+    "fallEvent2": {
+        "details": {
+            "Name": "Halloween Grave",
+            "AFKtype": "Fighting",
+            "MonsterFace": 4,
+            "MonsterOffsetX": 42,
+            "MonsterOffsetY": 28,
+            "HeightOfMonster": 85,
+            "MonsterMoving": 1,
+            "MovingFrame": 4,
+            "RespawnTime": 86400,
+            "DeathFrame": 13,
+            "MonsterHPTotal": 750000,
+            "Type": "monsterType",
+            "SpecialType": "a",
+            "ExpGiven": 12000,
+            "ExpType": 0,
+            "Defence": 600,
+            "MoveSPEED": 3,
+            "Damages": [1000, 1],
+            "DefFor0": 1223.26
+        },
+        "drops": [
+            {"item": "COIN", "quantity": 69, "chance": 0.5, "questLink": "N/A"},
+            {"item": "CardsY2", "quantity": 1, "chance": 0, "questLink": "N/A"},
+            {"item": "PremiumGem", "quantity": 1, "chance": 0.2, "questLink": "N/A"},
+            {"item": "EquipmentHats145", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats146", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats85", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats87", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats88", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats86", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats36", "quantity": 1, "chance": 0.0005, "questLink": "N/A"}
         ],
         "mapData": null,
         "navigation": null,

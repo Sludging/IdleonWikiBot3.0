@@ -4490,7 +4490,8 @@
             {
                 "wikiName": "[[Dreadnaught Captain|Recipe from Dreadnaught Captain]]",
                 "txtName": "Dreadnaught Captain"
-            }
+            },
+            {"wikiName": "[[Guppy|Recipe from Guppy]]", "txtName": "Guppy"}
         ],
         "recipeFrom": [
             {"wikiName": "[[Equinox Broadbass]]", "txtName": "Equinox Broadbass"},
@@ -4505,7 +4506,8 @@
             {"wikiName": "[[Ancientfish]]", "txtName": "Ancientfish"},
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
-            {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"}
+            {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
         ],
         "questAss": []
     },
@@ -4853,6 +4855,7 @@
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
             {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"},
             {
                 "wikiName": "[[Colosseum/Dewdrop#Bronze Chest(W1)|Dewdrop Bronze Chest(W1)]]",
@@ -4964,12 +4967,13 @@
             {"wikiName": "[[Plasti Doug]]", "txtName": "Plasti Doug"},
             {"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[Potluck]]", "txtName": "Potluck"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {"wikiName": "[[Copper]]", "txtName": "Copper"},
             {"wikiName": "[[Iron]]", "txtName": "Iron"},
             {"wikiName": "[[Gold]]", "txtName": "Gold"},
@@ -5812,6 +5816,7 @@
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
             {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"}
         ],
         "recipeFrom": [],
@@ -5943,6 +5948,7 @@
     "Grasslands2": {
         "sources": [
             {"wikiName": "[[Frog]]", "txtName": "Frog"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[Fly Nest]]", "txtName": "Fly Nest"},
             {"wikiName": "[[Butterfly Bar]]", "txtName": "Butterfly Bar"},
             {"wikiName": "[[Sentient Bowl]]", "txtName": "Sentient Bowl"},
@@ -7169,11 +7175,12 @@
             {"wikiName": "[[Chocco Box]]", "txtName": "Chocco Box"},
             {"wikiName": "[[Egg Capsule]]", "txtName": "Egg Capsule"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {
                 "wikiName": "[[Post Office#Simple Shippin|Simple Shippin]]",
                 "txtName": "Post Office: Simple Shippin"
@@ -9654,14 +9661,16 @@
     },
     "CardsJ22": {
         "sources": [
-            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"}
+            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "Coral6": {
         "sources": [
-            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"}
+            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11034,7 +11043,8 @@
     "EquipmentHats88": {
         "sources": [
             {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11042,7 +11052,8 @@
     "EquipmentHats85": {
         "sources": [
             {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11355,12 +11366,13 @@
         "sources": [
             {"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[Potluck]]", "txtName": "Potluck"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {"wikiName": "[[2021 Giftmas Box]]", "txtName": "2021 Giftmas Box"},
             {"wikiName": "[[Choco Box]]", "txtName": "Choco Box"}
         ],
@@ -11412,7 +11424,7 @@
     "EquipmentHats32": {
         "sources": [
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
@@ -11448,7 +11460,7 @@
     },
     "Timecandy8": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {
                 "wikiName": "[[Falloween Pumpkin#The Spookyness|The Spookyness]]",
                 "txtName": "Falloween Pumpkin: The Spookyness"
@@ -11475,22 +11487,24 @@
     },
     "EquipmentHats86": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats87": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
-            {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats31": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
@@ -11543,7 +11557,8 @@
     },
     "EquipmentNametag12": {
         "sources": [
-            {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"}
+            {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11649,6 +11664,28 @@
     "EquipmentHats80": {
         "sources": [
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats145": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats146": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats36": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -17098,8 +17135,7 @@
             {
                 "wikiName": "[[Toobus Goobus#RESEARCH STUDIES|RESEARCH STUDIES]]",
                 "txtName": "Toobus Goobus: RESEARCH STUDIES"
-            },
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+            }
         ],
         "recipeFrom": [],
         "questAss": []
@@ -17554,48 +17590,6 @@
                 "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
                 "txtName": "Dungeons: Flurbo Shop"
             }
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentNametag13": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentHats35": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentRings31": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentRings32": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentRings34": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentRings37": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -20311,13 +20305,6 @@
         "questAss": []
     },
     "EquipmentHats34": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentHats36": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],

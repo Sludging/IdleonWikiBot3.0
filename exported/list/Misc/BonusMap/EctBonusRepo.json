@@ -92,6 +92,7 @@
     {"id": 105, "bonus": "%_KILLS_IN_WORLD_7"},
     {"id": 106, "bonus": "%_BONUS_MC_DROPS"},
     {"id": 107, "bonus": "%_MARBLE_DROP"},
+    {"id": 108, "bonus": "%_RESEARCH_EXP"},
     {"id": 31, "bonus": "%_CRIT_CHANCE_"},
     {"id": 32, "bonus": "%_TOTAL_DAMAGE_"},
     {"id": 33, "bonus": "%_BOSS_DAMAGE_"},
