@@ -63,6 +63,8 @@ from repositories.misc.world3.SaltLickRepo import SaltLickRepo
 from repositories.misc.world3.WorshipRepo import WorshipRepo
 from repositories.misc.world4.ArenaBonusRepo import ArenaBonusRepo
 from repositories.misc.world4.ChipRepo import ChipRepo
+from repositories.misc.world4.CookingMasteryRepo import CookingMasteryRepo
+from repositories.misc.world4.CookingMetadataRepo import CookingMetadataRepo
 from repositories.misc.world4.InfiniteTerritoryRepo import InfiniteTerritoryRepo
 from repositories.misc.world4.JewelRepo import JewelRepo
 from repositories.misc.world4.LabBonusRepo import LabBonusRepo
@@ -167,7 +169,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             UpgradeVaultRepo, GrimoireUpgradeRepo, CompassUpgradeRepo, TesseractUpgradeRepo, EmperorBonusRepo, PostOfficeUpgradesRepo, PostOfficeRepo, VendorRepo, PrayerRepo, GemShopRepo, BuildingRepo, ShrineRepo,
             RefineryCostRepo, BribeRepo, ConstellationsRepo, DungEnemyRepo, DungItemRepo, AchievementRepo, AchievementMetadataRepo,
             GuildBonusRepo, MapMetadataRepo, EquipmentMetadataRepo, RandoList2Repo,
-            AnvilRepo, ArenaBonusRepo, ChipRepo, InfiniteTerritoryRepo, JewelRepo, LabBonusRepo, MealRepo, PetGeneRepo,
+            AnvilRepo, ArenaBonusRepo, ChipRepo, CookingMasteryRepo, CookingMetadataRepo, InfiniteTerritoryRepo, JewelRepo, LabBonusRepo, MealRepo, PetGeneRepo,
             PetStatRepo, PetUpgradeRepo, TerritoryFightRepo, BossDetailRepo, CardSetRepo, CardSetBonusRepo, EctBonusRepo, FishPoolRepo, TrapBoxRepo,
             ShimmerBonusRepo, ShimmerChallengeRepo,
             ArcadeBonusRepo, SigilRepo, TaskShopDescRepo, TaskDescriptionRepo, ColosseumRepo, ArtifactRepo,

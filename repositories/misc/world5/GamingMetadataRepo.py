@@ -18,7 +18,7 @@ class GamingMetadataRepo(Repository[GamingMetadata]):
 
 	@classmethod
 	def getSections(cls) -> List[str]:
-		return ["GamingMetadata", "GamingPlantStagePaletteLuck", "GamingRatShopUpgrades"]
+		return ["RandoList2", "GamingPlantStagePaletteLuck", "GamingRatShopUpgrades"]
 
 	@classmethod
 	def generateRepo(cls) -> None:
