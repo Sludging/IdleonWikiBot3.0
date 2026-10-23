@@ -238,6 +238,22 @@ class IdleonReader:
 
 		# World 6
 		self.codeReader.addSection("SummonUPG = function ()", "SummonUpgrades")
+		self.codeReader.addSection(
+			r'''["']SummRockEssGen["']\s*==\s*[A-Za-z_$][\w$]*\s*\?''',
+			"SummonEssenceGeneration", "UnitTypeDraw", regexStart = True,
+		)
+		self.codeReader.addSection(
+			r'''["']SummRockUnlocked["']\s*==\s*[A-Za-z_$][\w$]*\s*\?''',
+			"SummonEssenceUnlocks", "EnemyDMG", regexStart = True,
+		)
+		self.codeReader.addSection(
+			r'''["']EnemyDMG["']\s*==\s*[A-Za-z_$][\w$]*\s*\?''',
+			"SummonStoneBossDamage", "EnemyHP", regexStart = True,
+		)
+		self.codeReader.addSection(
+			r'''["']EnemyHP["']\s*==\s*[A-Za-z_$][\w$]*\s*\?''',
+			"SummonStoneBossHp", "OpponentDifficulty", regexStart = True,
+		)
 		self.codeReader.addSection("NinjaUpg = function ()", "NinjaUpgrades")
 		self.codeReader.addSection("JadeUpg = function ()", "JadeUpgrades")
 		self.codeReader.addSection("MarketInfo = function ()", "MarketInfo")

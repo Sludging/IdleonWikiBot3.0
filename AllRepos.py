@@ -111,6 +111,8 @@ from repositories.misc.world6.NinjaFloorRepo import NinjaFloorRepo
 from repositories.misc.world6.NinjaUpgradeRepo import NinjaUpgradeRepo
 from repositories.misc.world6.SeedInfoRepo import SeedInfoRepo
 from repositories.misc.world6.SummonEnemyRepo import SummonEnemyRepo
+from repositories.misc.world6.SummonEssenceRepo import SummonEssenceRepo
+from repositories.misc.world6.SummonStoneBossMetadataRepo import SummonStoneBossMetadataRepo
 from repositories.misc.world6.SummonUnitRepo import SummonUnitRepo
 from repositories.misc.world6.SummonUpgradeRepo import SummonUpgradeRepo
 from repositories.npc.NpcRepo import NpcRepo
@@ -178,8 +180,8 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             CaptainBonusRepo, DivinityStyleRepo, GamingBoxRepo, GamingSpeciesRepo, GamingImportRepo, GamingMetadataRepo, GamingUpgradeRepo, GodInfoRepo, IslandInfoRepo,
             SlabItemSortRepo, GamingSuperbitsRepo, GamingPaletteRepo, CompanionRepo, AtomColliderRepo, CogMatrixRepo, WeeklyBossRepo, WeeklyActionRepo,
             FriendBonusRepo, 
-            WeeklyShopRepo, DreamChallengeRepo, DreamUpgradeRepo, SummonUpgradeRepo, NinjaUpgradeRepo, JadeUpgradeRepo,
-            MarketInfoRepo, SeedInfoRepo, FarmingStickerRepo, FarmingLandRankUpgradeRepo, FarmingMetadataRepo, SummonEnemyRepo, SummonUnitRepo, NinjaItemRepo, NinjaFloorRepo, FeatherRepo, TomeRepo, TomeBonusRepo,
+            WeeklyShopRepo, DreamChallengeRepo, DreamUpgradeRepo, SummonUpgradeRepo, SummonEssenceRepo, NinjaUpgradeRepo, JadeUpgradeRepo,
+            MarketInfoRepo, SeedInfoRepo, FarmingStickerRepo, FarmingLandRankUpgradeRepo, FarmingMetadataRepo, SummonEnemyRepo, SummonStoneBossMetadataRepo, SummonUnitRepo, NinjaItemRepo, NinjaFloorRepo, FeatherRepo, TomeRepo, TomeBonusRepo,
             HoleCurrencyRepo, HoleBuildingRepo, MeasurementRepo, StudyRepo, BellActionRepo, BellImprovementRepo, BellBonusRepo, SedimentRepo, GambitBonusRepo,
             FountainCurrencyRepo, FountainUpgradeRepo,
             HarpStringsRepo, HarpNotesRepo, MonumentRepo, SaltLickRepo, ZenithMarketRepo, ResearchGridBonusRepo,
