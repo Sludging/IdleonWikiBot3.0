@@ -107,6 +107,7 @@ from repositories.misc.world6.FarmingStickerRepo import FarmingStickerRepo
 from repositories.misc.world6.JadeUpgradeRepo import JadeUpgradeRepo
 from repositories.misc.world6.MarketInfoRepo import MarketInfoRepo
 from repositories.misc.world6.NinjaItemRepo import NinjaItemRepo
+from repositories.misc.world6.NinjaFloorRepo import NinjaFloorRepo
 from repositories.misc.world6.NinjaUpgradeRepo import NinjaUpgradeRepo
 from repositories.misc.world6.SeedInfoRepo import SeedInfoRepo
 from repositories.misc.world6.SummonEnemyRepo import SummonEnemyRepo
@@ -128,6 +129,7 @@ from repositories.misc.world7.RoyalArmoryUpgradeRepo import RoyalArmoryUpgradeRe
 from repositories.misc.world7.RoyalStatueRepo import RoyalStatueRepo
 from repositories.misc.world7.OrbletMarketBonusRepo import OrbletMarketBonusRepo
 from repositories.misc.world7.LegendTalentRepo import LegendTalentsRepo
+from repositories.misc.world7.LegendTalentMetadataRepo import LegendTalentMetadataRepo
 from repositories.misc.world7.ZenithMarketRepo import ZenithMarketRepo
 from repositories.misc.world7.ResearchGridBonusRepo import ResearchGridBonusRepo
 from repositories.misc.world7.ResearchObservationRepo import ResearchObservationRepo
@@ -177,7 +179,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             SlabItemSortRepo, GamingSuperbitsRepo, GamingPaletteRepo, CompanionRepo, AtomColliderRepo, CogMatrixRepo, WeeklyBossRepo, WeeklyActionRepo,
             FriendBonusRepo, 
             WeeklyShopRepo, DreamChallengeRepo, DreamUpgradeRepo, SummonUpgradeRepo, NinjaUpgradeRepo, JadeUpgradeRepo,
-            MarketInfoRepo, SeedInfoRepo, FarmingStickerRepo, FarmingLandRankUpgradeRepo, FarmingMetadataRepo, SummonEnemyRepo, SummonUnitRepo, NinjaItemRepo, FeatherRepo, TomeRepo, TomeBonusRepo,
+            MarketInfoRepo, SeedInfoRepo, FarmingStickerRepo, FarmingLandRankUpgradeRepo, FarmingMetadataRepo, SummonEnemyRepo, SummonUnitRepo, NinjaItemRepo, NinjaFloorRepo, FeatherRepo, TomeRepo, TomeBonusRepo,
             HoleCurrencyRepo, HoleBuildingRepo, MeasurementRepo, StudyRepo, BellActionRepo, BellImprovementRepo, BellBonusRepo, SedimentRepo, GambitBonusRepo,
             FountainCurrencyRepo, FountainUpgradeRepo,
             HarpStringsRepo, HarpNotesRepo, MonumentRepo, SaltLickRepo, ZenithMarketRepo, ResearchGridBonusRepo,
@@ -186,7 +188,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             ExoticMarketRepo, RoyalResourceRepo, RoyalGuardianMetadataRepo, TournamentRaidRepo,
             RoyalArmoryUpgradeRepo, RoyalStatueRepo,
             OrbletMarketBonusRepo,
-            LegendTalentsRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo, ClamworksRewardRepo,
+            LegendTalentsRepo, LegendTalentMetadataRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo, ClamworksRewardRepo,
             CoralReefUpgradeRepo, DancingCoralBonusRepo, TomeEpilogueBonusRepo, VoteBonusRepo, MeritocratyBonusRepo,
             MenagerieMissionRepo, MenagerieUnlockRepo, MenagerieBonusRepo, CoralKidUpgradeRepo, CoralReefFishRepo,
             MenagerieJellyfishRepo,

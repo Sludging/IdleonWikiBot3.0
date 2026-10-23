@@ -5,11 +5,12 @@ from helpers.Constants import Constants
 
 
 class Section:
-	def __init__(self, start: str, end: str, sectionName: str) -> None:
+	def __init__(self, start: str, end: str, sectionName: str, regexStart: bool = False) -> None:
 		self.start = start
 		self.end = end
 		self.between = ""
 		self.sectionName = sectionName
+		self.regexStart = regexStart
 
 
 class CodeReader:
@@ -20,35 +21,38 @@ class CodeReader:
 		self.currentSection: Optional[Section] = None
 		self.sections: List[Section] = []
 		self.sectionResults: Dict[str, str] = {}
+		self.sectionMatchCounts: Dict[str, int] = {}
 
-	def addSection(self, start: str, sectionName: str, end: str = "") -> None:
+	def addSection(self, start: str, sectionName: str, end: str = "", regexStart: bool = False) -> None:
 		"""
 
 		Args:
 			start: The start of the block of code
 			sectionName: The name of the section
 			end: The end of the block of code, defaults to ""
+			regexStart: Treat start as a regular expression instead of a literal
 
 		Returns:
 
 		"""
 		if end:
-			self.sections.append(Section(start, re.escape(end), sectionName))
+			self.sections.append(Section(start, re.escape(end), sectionName, regexStart))
 			return
 		if self.steam:
-			self.sections.append(Section(start, r"\}\)[),;]", sectionName))
+			self.sections.append(Section(start, r"\}\)[),;]", sectionName, regexStart))
 			return
-		self.sections.append(Section(start, r"\};", sectionName))
+		self.sections.append(Section(start, r"\};", sectionName, regexStart))
 
 	def readCode(self) -> None:
 		with open(self.codeFile, mode = "r", encoding = 'utf-8') as infile:
 			lines = infile.read()
 			for section in self.sections:
-				escapedStart = re.escape(section.start)
-				regex = re.compile(rf"(?s){escapedStart}(.*?){section.end}")
-				res = regex.findall(lines)
+				start = section.start if section.regexStart else re.escape(section.start)
+				regex = re.compile(rf"(?s){start}(?P<section>.*?){section.end}")
+				res = list(regex.finditer(lines))
+				self.sectionMatchCounts[section.sectionName] = len(res)
 				if res:
-					self.sectionResults[section.sectionName] = res[0]
+					self.sectionResults[section.sectionName] = res[0].group("section")
 				else:
 					self.sectionResults[section.sectionName] = ""
 
@@ -297,6 +301,16 @@ class IdleonReader:
 
 		# Legend Talents
 		self.codeReader.addSection("LegendTalents = function ()", "LegendTalents")
+		self.codeReader.addSection(
+			r'''(?=["']LegendTalent_MaxLV["']\s*==\s*[A-Za-z_$][\w$]*\s*\)\s*return\b)''',
+			"LegendTalentCapSources", ";", regexStart = True,
+		)
+		self.codeReader.addSection(
+			r'''(?=\b\d+\s*==\s*[A-Za-z_$][\w$]*\._customBlock_MenagerieStuff\s*\('''
+			r'''\s*["']UnlockOwned["']\s*,\s*\d+\s*,\s*\d+\s*\)\s*&&\s*'''
+			r'''\(\s*\([^;{}]*?\.LegendTalents\s*\[)''',
+			"LegendTalentActivations", ";", regexStart = True,
+		)
 
 		# Coral Reefs
 		self.codeReader.addSection("CoralReef = function ()", "CoralReef")
