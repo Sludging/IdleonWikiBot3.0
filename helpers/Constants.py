@@ -65,9 +65,9 @@ class Constants:
 	                  "Crystal Enclave", "Petulent Garage", "Isle of Note", "The Edge", "World's End"]
 
 	gemShopSections = [
-		["Hats", "Chat Rings", "Blank", "Blank", "Blank", "Blank"],
+		["Caverns", "Time Skips", "", "", "", ""],
 		["Time Candy", "Inventory & Storage", "Dailies N' Resets", "Cards", "Goods & Services", "Limited Specials"],
-		["Premium Stones", "World 1&2", "World 3", "World 4", "World 5", "World 6", "World 7"]
+		["World 1&2", "World 3", "World 4", "World 5", "World 6", "World 7"]
 	]
 
 	ninjaInfo = 12

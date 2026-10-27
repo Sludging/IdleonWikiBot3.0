@@ -1,7 +1,7 @@
 from typing import Dict, Union, Callable
 
 from definitions.master.IdleonModel import IdleonModel
-from helpers.CustomTypes import Integer
+from helpers.CustomTypes import Boolean, Integer
 
 
 class GemShopItem(IdleonModel):
@@ -15,6 +15,10 @@ class GemShopItem(IdleonModel):
 	maxPurchases: Integer
 	qty: Integer
 	costIncrement: Integer
+	groupId: Integer
+	sectionId: Integer
+	slot: Integer
+	isOffer: Boolean
 
 	def sortKey(self) -> str:
 		return self.section
@@ -35,4 +39,4 @@ class GemShopItem(IdleonModel):
 		}
 
 	def isFiller(self) -> bool:
-		return self.name == "Blank"
+		return not self.isOffer.v

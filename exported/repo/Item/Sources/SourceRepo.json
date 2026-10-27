@@ -3619,7 +3619,6 @@
                 "txtName": "Task Unlocks Tab 5"
             },
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"},
             {
                 "wikiName": "[[Alchemy#Level up Gift|Level up Gift]]",
                 "txtName": "Alchemy: Level up Gift"
@@ -17361,13 +17360,6 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "Blank": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
     "StonePremSTR": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
@@ -19687,20 +19679,6 @@
     "DungEquipmentRings4": {
         "sources": [
             {"wikiName": "[[Dungeons]]", "txtName": "Dungeons"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "Timecandy0": {
-        "sources": [
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "Timecandy#": {
-        "sources": [
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}
         ],
         "recipeFrom": [],
         "questAss": []

@@ -160,9 +160,12 @@ class SourceRepo(Repository[Sources]):
 
 	@classmethod
 	def addGemShop(cls):
-		for item, _ in GemShopRepo.items():
-			if not ItemDetailRepo.contains(item):
+		seen = set()
+		for _, data in GemShopRepo.items():
+			item = data.name
+			if not data.isOffer.v or item in seen or not ItemDetailRepo.contains(item):
 				continue
+			seen.add(item)
 			cls.addToSource(item, Source(
 				wikiName = "[[Gem Shop]]",
 				txtName = "Gem Shop"
@@ -332,16 +335,17 @@ class SourceRepo(Repository[Sources]):
 	@classmethod
 	def addSkullShop(cls):
 		for name, data in SkullShopRepo.items():
-			if "floor" not in data.description.lower():
+			if not data.dropsItem.v:
 				continue
-			if "#" in data.rewardId:
-				for i in range(5):
-					rew = data.rewardId.replace("#", str(i))
+			if "#" in data.itemIdOrPattern:
+				for i in range(1, 4):
+					rew = data.itemIdOrPattern.replace("#", str(i))
 					cls.addToSource(rew, Source(
 						txtName = "Killroy Shop",
 						wikiName = f"[[Skull Shop]]"
 					))
-			cls.addToSource(data.rewardId, Source(
-				txtName = "Killroy Shop",
-				wikiName = f"[[Skull Shop]]"
-			))
+			else:
+				cls.addToSource(data.itemIdOrPattern, Source(
+					txtName = "Killroy Shop",
+					wikiName = f"[[Skull Shop]]"
+				))

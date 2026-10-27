@@ -24,6 +24,7 @@ from repositories.misc.CompanionRepo import CompanionRepo
 from repositories.misc.FriendBonusRepo import FriendBonusRepo
 from repositories.misc.ConstellationsRepo import ConstellationsRepo
 from repositories.misc.GemShopRepo import GemShopRepo
+from repositories.misc.SkullShopRepo import SkullShopRepo
 from repositories.misc.GrimoireUpgradeRepo import GrimoireUpgradeRepo
 from repositories.misc.CompassUpgradeRepo import CompassUpgradeRepo
 from repositories.misc.TesseractUpgradeRepo import TesseractUpgradeRepo
@@ -52,6 +53,13 @@ from repositories.misc.world2.FishPoolRepo import FishPoolRepo
 from repositories.misc.world2.PostOfficeRepo import PostOfficeRepo
 from repositories.misc.world2.ShimmerBonusRepo import ShimmerBonusRepo
 from repositories.misc.world2.ShimmerChallengeRepo import ShimmerChallengeRepo
+from repositories.misc.world2.ExpeditionIslandRepo import ExpeditionIslandRepo
+from repositories.misc.world2.ExpeditionUnlockCostRepo import ExpeditionUnlockCostRepo
+from repositories.misc.world2.TrashIslandRewardRepo import TrashIslandRewardRepo
+from repositories.misc.world2.RandoIslandRewardRepo import RandoIslandRewardRepo
+from repositories.misc.world2.FractalIslandRewardRepo import FractalIslandRewardRepo
+from repositories.misc.world2.KillroyRoomPoolRepo import KillroyRoomPoolRepo
+from repositories.misc.world2.KillroyRunUpgradeRepo import KillroyRunUpgradeRepo
 from repositories.misc.world2.PostOfficeUpgradesRepo import PostOfficeUpgradesRepo
 from repositories.misc.world2.SigilRepo import SigilRepo
 from repositories.misc.world3.CogMatrixRepo import CogMatrixRepo
@@ -160,6 +168,7 @@ from repositories.misc.world7.CoralReefFishRepo import CoralReefFishRepo
 from repositories.misc.world7.TomeEpilogueBonusRepo import TomeEpilogueBonusRepo
 from repositories.misc.world7.VoteBonusRepo import VoteBonusRepo
 from repositories.misc.world7.MeritocratyBonusRepo import MeritocratyBonusRepo
+from repositories.misc.BallotRotationRepo import BallotRotationRepo
 from repositories.misc.world7.EventShopBonusRepo import EventShopBonusRepo
 from repositories.misc.world5.hole.HoleJarRepo import HoleJarRepo
 from repositories.misc.world5.hole.HoleJarBonusRepo import HoleJarBonusRepo
@@ -175,7 +184,9 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             GuildBonusRepo, MapMetadataRepo, EquipmentMetadataRepo, RandoList2Repo,
             AnvilRepo, ArenaBonusRepo, ChipRepo, CookingMasteryRepo, CookingMetadataRepo, InfiniteTerritoryRepo, JewelRepo, LabBonusRepo, MealRepo, PetGeneRepo,
             PetStatRepo, PetUpgradeRepo, TerritoryFightRepo, BossDetailRepo, CardSetRepo, CardSetBonusRepo, EctBonusRepo, FishPoolRepo, TrapBoxRepo,
-            ShimmerBonusRepo, ShimmerChallengeRepo,
+            ShimmerBonusRepo, ShimmerChallengeRepo, ExpeditionIslandRepo, ExpeditionUnlockCostRepo,
+            TrashIslandRewardRepo, RandoIslandRewardRepo, FractalIslandRewardRepo,
+            SkullShopRepo, KillroyRoomPoolRepo, KillroyRunUpgradeRepo,
             ArcadeBonusRepo, SigilRepo, TaskShopDescRepo, TaskDescriptionRepo, ColosseumRepo, ArtifactRepo,
             CaptainBonusRepo, DivinityStyleRepo, GamingBoxRepo, GamingSpeciesRepo, GamingImportRepo, GamingMetadataRepo, GamingUpgradeRepo, GodInfoRepo, IslandInfoRepo,
             SlabItemSortRepo, GamingSuperbitsRepo, GamingPaletteRepo, CompanionRepo, AtomColliderRepo, CogMatrixRepo, WeeklyBossRepo, WeeklyActionRepo,
@@ -191,7 +202,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             RoyalArmoryUpgradeRepo, RoyalStatueRepo,
             OrbletMarketBonusRepo,
             LegendTalentsRepo, LegendTalentMetadataRepo, BigFishBonusRepo, BubbaCharismaBonusRepo, BubbaGiftRepo, BubbaMegafleshRepo, ClamworksBonusRepo, ClamworksRewardRepo,
-            CoralReefUpgradeRepo, DancingCoralBonusRepo, TomeEpilogueBonusRepo, VoteBonusRepo, MeritocratyBonusRepo,
+            CoralReefUpgradeRepo, DancingCoralBonusRepo, TomeEpilogueBonusRepo, VoteBonusRepo, MeritocratyBonusRepo, BallotRotationRepo,
             MenagerieMissionRepo, MenagerieUnlockRepo, MenagerieBonusRepo, CoralKidUpgradeRepo, CoralReefFishRepo,
             MenagerieJellyfishRepo,
             EventShopBonusRepo, HoleJarRepo, HoleJarBonusRepo, OrionUpgradeRepo, PoppyUpgradeRepo,

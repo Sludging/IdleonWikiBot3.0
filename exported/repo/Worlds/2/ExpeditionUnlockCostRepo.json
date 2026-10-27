@@ -1,0 +1,8 @@
+{
+    "0": {"ownedCount": 0, "additionalCost": 0},
+    "1": {"ownedCount": 1, "additionalCost": 15},
+    "2": {"ownedCount": 2, "additionalCost": 45},
+    "3": {"ownedCount": 3, "additionalCost": 100},
+    "4": {"ownedCount": 4, "additionalCost": 200},
+    "5": {"ownedCount": 5, "additionalCost": 500}
+}

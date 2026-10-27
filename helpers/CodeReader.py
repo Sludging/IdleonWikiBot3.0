@@ -170,7 +170,48 @@ class IdleonReader:
 		self.codeReader.addSection("RandoListo2 = function ()", "RandoList2")
 		self.codeReader.addSection("SigilDesc = function ()", "SigilDesc")
 		self.codeReader.addSection("SkullShopDesc = function ()", "SkullShop")
+		self.codeReader.addSection("_customEvent_IslandStuff: function () {", "ExpeditionIslandRefresh", '-1 != this._TRIGGEREDtext.indexOf("a")')
+		self.codeReader.addSection(
+			r'(?=this\._DL1\.push\("Trade_garbage_that_washs_up_each_day_for_items"\))',
+			"ExpeditionIslandIdentity", "this._GenINFO.push(0)", regexStart = True,
+		)
+		self.codeReader.addSection(
+			'this._GenINFO.push(a.engine.getGameAttribute("NONdummies")[58])',
+			"ExpeditionRewardCosts", "this._GenINFO.push(0)",
+		)
+		self.codeReader.addSection(
+			r'_event_Released: function \(\) \{\s*if \(this\.wrapper\.enabled\) \{\s*if \("zFishingD" == c\.getCurrentSceneName\(\)\) \{',
+			"ExpeditionRewardPurchases", '((this._TRIGGEREDtext = "f"), this._customEvent_IslandStuff());',
+			regexStart = True,
+		)
+		self.codeReader.addSection(
+			r'(?=this\._DL1\.push\("1_in_100000_chance_for_Trophy_per_hr_of_Nothing_AFK"\))',
+			"FractalIslandRewards", "s = this._GenINFO[25].length", regexStart = True,
+		)
 		self.codeReader.addSection("MapName = function ()", "MapInternal")
+
+		# Ballot rotation constants, isolated from the surrounding initialization and UI events.
+		for categoryKey, percentKey, sectionPrefix, multiplierKey in (
+			("voteCategories", "votePercent", "BonusBallotRotation", "VotingBonuszMulti"),
+			("voteCat2", "votePercent2", "MultiMeritocracyRotation", "MeritocBonuszMulti"),
+		):
+			self.codeReader.addSection(
+				rf'getServerVarLoadList\("{categoryKey}"\)\[3\]\),'
+				rf'[^;{{}}]*?getServerVarLoadList\("{percentKey}"\)\[2\]\),\s*'
+				r'this\._GenINFO\.push\(\d+\),\s*'
+				r'(?:[A-Za-z_$][\w$]*\.runLater\(\s*\d+,\s*'
+				r'function\s*\([^)]*\)\s*\{[^{}]*\},\s*this\.actor\s*\),\s*)?'
+				r'this\._GenINFO\.push\(this\._GenINFO\[\d+\]\[0\]\),\s*'
+				r'(?:\([A-Za-z_$][\w$]*\.engine\.getGameAttribute\("OptionsListAccount"\)'
+				r'\[\d+\]\s*=\s*this\._GenINFO\[\d+\]\),\s*)?'
+				r'this\._GenINFO\.push\(',
+				f"{sectionPrefix}Offset", ")", regexStart = True,
+			)
+			self.codeReader.addSection(
+				r'_customBlock_timeDisp2\(\s*'
+				rf'(?=\d+\s*-\s*\([^;{{}}]*?_customBlock_Summoning\("{multiplierKey}")',
+				f"{sectionPrefix}Period", ")))", regexStart = True,
+			)
 
 		self.codeReader.addSection("CogMatrices = function ()", "CogMatrices")
 		self.codeReader.addSection("AtomInfo = function ()", "AtomInfo")

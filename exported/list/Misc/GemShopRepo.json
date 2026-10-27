@@ -1,6 +1,6 @@
 [
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "Quest90",
         "mtxName": "2 Hour Lantern",
         "itemDisplayName": "Blinding Lantern",
@@ -9,10 +9,14 @@
         "no": 0,
         "maxPurchases": 8,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "GemP40",
         "mtxName": "Parallel Villagers",
         "itemDisplayName": "",
@@ -21,10 +25,14 @@
         "no": 1,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "GemP41",
         "mtxName": "Resource Boost",
         "itemDisplayName": "",
@@ -33,10 +41,14 @@
         "no": 2,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 15
+        "costIncrement": 15,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -45,10 +57,14 @@
         "no": 3,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 3,
+        "isOffer": false
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "GemP42",
         "mtxName": "Conjuror Pts",
         "itemDisplayName": "",
@@ -57,10 +73,14 @@
         "no": 4,
         "maxPurchases": 12,
         "qty": 0,
-        "costIncrement": 15
+        "costIncrement": 15,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "GemP43",
         "mtxName": "Opal",
         "itemDisplayName": "",
@@ -69,10 +89,14 @@
         "no": 5,
         "maxPurchases": 60,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -81,10 +105,14 @@
         "no": 6,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 6,
+        "isOffer": false
     },
     {
-        "section": "Hats",
+        "section": "Caverns",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -93,10 +121,14 @@
         "no": 7,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 0,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Quest72",
         "mtxName": "Bottled Wind",
         "itemDisplayName": "Bottled Wind",
@@ -105,10 +137,14 @@
         "no": 128,
         "maxPurchases": 4,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Quest73",
         "mtxName": "Gaming Fertilizer",
         "itemDisplayName": "Gaming Fertilizer",
@@ -117,10 +153,14 @@
         "no": 132,
         "maxPurchases": 2,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "GemP30",
         "mtxName": "Sand Of Time",
         "itemDisplayName": "Sand of Time",
@@ -129,10 +169,14 @@
         "no": 138,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Quest81",
         "mtxName": "Compost Bag",
         "itemDisplayName": "Compost Bag",
@@ -141,10 +185,14 @@
         "no": 150,
         "maxPurchases": 2,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Quest82",
         "mtxName": "Summoner Stone",
         "itemDisplayName": "Summoner Stone",
@@ -153,10 +201,14 @@
         "no": 151,
         "maxPurchases": 9,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Quest108",
         "mtxName": "Stamina Battery",
         "itemDisplayName": "Stamina Battery",
@@ -165,10 +217,14 @@
         "no": 13,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -177,10 +233,14 @@
         "no": 14,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 6,
+        "isOffer": false
     },
     {
-        "section": "Chat Rings",
+        "section": "Time Skips",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -189,10 +249,14 @@
         "no": 15,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 1,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremSTR",
         "mtxName": "Str Stone",
         "itemDisplayName": "Premium STR Stone",
@@ -201,10 +265,14 @@
         "no": 95,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremAGI",
         "mtxName": "Agi Stone",
         "itemDisplayName": "Premium AGI Stone",
@@ -213,10 +281,14 @@
         "no": 96,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremWIS",
         "mtxName": "Wis Stone",
         "itemDisplayName": "Premium WIS Stone",
@@ -225,10 +297,14 @@
         "no": 97,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremLUK",
         "mtxName": "Luk Stone",
         "itemDisplayName": "Premium LUK Stone",
@@ -237,10 +313,14 @@
         "no": 98,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -249,10 +329,14 @@
         "no": 99,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 4,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "Ht",
         "mtxName": "Hat Premiumifier",
         "itemDisplayName": "Hat Premiumifier",
@@ -261,10 +345,14 @@
         "no": 100,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremStatswap",
         "mtxName": "Premium Hat Swapper",
         "itemDisplayName": "Premium Bonus Swapper",
@@ -273,10 +361,14 @@
         "no": 101,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "StonePremRestore",
         "mtxName": "Premium Stone Refund",
         "itemDisplayName": "Premium Stone Refunder",
@@ -285,10 +377,14 @@
         "no": 102,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 2,
+        "slot": 7,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -297,10 +393,14 @@
         "no": 16,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 0,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -309,10 +409,14 @@
         "no": 17,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 1,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -321,10 +425,14 @@
         "no": 18,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 2,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -333,10 +441,14 @@
         "no": 19,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 3,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -345,10 +457,14 @@
         "no": 20,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 4,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -357,10 +473,14 @@
         "no": 21,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 5,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -369,10 +489,14 @@
         "no": 22,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 6,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -381,10 +505,14 @@
         "no": 23,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 3,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -393,10 +521,14 @@
         "no": 32,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 0,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -405,10 +537,14 @@
         "no": 33,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 1,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -417,10 +553,14 @@
         "no": 34,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 2,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -429,10 +569,14 @@
         "no": 35,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 3,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -441,10 +585,14 @@
         "no": 36,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 4,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -453,10 +601,14 @@
         "no": 37,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 5,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -465,10 +617,14 @@
         "no": 38,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 6,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentHats1",
         "mtxName": "Name Of Item",
         "itemDisplayName": "Farmer Brim",
@@ -477,10 +633,14 @@
         "no": 39,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 4,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat1",
         "mtxName": "Lovers Chat Ring",
         "itemDisplayName": "Love Ring",
@@ -489,10 +649,14 @@
         "no": 24,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat2",
         "mtxName": "All Natural Chat Ring",
         "itemDisplayName": "Leafy Ring",
@@ -501,10 +665,14 @@
         "no": 25,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat4",
         "mtxName": "Bandit Bob Chat Ring",
         "itemDisplayName": "Bob Ring",
@@ -513,10 +681,14 @@
         "no": 26,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat5",
         "mtxName": "Bubble Pop Chat Ring",
         "itemDisplayName": "Bubble Ring",
@@ -525,10 +697,14 @@
         "no": 27,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat6",
         "mtxName": "Eyes Of Cthulu Chat Ring",
         "itemDisplayName": "Cthulu's Ring",
@@ -537,10 +713,14 @@
         "no": 28,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat3",
         "mtxName": "Money Talks Chat Ring",
         "itemDisplayName": "Wealth Ring",
@@ -549,10 +729,14 @@
         "no": 31,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "EquipmentRingsChat9",
         "mtxName": "Honk Ring",
         "itemDisplayName": "HONK Ring",
@@ -561,10 +745,14 @@
         "no": 29,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "Blank",
+        "section": "",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -573,7 +761,11 @@
         "no": 30,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 0,
+        "sectionId": 5,
+        "slot": 7,
+        "isOffer": false
     },
     {
         "section": "Time Candy",
@@ -585,7 +777,11 @@
         "no": 47,
         "maxPurchases": 4,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Time Candy",
@@ -597,7 +793,11 @@
         "no": 48,
         "maxPurchases": 4,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Time Candy",
@@ -609,7 +809,11 @@
         "no": 49,
         "maxPurchases": 4,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Time Candy",
@@ -621,7 +825,11 @@
         "no": 50,
         "maxPurchases": 4,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 3,
+        "isOffer": true
     },
     {
         "section": "Time Candy",
@@ -633,7 +841,11 @@
         "no": 51,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 4,
+        "isOffer": false
     },
     {
         "section": "Time Candy",
@@ -645,7 +857,11 @@
         "no": 52,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 5,
+        "isOffer": false
     },
     {
         "section": "Time Candy",
@@ -657,7 +873,11 @@
         "no": 53,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 6,
+        "isOffer": false
     },
     {
         "section": "Time Candy",
@@ -669,7 +889,11 @@
         "no": 54,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 0,
+        "slot": 7,
+        "isOffer": false
     },
     {
         "section": "Inventory & Storage",
@@ -681,7 +905,11 @@
         "no": 55,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 25
+        "costIncrement": 25,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -693,7 +921,11 @@
         "no": 56,
         "maxPurchases": 12,
         "qty": 1,
-        "costIncrement": 25
+        "costIncrement": 25,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -705,7 +937,11 @@
         "no": 58,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 25
+        "costIncrement": 25,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -717,7 +953,11 @@
         "no": 59,
         "maxPurchases": 2,
         "qty": 0,
-        "costIncrement": 300
+        "costIncrement": 300,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 3,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -729,7 +969,11 @@
         "no": 60,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 4,
+        "isOffer": false
     },
     {
         "section": "Inventory & Storage",
@@ -741,7 +985,11 @@
         "no": 109,
         "maxPurchases": 10,
         "qty": 1,
-        "costIncrement": 12
+        "costIncrement": 12,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 5,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -753,7 +1001,11 @@
         "no": 66,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 160
+        "costIncrement": 160,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 6,
+        "isOffer": true
     },
     {
         "section": "Inventory & Storage",
@@ -765,7 +1017,11 @@
         "no": 62,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 1,
+        "slot": 7,
+        "isOffer": false
     },
     {
         "section": "Dailies N' Resets",
@@ -777,7 +1033,11 @@
         "no": 71,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -789,7 +1049,11 @@
         "no": 72,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 50
+        "costIncrement": 50,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -801,7 +1065,11 @@
         "no": 73,
         "maxPurchases": 10,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -813,7 +1081,11 @@
         "no": 74,
         "maxPurchases": 3,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 3,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -825,7 +1097,11 @@
         "no": 75,
         "maxPurchases": 2,
         "qty": 1,
-        "costIncrement": 250
+        "costIncrement": 250,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 4,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -837,7 +1113,11 @@
         "no": 76,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 5,
+        "isOffer": true
     },
     {
         "section": "Dailies N' Resets",
@@ -849,7 +1129,11 @@
         "no": 77,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 6,
+        "isOffer": false
     },
     {
         "section": "Dailies N' Resets",
@@ -861,7 +1145,11 @@
         "no": 78,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 2,
+        "slot": 7,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -873,7 +1161,11 @@
         "no": 64,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -885,7 +1177,11 @@
         "no": 65,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -897,7 +1193,11 @@
         "no": 65,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -909,7 +1209,11 @@
         "no": 69,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 3,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -921,7 +1225,11 @@
         "no": 63,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 4,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -933,7 +1241,11 @@
         "no": 67,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 5,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -945,7 +1257,11 @@
         "no": 61,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 6,
+        "isOffer": true
     },
     {
         "section": "Cards",
@@ -957,7 +1273,11 @@
         "no": 70,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 3,
+        "slot": 7,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -969,7 +1289,11 @@
         "no": 79,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -981,7 +1305,11 @@
         "no": 80,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -993,7 +1321,11 @@
         "no": 81,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -1005,7 +1337,11 @@
         "no": 82,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 3,
+        "isOffer": false
     },
     {
         "section": "Goods & Services",
@@ -1017,7 +1353,11 @@
         "no": 84,
         "maxPurchases": 11,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 4,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -1029,7 +1369,11 @@
         "no": 86,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 5,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -1041,7 +1385,11 @@
         "no": 85,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 6,
+        "isOffer": true
     },
     {
         "section": "Goods & Services",
@@ -1053,7 +1401,11 @@
         "no": 83,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 4,
+        "slot": 7,
+        "isOffer": true
     },
     {
         "section": "Limited Specials",
@@ -1065,7 +1417,11 @@
         "no": 87,
         "maxPurchases": 20,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 0,
+        "isOffer": true
     },
     {
         "section": "Limited Specials",
@@ -1077,7 +1433,11 @@
         "no": 88,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 1,
+        "isOffer": true
     },
     {
         "section": "Limited Specials",
@@ -1089,7 +1449,11 @@
         "no": 89,
         "maxPurchases": 1,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 2,
+        "isOffer": true
     },
     {
         "section": "Limited Specials",
@@ -1101,7 +1465,11 @@
         "no": 90,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 3,
+        "isOffer": true
     },
     {
         "section": "Limited Specials",
@@ -1113,7 +1481,11 @@
         "no": 91,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 4,
+        "isOffer": false
     },
     {
         "section": "Limited Specials",
@@ -1125,7 +1497,11 @@
         "no": 92,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 5,
+        "isOffer": false
     },
     {
         "section": "Limited Specials",
@@ -1137,7 +1513,11 @@
         "no": 93,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 6,
+        "isOffer": false
     },
     {
         "section": "Limited Specials",
@@ -1149,10 +1529,14 @@
         "no": 94,
         "maxPurchases": 6,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 1,
+        "sectionId": 5,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP1",
         "mtxName": "Infinity Hammer",
         "itemDisplayName": "Infinite Forge",
@@ -1161,10 +1545,14 @@
         "no": 103,
         "maxPurchases": 1,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP4",
         "mtxName": "Brimstone Forge Slot",
         "itemDisplayName": "",
@@ -1173,10 +1561,14 @@
         "no": 104,
         "maxPurchases": 16,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP6",
         "mtxName": "Ivory Bubble Cauldrons",
         "itemDisplayName": "",
@@ -1185,10 +1577,14 @@
         "no": 105,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP7",
         "mtxName": "Bleach Liquid Cauldrons",
         "itemDisplayName": "",
@@ -1197,10 +1593,14 @@
         "no": 106,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP5",
         "mtxName": "Obol Storage Space",
         "itemDisplayName": "",
@@ -1209,10 +1609,14 @@
         "no": 57,
         "maxPurchases": 12,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP9",
         "mtxName": "Quality Obol Stack",
         "itemDisplayName": "Quality Obol Stack",
@@ -1221,10 +1625,14 @@
         "no": 107,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP10",
         "mtxName": "Marvelous Obol Stack",
         "itemDisplayName": "Marvelous Obol Stack",
@@ -1233,10 +1641,14 @@
         "no": 108,
         "maxPurchases": 100000,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "Premium Stones",
+        "section": "World 1&2",
         "name": "GemP17",
         "mtxName": "Sigil Supercharge",
         "itemDisplayName": "",
@@ -1245,10 +1657,14 @@
         "no": 110,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 0,
+        "slot": 7,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ1",
         "mtxName": "Crystal 3d Printer",
         "itemDisplayName": "Infinite Forge",
@@ -1257,10 +1673,14 @@
         "no": 111,
         "maxPurchases": 1,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ2",
         "mtxName": "More Sample Spaces",
         "itemDisplayName": "Infinite Forge",
@@ -1269,10 +1689,14 @@
         "no": 112,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ3",
         "mtxName": "Burning Bad Books",
         "itemDisplayName": "Infinite Forge",
@@ -1281,10 +1705,14 @@
         "no": 113,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 75
+        "costIncrement": 75,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ4",
         "mtxName": "Prayer Slots",
         "itemDisplayName": "Infinite Forge",
@@ -1293,10 +1721,14 @@
         "no": 114,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 75
+        "costIncrement": 75,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ5",
         "mtxName": "Zen Cogs",
         "itemDisplayName": "Infinite Forge",
@@ -1305,10 +1737,14 @@
         "no": 115,
         "maxPurchases": 8,
         "qty": 0,
-        "costIncrement": 125
+        "costIncrement": 125,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ6",
         "mtxName": "Cog Inventory Space",
         "itemDisplayName": "Infinite Forge",
@@ -1317,10 +1753,14 @@
         "no": 116,
         "maxPurchases": 20,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ7",
         "mtxName": "Tower Building Slots",
         "itemDisplayName": "Infinite Forge",
@@ -1329,10 +1769,14 @@
         "no": 117,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 100
+        "costIncrement": 100,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "World 1&2",
+        "section": "World 3",
         "name": "GemQ8",
         "mtxName": "Fluorescent Flaggies",
         "itemDisplayName": "Infinite Forge",
@@ -1341,10 +1785,14 @@
         "no": 118,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 75
+        "costIncrement": 75,
+        "groupId": 2,
+        "sectionId": 1,
+        "slot": 7,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ10",
         "mtxName": "Royal Egg Cap",
         "itemDisplayName": "Infinite Forge",
@@ -1353,10 +1801,14 @@
         "no": 119,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 50
+        "costIncrement": 50,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ11",
         "mtxName": "Richelin Kitchen",
         "itemDisplayName": "Infinite Forge",
@@ -1365,10 +1817,14 @@
         "no": 120,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ12",
         "mtxName": "Console Chip",
         "itemDisplayName": "Infinite Forge",
@@ -1377,10 +1833,14 @@
         "no": 121,
         "maxPurchases": 7,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ13",
         "mtxName": "Mainframe Jewel",
         "itemDisplayName": "Infinite Forge",
@@ -1389,10 +1849,14 @@
         "no": 122,
         "maxPurchases": 2,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ14",
         "mtxName": "Souped Up Tube",
         "itemDisplayName": "Infinite Forge",
@@ -1401,10 +1865,14 @@
         "no": 123,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 65
+        "costIncrement": 65,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ15",
         "mtxName": "Mob Storage",
         "itemDisplayName": "Infinite Forge",
@@ -1413,10 +1881,14 @@
         "no": 124,
         "maxPurchases": 12,
         "qty": 0,
-        "costIncrement": 55
+        "costIncrement": 55,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemQ16",
         "mtxName": "Fenceyard Space",
         "itemDisplayName": "Infinite Forge",
@@ -1425,10 +1897,14 @@
         "no": 125,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 45
+        "costIncrement": 45,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "World 3",
+        "section": "World 4",
         "name": "GemP56",
         "mtxName": "New Meal",
         "itemDisplayName": "",
@@ -1437,10 +1913,14 @@
         "no": 126,
         "maxPurchases": 100000,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 2,
+        "slot": 7,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP20",
         "mtxName": "Miracle Chest",
         "itemDisplayName": "Infinite Forge",
@@ -1449,10 +1929,14 @@
         "no": 127,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP53",
         "mtxName": "Davey Jones Training",
         "itemDisplayName": "",
@@ -1461,10 +1945,14 @@
         "no": 8,
         "maxPurchases": 8,
         "qty": 0,
-        "costIncrement": 10
+        "costIncrement": 10,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP21",
         "mtxName": "Chest Sluggo",
         "itemDisplayName": "Infinite Forge",
@@ -1473,10 +1961,14 @@
         "no": 129,
         "maxPurchases": 12,
         "qty": 0,
-        "costIncrement": 30
+        "costIncrement": 30,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP26",
         "mtxName": "Ancient Artifact",
         "itemDisplayName": "",
@@ -1485,10 +1977,14 @@
         "no": 134,
         "maxPurchases": 2,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP22",
         "mtxName": "Divinity Sparkie",
         "itemDisplayName": "Infinite Forge",
@@ -1497,10 +1993,14 @@
         "no": 130,
         "maxPurchases": 8,
         "qty": 0,
-        "costIncrement": 50
+        "costIncrement": 50,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP23",
         "mtxName": "Golden Sprinkler",
         "itemDisplayName": "Infinite Forge",
@@ -1509,10 +2009,14 @@
         "no": 131,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 25
+        "costIncrement": 25,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP24",
         "mtxName": "Lava Sprouts",
         "itemDisplayName": "Infinite Forge",
@@ -1521,10 +2025,14 @@
         "no": 133,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "World 4",
+        "section": "World 5",
         "name": "GemP57",
         "mtxName": "Snehebatu Link",
         "itemDisplayName": "",
@@ -1533,10 +2041,14 @@
         "no": 9,
         "maxPurchases": 1,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 3,
+        "slot": 7,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP27",
         "mtxName": "Plot Of Land",
         "itemDisplayName": "",
@@ -1545,10 +2057,14 @@
         "no": 135,
         "maxPurchases": 12,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP28",
         "mtxName": "Pristine Charm",
         "itemDisplayName": "",
@@ -1557,10 +2073,14 @@
         "no": 136,
         "maxPurchases": 2,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP29",
         "mtxName": "Shroom Familiar",
         "itemDisplayName": "",
@@ -1569,10 +2089,14 @@
         "no": 137,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 10
+        "costIncrement": 10,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP54",
         "mtxName": "Novelty Jade Coins",
         "itemDisplayName": "",
@@ -1581,10 +2105,14 @@
         "no": 10,
         "maxPurchases": 7,
         "qty": 0,
-        "costIncrement": 20
+        "costIncrement": 20,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP31",
         "mtxName": "Instagrow Generator",
         "itemDisplayName": "",
@@ -1593,10 +2121,14 @@
         "no": 139,
         "maxPurchases": 8,
         "qty": 0,
-        "costIncrement": 50
+        "costIncrement": 50,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP32",
         "mtxName": "Life Refill",
         "itemDisplayName": "",
@@ -1605,10 +2137,14 @@
         "no": 140,
         "maxPurchases": 15,
         "qty": 0,
-        "costIncrement": 9
+        "costIncrement": 9,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "GemP55",
         "mtxName": "King Of All Winners",
         "itemDisplayName": "",
@@ -1617,10 +2153,14 @@
         "no": 11,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 20
+        "costIncrement": 20,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 6,
+        "isOffer": true
     },
     {
-        "section": "World 5",
+        "section": "World 6",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -1629,10 +2169,14 @@
         "no": 12,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 4,
+        "slot": 7,
+        "isOffer": false
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "GemP48",
         "mtxName": "Gallery Showcases",
         "itemDisplayName": "",
@@ -1641,10 +2185,14 @@
         "no": 40,
         "maxPurchases": 6,
         "qty": 0,
-        "costIncrement": 20
+        "costIncrement": 20,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 0,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "GemP49",
         "mtxName": "More Coral",
         "itemDisplayName": "",
@@ -1653,10 +2201,14 @@
         "no": 41,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 15
+        "costIncrement": 15,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 1,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "GemP50",
         "mtxName": "Legend Talent Pts",
         "itemDisplayName": "",
@@ -1665,10 +2217,14 @@
         "no": 42,
         "maxPurchases": 5,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 2,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "GemP51",
         "mtxName": "Super Auto Mode",
         "itemDisplayName": "",
@@ -1677,10 +2233,14 @@
         "no": 43,
         "maxPurchases": 4,
         "qty": 0,
-        "costIncrement": 40
+        "costIncrement": 40,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 3,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "GemP52",
         "mtxName": "Bling Bags",
         "itemDisplayName": "",
@@ -1689,10 +2249,14 @@
         "no": 44,
         "maxPurchases": 8,
         "qty": 0,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 4,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "Quest116",
         "mtxName": "Professional Papers",
         "itemDisplayName": "",
@@ -1701,10 +2265,14 @@
         "no": 45,
         "maxPurchases": 10,
         "qty": 0,
-        "costIncrement": 30
+        "costIncrement": 30,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 5,
+        "isOffer": true
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -1713,10 +2281,14 @@
         "no": 46,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 6,
+        "isOffer": false
     },
     {
-        "section": "World 6",
+        "section": "World 7",
         "name": "Blank",
         "mtxName": "Name Of Item",
         "itemDisplayName": "ERROR",
@@ -1725,6 +2297,10 @@
         "no": 47,
         "maxPurchases": 1,
         "qty": 1,
-        "costIncrement": 0
+        "costIncrement": 0,
+        "groupId": 2,
+        "sectionId": 5,
+        "slot": 7,
+        "isOffer": false
     }
 ]
