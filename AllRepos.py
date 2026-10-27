@@ -30,6 +30,7 @@ from repositories.misc.CompassUpgradeRepo import CompassUpgradeRepo
 from repositories.misc.TesseractUpgradeRepo import TesseractUpgradeRepo
 from repositories.misc.GuildBonusRepo import GuildBonusRepo
 from repositories.misc.MapMetadataRepo import MapMetadataRepo
+from repositories.misc.MapTransitionsRepo import MapTransitionsRepo
 from repositories.misc.EquipmentMetadataRepo import EquipmentMetadataRepo
 from repositories.misc.GuildTaskRepo import GuildTaskRepo
 from repositories.misc.TaskDescriptionsRepo import TaskDescriptionRepo
@@ -181,7 +182,7 @@ from repositories.misc.world7.GlimboTradeRepo import GlimboTradeRepo
 AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo, CosmoUpgradeRepo, SpecificItemRepo, EnemyRepo, DropTableRepo, NpcRepo, QuestMetadataRepo, RecipeRepo, BubbleRepo, AlchemyVialRepo, TalentTreeRepo, ClassProgressionRepo,
             UpgradeVaultRepo, GrimoireUpgradeRepo, CompassUpgradeRepo, TesseractUpgradeRepo, EmperorBonusRepo, PostOfficeUpgradesRepo, PostOfficeRepo, VendorRepo, PrayerRepo, GemShopRepo, BuildingRepo, ShrineRepo,
             RefineryCostRepo, BribeRepo, ConstellationsRepo, DungEnemyRepo, DungItemRepo, AchievementRepo, AchievementMetadataRepo,
-            GuildBonusRepo, MapMetadataRepo, EquipmentMetadataRepo, RandoList2Repo,
+            GuildBonusRepo, MapMetadataRepo, MapTransitionsRepo, EquipmentMetadataRepo, RandoList2Repo,
             AnvilRepo, ArenaBonusRepo, ChipRepo, CookingMasteryRepo, CookingMetadataRepo, InfiniteTerritoryRepo, JewelRepo, LabBonusRepo, MealRepo, PetGeneRepo,
             PetStatRepo, PetUpgradeRepo, TerritoryFightRepo, BossDetailRepo, CardSetRepo, CardSetBonusRepo, EctBonusRepo, FishPoolRepo, TrapBoxRepo,
             ShimmerBonusRepo, ShimmerChallengeRepo, ExpeditionIslandRepo, ExpeditionUnlockCostRepo,

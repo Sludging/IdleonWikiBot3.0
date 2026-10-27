@@ -92,6 +92,8 @@ class IdleonReader:
 		self.codeReader.addSection("MapDispName = function", "MapNames")
 		self.codeReader.addSection("MapAFKtarget = function ()", "MapEnemies")
 		self.codeReader.addSection("MapDetails = function ()", "MapPortals")
+		self.codeReader.addSection("SceneTransitions = function ()", "SceneTransitions")
+		self.codeReader.addSection("MapMulticharReq = function ()", "MapMulticharReq")
 		self.codeReader.addSection("NonAFKscreens = function ()", "NonAFKscreens")
 		self.codeReader.addSection("PostOfficePossibleOrders = function ()", "PostOffice")
 		self.codeReader.addSection("FishToolkitInfo = function ()", "FishToolkit")
