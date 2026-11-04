@@ -6,3 +6,4 @@ class CoralKidUpgrade(IdleonModel):
     index: Integer
     description: str
     mode: str
+    requiredTotalDivinityLevel: Integer

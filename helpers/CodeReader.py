@@ -359,6 +359,7 @@ class IdleonReader:
 
 		#Spelunking
 		self.codeReader.addSection("Spelunky = function ()", "Spelunking")
+		self.codeReader.addSection('this._GenINFO[118] = "', "CoralKidDivinityRequirements", '"')
 		self.codeReader.addSection("SpelunkChapters = function ()", "SpelunkChapters")
 		self.codeReader.addSection("SpelunkUpg = function ()", "SpelunkUpg")
 		self.codeReader.addSection("SpelunkRocks = function ()", "SpelunkRocks")
