@@ -8487,6 +8487,27 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentCape23": {
+        "internalName": "EquipmentCape23",
+        "displayName": "Lovely Balloon",
+        "sellPrice": 1,
+        "typeGen": "aCape",
+        "Type": "Cape",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 20,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "250% Drop Rate",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "StampA1": {
         "internalName": "StampA1",
         "displayName": "Sword Stamp",
@@ -9832,7 +9853,7 @@
             "mCostExp": 2,
             "startingCost": 35000,
             "cCostExp": 1.4,
-            "i10": -1,
+            "i10": 1,
             "upgradeText": "{} Mining Efficiency",
             "i12": 0
         }

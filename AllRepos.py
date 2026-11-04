@@ -65,6 +65,7 @@ from repositories.misc.world2.PostOfficeUpgradesRepo import PostOfficeUpgradesRe
 from repositories.misc.world2.SigilRepo import SigilRepo
 from repositories.misc.world3.CogMatrixRepo import CogMatrixRepo
 from repositories.misc.world3.AtomColliderRepo import AtomColliderRepo
+from repositories.misc.world3.LibraryMetadataRepo import LibraryMetadataRepo
 from repositories.misc.world3.BuildingRepo import BuildingRepo
 from repositories.misc.world3.PrayerRepo import PrayerRepo
 from repositories.misc.world3.ShrineRepo import ShrineRepo
@@ -190,7 +191,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             SkullShopRepo, KillroyRoomPoolRepo, KillroyRunUpgradeRepo,
             ArcadeBonusRepo, SigilRepo, TaskShopDescRepo, TaskDescriptionRepo, ColosseumRepo, ArtifactRepo,
             CaptainBonusRepo, DivinityStyleRepo, GamingBoxRepo, GamingSpeciesRepo, GamingImportRepo, GamingMetadataRepo, GamingUpgradeRepo, GodInfoRepo, IslandInfoRepo,
-            SlabItemSortRepo, GamingSuperbitsRepo, GamingPaletteRepo, CompanionRepo, AtomColliderRepo, CogMatrixRepo, WeeklyBossRepo, WeeklyActionRepo,
+            SlabItemSortRepo, GamingSuperbitsRepo, GamingPaletteRepo, CompanionRepo, AtomColliderRepo, CogMatrixRepo, LibraryMetadataRepo, WeeklyBossRepo, WeeklyActionRepo,
             FriendBonusRepo, 
             WeeklyShopRepo, DreamChallengeRepo, DreamUpgradeRepo, SummonUpgradeRepo, SummonEssenceRepo, NinjaUpgradeRepo, JadeUpgradeRepo,
             MarketInfoRepo, SeedInfoRepo, FarmingStickerRepo, FarmingLandRankUpgradeRepo, FarmingMetadataRepo, SummonEnemyRepo, SummonStoneBossMetadataRepo, SummonUnitRepo, NinjaItemRepo, NinjaFloorRepo, FeatherRepo, TomeRepo, TomeBonusRepo,

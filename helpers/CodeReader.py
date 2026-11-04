@@ -153,6 +153,14 @@ class IdleonReader:
 		self.codeReader.addSection('"Boosts_your_Cooking_Mastery_EXP_gains_by_+{%_per_POW_10', "CookingMasteryDescriptions", '"')
 		self.codeReader.addSection('"CookingNewKitchenCoinCost"', "CookingKitchenCosts", '"CookingMealMaxLVlol"')
 		self.codeReader.addSection('"RibbonsMaxLV"', "CookingRibbonMaxLevel", ";")
+		self.codeReader.addSection('"BookReqTime" ==', "LibraryCharge", '"minBookLv" ==')
+		self.codeReader.addSection('"maxBookLv" ==', "LibraryMaximum", '"ConstructHUDhideText" ==')
+		self.codeReader.addSection('if ("VIPmembership" ==', "LibraryMembership", ";")
+		self.codeReader.addSection('if ("VIPlibbooksowned" ==', "LibraryVipCap", 'if ("filler" ==')
+		self.codeReader.addSection(
+			r'(?=_customBlock_Labb\("VIPlibbooksowned",\s*"0",\s*0,\s*0\)\s*&&\s*\(this\._GenINFO\[\d+\])',
+			"LibraryVipCheckout", "_customBlock_Reg_ach_add_status", regexStart = True,
+		)
 		self.codeReader.addSection("PetGenes = function ()", "PetGenes")
 		self.codeReader.addSection("PetStats = function ()", "PetStats")
 		self.codeReader.addSection("TerritoryInfo = function ()", "TerrInfo")

@@ -8,7 +8,7 @@ class EquipmentSets(IdleonModel):
 	armors: List[str]
 	tools: List[str]
 	weapons: List[str]
-	toolsRequired: Boolean
+	toolsRequired: Integer
 	weaponRequired: Boolean
 	bonusValue: Numeric
 	description: str
