@@ -7,3 +7,4 @@ class BellImprovement(IdleonModel):
 	baseValue: str
 	bonus: str
 	resource: str 
+	quantityCoefficient: Integer

@@ -1014,6 +1014,14 @@ export const initCardRepo = () => {
                 "bonus": 15,
                 "order": 35
             }),
+        new CardDataBase("SpelunkingCard6", <CardDataModel>{
+                "cardID": "F51",
+                "category": "Hard Resources",
+                "perTier": 4e+06,
+                "effect": "+{% Spelunking EXP",
+                "bonus": 30,
+                "order": 36
+            }),
         new CardDataBase("mushP", <CardDataModel>{
                 "cardID": "G1",
                 "category": "Hyperion Nebula",
@@ -1554,8 +1562,8 @@ export const initCardRepo = () => {
                 "cardID": "J22",
                 "category": "Shimmerfin Deep",
                 "perTier": 3e+07,
-                "effect": "+{% Drop Rate Multi",
-                "bonus": 1,
+                "effect": "+{% Lumi Hourly Gains (Passive)",
+                "bonus": 5,
                 "order": 22
             }),
         new CardDataBase("w7b11", <CardDataModel>{
@@ -1581,6 +1589,118 @@ export const initCardRepo = () => {
                 "effect": "+{% Damage Multi (Passive)",
                 "bonus": 1.5,
                 "order": 25
+            }),
+        new CardDataBase("Ore1", <CardDataModel>{
+                "cardID": "K1",
+                "category": "Extreme Resources",
+                "perTier": 10000,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 25,
+                "order": 1
+            }),
+        new CardDataBase("Ore2", <CardDataModel>{
+                "cardID": "K2",
+                "category": "Extreme Resources",
+                "perTier": 20000,
+                "effect": "+{% Mining EXP Multi (Passive)",
+                "bonus": 80,
+                "order": 2
+            }),
+        new CardDataBase("Ore3", <CardDataModel>{
+                "cardID": "K3",
+                "category": "Extreme Resources",
+                "perTier": 50000,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 50,
+                "order": 3
+            }),
+        new CardDataBase("Ore4", <CardDataModel>{
+                "cardID": "K4",
+                "category": "Extreme Resources",
+                "perTier": 100000,
+                "effect": "+{% Multi Ore Drop (Passive)",
+                "bonus": 5,
+                "order": 4
+            }),
+        new CardDataBase("Ore5", <CardDataModel>{
+                "cardID": "K5",
+                "category": "Extreme Resources",
+                "perTier": 200000,
+                "effect": "+{% Mining EXP Multi (Passive)",
+                "bonus": 150,
+                "order": 5
+            }),
+        new CardDataBase("Ore6", <CardDataModel>{
+                "cardID": "K6",
+                "category": "Extreme Resources",
+                "perTier": 350000,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 75,
+                "order": 6
+            }),
+        new CardDataBase("Ore7", <CardDataModel>{
+                "cardID": "K7",
+                "category": "Extreme Resources",
+                "perTier": 500000,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 100,
+                "order": 7
+            }),
+        new CardDataBase("Ore8", <CardDataModel>{
+                "cardID": "K8",
+                "category": "Extreme Resources",
+                "perTier": 1e+06,
+                "effect": "+{% Mining EXP Multi (Passive)",
+                "bonus": 250,
+                "order": 8
+            }),
+        new CardDataBase("Ore9", <CardDataModel>{
+                "cardID": "K9",
+                "category": "Extreme Resources",
+                "perTier": 2e+06,
+                "effect": "+{% Multi Ore Drop (Passive)",
+                "bonus": 7,
+                "order": 9
+            }),
+        new CardDataBase("Ore10", <CardDataModel>{
+                "cardID": "K10",
+                "category": "Extreme Resources",
+                "perTier": 2.5e+06,
+                "effect": "+{% Mining EXP Multi (Passive)",
+                "bonus": 300,
+                "order": 10
+            }),
+        new CardDataBase("Ore11", <CardDataModel>{
+                "cardID": "K11",
+                "category": "Extreme Resources",
+                "perTier": 5e+06,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 150,
+                "order": 11
+            }),
+        new CardDataBase("Ore12", <CardDataModel>{
+                "cardID": "K12",
+                "category": "Extreme Resources",
+                "perTier": 1e+07,
+                "effect": "+{% Mining EXP Multi (Passive)",
+                "bonus": 500,
+                "order": 12
+            }),
+        new CardDataBase("Ore13", <CardDataModel>{
+                "cardID": "K13",
+                "category": "Extreme Resources",
+                "perTier": 2e+07,
+                "effect": "+{% Mining Effncy Multi (Passive)",
+                "bonus": 200,
+                "order": 13
+            }),
+        new CardDataBase("Ore14", <CardDataModel>{
+                "cardID": "K14",
+                "category": "Extreme Resources",
+                "perTier": 3.5e+07,
+                "effect": "+{% Multi Ore Drop (Passive)",
+                "bonus": 18,
+                "order": 14
             }),
         new CardDataBase("frogP", <CardDataModel>{
                 "cardID": "X0",
@@ -2197,6 +2317,14 @@ export const initCardRepo = () => {
                 "effect": "+{% Gold Food Effect (Passive)",
                 "bonus": 5,
                 "order": 25
+            }),
+        new CardDataBase("fallEvent2", <CardDataModel>{
+                "cardID": "Y25",
+                "category": "Event",
+                "perTier": 5,
+                "effect": "+{% Total Damage (Passive)",
+                "bonus": 1,
+                "order": 26
             })    
 ]
 }

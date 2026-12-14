@@ -1,3 +1,4 @@
+import json
 import re
 import string
 from typing import Dict, Type, List
@@ -37,7 +38,7 @@ class ItemDetailRepo(Repository[CommonItem]):
 		}
 
 		reNames = r'.\.addNew(.*?)\("(.*?)", .\)'
-		reData = r'.\..\.(\S*?) = ?(?:"(.*?)"\)|(.*?)\))'
+		reData = r'.\..\.(\S*?) = ?(?:("(?:\\.|[^"\\])*")\)|(.*?)\))'
 		for j in range(len(cls.getSections())):
 			itemText = formatStr(cls.getSection(j), ["\n", "  "])
 			itemData = re.split(reNames, itemText)
@@ -48,7 +49,7 @@ class ItemDetailRepo(Repository[CommonItem]):
 					item = {}
 					for atr, val1, val2 in data:
 						if val1:
-							item[atr] = formatStr(val1, replaceUnderscores = True)
+							item[atr] = formatStr(json.loads(val1), replaceUnderscores = True)
 						else:
 							item[atr] = formatStr(val2, replaceUnderscores = True)
 					item["internalID"] = itemName

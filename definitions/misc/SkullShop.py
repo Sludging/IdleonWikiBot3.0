@@ -1,10 +1,11 @@
 from definitions.master.IdleonModel import IdleonModel
-from helpers.CustomTypes import Integer
+from helpers.CustomTypes import Boolean, Integer
 
 
 class SkullShop(IdleonModel):
-	description: str
-	baseCost: Integer
-	costInc: Integer
-	rewardId: str
-	qty: Integer
+	id: Integer
+	descriptionTemplate: str
+	skullCost: Integer
+	dropsItem: Boolean
+	itemIdOrPattern: str
+	rawQuantity: Integer

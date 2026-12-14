@@ -1,7 +1,8 @@
 from typing import List
 
 from definitions.misc.MapInfo import MapInfo
-from helpers.HelperFunctions import getFrom4dArray
+from helpers.HelperFunctions import getFrom4dArray, getFromSplit
+from repositories.enemies.EnemyDetailsRepo import EnemyDetailsRepo
 from repositories.master.Repository import Repository
 
 
@@ -11,53 +12,29 @@ class MapPortalsRepo(Repository[MapInfo]):
 		return "Misc"
 
 	@classmethod
+	def initDependencies(cls, log = True) -> None:
+		EnemyDetailsRepo.initialise(cls.codeReader, log)
+
+	@classmethod
 	def getSections(cls) -> List[str]:
-		return ["MapPortals"]
+		return ["MapPortals", "MapEnemies"]
 
 	@classmethod
 	def generateRepo(cls) -> None:
 		data = getFrom4dArray(cls.getSection())
+		mapTargets = getFromSplit(cls.getSection(1))
 		for n, v in enumerate(data[0]):
-			# Some maps only have one portal, and for some reason getFrom4dArray handles the array differently.
-			# So if we have an array of values, it's a multi portal map
-			if len(v) > 1:
-				cls.add(
-					f"{n}",
-					MapInfo(
-						id = n,
-						portalRequirements = v[0],
-						maxOnScreen = v[1][0],
-						x = v[2][0],
-						y = v[2][1]
-					)
-				)
-				cls.addList(
-					MapInfo(
-						id = n,
-						portalRequirements = v[0],
-						maxOnScreen = v[1][0],
-						x = v[2][0],
-						y = v[2][1]
-					)
-				)
-			# Else it's a map with only one portal, so just get that value directly
-			else:
-				cls.add(
-					f"{n}",
-					MapInfo(
-						id = n,
-						portalRequirements = [v[0][0]],
-						maxOnScreen = v[1][0],
-						x = v[2][0],
-						y = v[2][1]
-					)
-				)
-				cls.addList(
-					MapInfo(
-						id = n,
-						portalRequirements = [v[0][0]],
-						maxOnScreen = v[1][0],
-						x = v[2][0],
-						y = v[2][1]
-					)
-				)
+			target = mapTargets[n]
+			enemy = EnemyDetailsRepo.get(target)
+			toAdd = MapInfo(
+				id = n,
+				portalRequirements = v[0],
+				maxOnScreen = v[1][0],
+				movementDistance = v[1][1],
+				afkTarget = target,
+				afkType = enemy.AFKtype if enemy is not None else None,
+				x = v[2][0],
+				y = v[2][1]
+			)
+			cls.add(f"{n}", toAdd)
+			cls.addList(toAdd)

@@ -95,6 +95,118 @@
         "Type": "Ore",
         "description": "Smelt down 20000 Ores into 1 Bar at the Forge. Smelting will take 15000 Seconds per Bar using Forge Slot 1. "
     },
+    "Ore1": {
+        "internalName": "Ore1",
+        "displayName": "Sparkie Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 25000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore2": {
+        "internalName": "Ore2",
+        "displayName": "Flintil Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 50000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore3": {
+        "internalName": "Ore3",
+        "displayName": "Lunarite Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 100000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore4": {
+        "internalName": "Ore4",
+        "displayName": "Celestium Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 250000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore5": {
+        "internalName": "Ore5",
+        "displayName": "Faberge Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 1000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore6": {
+        "internalName": "Ore6",
+        "displayName": "Vampirium Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 2000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore7": {
+        "internalName": "Ore7",
+        "displayName": "Glausse Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 5000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore8": {
+        "internalName": "Ore8",
+        "displayName": "Evermere Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 10000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore9": {
+        "internalName": "Ore9",
+        "displayName": "Molt Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 30000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore10": {
+        "internalName": "Ore10",
+        "displayName": "Bauble Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 125000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore11": {
+        "internalName": "Ore11",
+        "displayName": "Gemerald Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 250000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore12": {
+        "internalName": "Ore12",
+        "displayName": "Topazium Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 800000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore13": {
+        "internalName": "Ore13",
+        "displayName": "Quartz Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 1200000000 Seconds per Bar using Forge Slot 1. "
+    },
+    "Ore14": {
+        "internalName": "Ore14",
+        "displayName": "Behemoure Ore",
+        "sellPrice": 3,
+        "typeGen": "bOre",
+        "Type": "Ore",
+        "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 2000000000 Seconds per Bar using Forge Slot 1. "
+    },
     "Motherlode": {
         "internalName": "Motherlode",
         "displayName": "Motherlode Ore",
@@ -197,6 +309,13 @@
         "typeGen": "bBar",
         "Type": "Bar"
     },
+    "MarbleBar": {
+        "internalName": "MarbleBar",
+        "displayName": "Marble Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
     "PrehistriumBar": {
         "internalName": "PrehistriumBar",
         "displayName": "Prehistrium Bar",
@@ -204,9 +323,100 @@
         "typeGen": "bBar",
         "Type": "Bar"
     },
-    "MarbleBar": {
-        "internalName": "MarbleBar",
-        "displayName": "Marble Bar",
+    "Ore1Bar": {
+        "internalName": "Ore1Bar",
+        "displayName": "Sparkie Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore2Bar": {
+        "internalName": "Ore2Bar",
+        "displayName": "Flintil Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore3Bar": {
+        "internalName": "Ore3Bar",
+        "displayName": "Lunarite Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore4Bar": {
+        "internalName": "Ore4Bar",
+        "displayName": "Celestium Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore5Bar": {
+        "internalName": "Ore5Bar",
+        "displayName": "Faberge Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore6Bar": {
+        "internalName": "Ore6Bar",
+        "displayName": "Vampirium Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore7Bar": {
+        "internalName": "Ore7Bar",
+        "displayName": "Glausse Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore8Bar": {
+        "internalName": "Ore8Bar",
+        "displayName": "Evermere Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore9Bar": {
+        "internalName": "Ore9Bar",
+        "displayName": "Molt Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore10Bar": {
+        "internalName": "Ore10Bar",
+        "displayName": "Bauble Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore11Bar": {
+        "internalName": "Ore11Bar",
+        "displayName": "Gemerald Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore12Bar": {
+        "internalName": "Ore12Bar",
+        "displayName": "Topazium Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore13Bar": {
+        "internalName": "Ore13Bar",
+        "displayName": "Quartz Bar",
+        "sellPrice": 1,
+        "typeGen": "bBar",
+        "Type": "Bar"
+    },
+    "Ore14Bar": {
+        "internalName": "Ore14Bar",
+        "displayName": "Behemoure Bar",
         "sellPrice": 1,
         "typeGen": "bBar",
         "Type": "Bar"
@@ -942,7 +1152,7 @@
     },
     "Spelunking6": {
         "internalName": "Spelunking6",
-        "displayName": "Chapter Seven 'FILLER'",
+        "displayName": "Chapter Seven 'Burning Crusade'",
         "sellPrice": 70,
         "typeGen": "bCraft",
         "Type": "Spelunky Page",
@@ -1692,14 +1902,14 @@
         "lvReqToCraft": 5,
         "lvReqToEquip": 650,
         "Class": "All",
-        "Weapon_Power": 32,
-        "STR": 140,
-        "AGI": 140,
-        "WIS": 140,
-        "LUK": 140,
-        "Defence": 450,
-        "miscUp1": "25% All Afk Gain",
-        "miscUp2": "30% Class Exp Multi",
+        "Weapon_Power": 50,
+        "STR": 210,
+        "AGI": 210,
+        "WIS": 210,
+        "LUK": 210,
+        "Defence": 600,
+        "miscUp1": "70% Drop Rate",
+        "miscUp2": "50% Class Exp Multi",
         "Upgrade_Slots_Left": 12,
         "Skill": "",
         "Skill_Power": 0
@@ -2189,7 +2399,7 @@
     },
     "EquipmentHats73": {
         "internalName": "EquipmentHats73",
-        "displayName": "Real Civil Engineer Helmet",
+        "displayName": "Engineer Helmet",
         "sellPrice": 1,
         "typeGen": "aHelmet",
         "Type": "Helmet",
@@ -2202,7 +2412,7 @@
         "WIS": 4,
         "LUK": 0,
         "Defence": 6,
-        "miscUp1": "100% Fellow Engineer",
+        "miscUp1": "100% Orange",
         "miscUp2": "00",
         "Upgrade_Slots_Left": 3,
         "Skill": "",
@@ -2733,6 +2943,27 @@
         "Speed": 10,
         "Reach": 96
     },
+    "EquipmentPunching13": {
+        "internalName": "EquipmentPunching13",
+        "displayName": "Brimstone Bruisers",
+        "sellPrice": 7800,
+        "typeGen": "aWeapon",
+        "Type": "Fisticuff",
+        "lvReqToCraft": 10,
+        "lvReqToEquip": 1000,
+        "Class": "Beginner",
+        "Weapon_Power": 135,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 125,
+        "Defence": 0,
+        "miscUp1": "75% Damage Bonus",
+        "miscUp2": "50% Class Exp Multi",
+        "Upgrade_Slots_Left": 7,
+        "Speed": 10,
+        "Reach": 96
+    },
     "TestObj1": {
         "internalName": "TestObj1",
         "displayName": "Wooden Spear",
@@ -3005,6 +3236,27 @@
         "Upgrade_Slots_Left": 7,
         "Speed": 9,
         "Reach": 106
+    },
+    "EquipmentSword11": {
+        "internalName": "EquipmentSword11",
+        "displayName": "Brimstone Warraxe",
+        "sellPrice": 26000,
+        "typeGen": "aWeapon",
+        "Type": "Spear",
+        "lvReqToCraft": 50,
+        "lvReqToEquip": 1000,
+        "Class": "Warrior",
+        "Weapon_Power": 180,
+        "STR": 175,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Damage Bonus",
+        "miscUp2": "40% Class Exp Multi",
+        "Upgrade_Slots_Left": 7,
+        "Speed": 9,
+        "Reach": 112
     },
     "TestObj4": {
         "internalName": "TestObj4",
@@ -3447,6 +3699,27 @@
         "Speed": 10,
         "Reach": 370
     },
+    "EquipmentBows16": {
+        "internalName": "EquipmentBows16",
+        "displayName": "Brimstone Launcher",
+        "sellPrice": 15000,
+        "typeGen": "aWeapon",
+        "Type": "Bow",
+        "lvReqToCraft": 22,
+        "lvReqToEquip": 1000,
+        "Class": "Archer",
+        "Weapon_Power": 180,
+        "STR": 75,
+        "AGI": 160,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Damage Bonus",
+        "miscUp2": "40% Class Exp Multi",
+        "Upgrade_Slots_Left": 7,
+        "Speed": 10,
+        "Reach": 370
+    },
     "EquipmentWands1": {
         "internalName": "EquipmentWands1",
         "displayName": "Gnarled Wand",
@@ -3716,6 +3989,27 @@
         "Defence": 0,
         "miscUp1": "30% Damage Bonus",
         "miscUp2": "25% Class Exp Multi",
+        "Upgrade_Slots_Left": 7,
+        "Speed": 9,
+        "Reach": 80
+    },
+    "EquipmentWands15": {
+        "internalName": "EquipmentWands15",
+        "displayName": "Brimstone Aegistaff",
+        "sellPrice": 200,
+        "typeGen": "aWeapon",
+        "Type": "Wand",
+        "lvReqToCraft": 22,
+        "lvReqToEquip": 1000,
+        "Class": "Mage",
+        "Weapon_Power": 193,
+        "STR": 0,
+        "AGI": 75,
+        "WIS": 200,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Damage Bonus",
+        "miscUp2": "40% Class Exp Multi",
         "Upgrade_Slots_Left": 7,
         "Speed": 9,
         "Reach": 80
@@ -4602,6 +4896,27 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentShirts42": {
+        "internalName": "EquipmentShirts42",
+        "displayName": "Brimstone Armament",
+        "sellPrice": 200,
+        "typeGen": "aShirt",
+        "Type": "Shirt",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1000,
+        "Class": "All",
+        "Weapon_Power": 40,
+        "STR": 200,
+        "AGI": 200,
+        "WIS": 200,
+        "LUK": 200,
+        "Defence": 500,
+        "miscUp1": "60% Drop Rate",
+        "miscUp2": "40% Class Exp Multi",
+        "Upgrade_Slots_Left": 12,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentPants1": {
         "internalName": "EquipmentPants1",
         "displayName": "Torn Jeans",
@@ -5250,6 +5565,27 @@
         "miscUp1": "15% All Afk Gain",
         "miscUp2": "20% Class Exp Multi",
         "Upgrade_Slots_Left": 11,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentPants33": {
+        "internalName": "EquipmentPants33",
+        "displayName": "Brimstone Stronguards",
+        "sellPrice": 200,
+        "typeGen": "aPants",
+        "Type": "Pants",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1000,
+        "Class": "All",
+        "Weapon_Power": 30,
+        "STR": 190,
+        "AGI": 190,
+        "WIS": 190,
+        "LUK": 190,
+        "Defence": 375,
+        "miscUp1": "50% Drop Rate",
+        "miscUp2": "30% Class Exp Multi",
+        "Upgrade_Slots_Left": 12,
         "Skill": "",
         "Skill_Power": 0
     },
@@ -6111,6 +6447,27 @@
         "miscUp1": "10% All Afk Gain",
         "miscUp2": "15% Class Exp Multi",
         "Upgrade_Slots_Left": 10,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentShoes42": {
+        "internalName": "EquipmentShoes42",
+        "displayName": "Brimstone Battleboots",
+        "sellPrice": 200,
+        "typeGen": "aShoes",
+        "Type": "Shoes",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1000,
+        "Class": "All",
+        "Weapon_Power": 20,
+        "STR": 150,
+        "AGI": 150,
+        "WIS": 150,
+        "LUK": 150,
+        "Defence": 350,
+        "miscUp1": "50% Drop Rate",
+        "miscUp2": "35% Class Exp Multi",
+        "Upgrade_Slots_Left": 11,
         "Skill": "",
         "Skill_Power": 0
     },
@@ -8487,6 +8844,48 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentCape23": {
+        "internalName": "EquipmentCape23",
+        "displayName": "Lovely Balloon",
+        "sellPrice": 1,
+        "typeGen": "aCape",
+        "Type": "Cape",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 20,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "250% Drop Rate",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentCape24": {
+        "internalName": "EquipmentCape24",
+        "displayName": "Haven Pickaxe",
+        "sellPrice": 1,
+        "typeGen": "aCape",
+        "Type": "Cape",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 10,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "300% Mining Xp Multi",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "StampA1": {
         "internalName": "StampA1",
         "displayName": "Sword Stamp",
@@ -9832,7 +10231,7 @@
             "mCostExp": 2,
             "startingCost": 35000,
             "cCostExp": 1.4,
-            "i10": -1,
+            "i10": 1,
             "upgradeText": "{} Mining Efficiency",
             "i12": 0
         }
@@ -19730,6 +20129,27 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentGown9": {
+        "internalName": "EquipmentGown9",
+        "displayName": "Celebration Gown",
+        "sellPrice": 1,
+        "typeGen": "aGown",
+        "Type": "Attire",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 25,
+        "STR": 15,
+        "AGI": 15,
+        "WIS": 15,
+        "LUK": 20,
+        "Defence": 20,
+        "miscUp1": "200% Bonus Drop Rate",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentKeychain0": {
         "internalName": "EquipmentKeychain0",
         "displayName": "Simple Key Chain",
@@ -20586,6 +21006,28 @@
         "Skill_Power": 75,
         "Speed": 8
     },
+    "EquipmentTools17": {
+        "internalName": "EquipmentTools17",
+        "displayName": "Brimstone Pickaxe",
+        "sellPrice": 200,
+        "typeGen": "aPick",
+        "Type": "Pickaxe",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 130,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 100,
+        "AGI": 40,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 50,
+        "miscUp1": "75% Mining Efficincy",
+        "miscUp2": "10% Damage Bonus",
+        "Upgrade_Slots_Left": 8,
+        "Skill": "Mining",
+        "Skill_Power": 90,
+        "Speed": 8
+    },
     "EquipmentTools10": {
         "internalName": "EquipmentTools10",
         "displayName": "Poopy Pickaxe",
@@ -20960,6 +21402,28 @@
         "Skill_Power": 75,
         "Speed": 9
     },
+    "EquipmentToolsHatchet14": {
+        "internalName": "EquipmentToolsHatchet14",
+        "displayName": "Brimstone Choppah",
+        "sellPrice": 200,
+        "typeGen": "aHatchet",
+        "Type": "Hatchet",
+        "lvReqToCraft": 15,
+        "lvReqToEquip": 130,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 120,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Chop Efficiency",
+        "miscUp2": "10% Damage Bonus",
+        "Upgrade_Slots_Left": 8,
+        "Skill": "Choppin",
+        "Skill_Power": 90,
+        "Speed": 9
+    },
     "FishingRod1": {
         "internalName": "FishingRod1",
         "displayName": "Wood Fishing Rod",
@@ -21246,6 +21710,28 @@
         "Skill_Power": 110,
         "Speed": 8
     },
+    "FishingRod14": {
+        "internalName": "FishingRod14",
+        "displayName": "Brimstone Rod",
+        "sellPrice": 10000,
+        "typeGen": "aFishingRod",
+        "Type": "Fishing Rod",
+        "lvReqToCraft": 15,
+        "lvReqToEquip": 130,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 125,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Fishin Efficincy",
+        "miscUp2": "10% Damage Bonus",
+        "Upgrade_Slots_Left": 8,
+        "Skill": "Fishing",
+        "Skill_Power": 140,
+        "Speed": 8
+    },
     "CatchingNet1": {
         "internalName": "CatchingNet1",
         "displayName": "Bug Net",
@@ -21527,6 +22013,28 @@
         "Defence": 0,
         "miscUp1": "25% Catch Efficincy",
         "miscUp2": "2% Damage Bonus",
+        "Upgrade_Slots_Left": 8,
+        "Skill": "Catching",
+        "Skill_Power": 110,
+        "Speed": 8
+    },
+    "CatchingNet14": {
+        "internalName": "CatchingNet14",
+        "displayName": "Brimstone Netting",
+        "sellPrice": 17000,
+        "typeGen": "aBugNet",
+        "Type": "Bug Catching Net",
+        "lvReqToCraft": 1,
+        "lvReqToEquip": 130,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 25,
+        "AGI": 70,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Catch Efficincy",
+        "miscUp2": "10% Damage Bonus",
         "Upgrade_Slots_Left": 8,
         "Skill": "Catching",
         "Skill_Power": 110,
@@ -21852,6 +22360,36 @@
             {"time": 2419000, "qtyX": 550, "expX": 0, "shinyX": 1150}
         ]
     },
+    "TrapBoxSet12": {
+        "internalName": "TrapBoxSet12",
+        "displayName": "Brimstone Traps",
+        "sellPrice": 6,
+        "typeGen": "aTrap",
+        "Type": "Trap Box Set",
+        "lvReqToCraft": 1,
+        "lvReqToEquip": 130,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 150,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "10% All Afk Gain",
+        "miscUp2": "20% Damage Bonus",
+        "Upgrade_Slots_Left": 7,
+        "Skill": "Trapping",
+        "Skill_Power": 140,
+        "Speed": 4,
+        "trapBoxData": [
+            {"time": 1200, "qtyX": 2, "expX": 0, "shinyX": 4},
+            {"time": 3600, "qtyX": 4, "expX": 0, "shinyX": 8},
+            {"time": 36000, "qtyX": 21, "expX": 0, "shinyX": 38},
+            {"time": 144000, "qtyX": 70, "expX": 0, "shinyX": 125},
+            {"time": 576000, "qtyX": 250, "expX": 0, "shinyX": 375},
+            {"time": 2419000, "qtyX": 550, "expX": 0, "shinyX": 1150}
+        ]
+    },
     "WorshipSkull1": {
         "internalName": "WorshipSkull1",
         "displayName": "Wax Skull",
@@ -22125,6 +22663,29 @@
         "Upgrade_Slots_Left": 7,
         "Skill": "Worship",
         "Skill_Power": 90,
+        "Speed": 10,
+        "maxCharge": 6000
+    },
+    "WorshipSkull13": {
+        "internalName": "WorshipSkull13",
+        "displayName": "Brimstone Skull",
+        "sellPrice": 100,
+        "typeGen": "aSkull",
+        "Type": "Worship Skull",
+        "lvReqToCraft": 6000,
+        "lvReqToEquip": 180,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "10% All Afk Gain",
+        "miscUp2": "20% Damage Bonus",
+        "Upgrade_Slots_Left": 7,
+        "Skill": "Worship",
+        "Skill_Power": 115,
         "Speed": 10,
         "maxCharge": 6000
     },
@@ -23691,11 +24252,11 @@
     },
     "Quest79": {
         "internalName": "Quest79",
-        "displayName": "Falloween Treat",
+        "displayName": "Halloween Treat",
         "sellPrice": 1,
         "typeGen": "dQuest",
         "Type": "Event Box",
-        "description": "Hold to open! Contains a random Falloween Event goodie, including 3 limited time Monster Masks, check Patch Notes in Discord or Steam for info! Also, if you open 500 Treats you'll get the Falloween Event NAMETAG! "
+        "description": "Hold to open! Contains a random Halloween Event goodie, including limited time Monster Masks, and a special WITCH HAT if you open 500 Treats! "
     },
     "Quest80": {
         "internalName": "Quest80",
@@ -24009,6 +24570,14 @@
         "Type": "Currency",
         "description": "Spend these in the Lil' Orblet Shop, opened by using the Royal Guardian talent! "
     },
+    "CKsing": {
+        "internalName": "CKsing",
+        "displayName": "Singularity Spiral",
+        "sellPrice": 1,
+        "typeGen": "dQuest",
+        "Type": "Currency",
+        "description": "Give these to the Coral Kid, he wants them real bad... "
+    },
     "EquipmentSmithingTabs2": {
         "internalName": "EquipmentSmithingTabs2",
         "displayName": "Anvil Tab 2",
@@ -24056,6 +24625,14 @@
         "typeGen": "dQuest",
         "Type": "Anvil Expansion",
         "description": "Unlocks the 7th tab of craftable items for all anvils! "
+    },
+    "EquipmentSmithingTabs8": {
+        "internalName": "EquipmentSmithingTabs8",
+        "displayName": "Anvil Tab 8",
+        "sellPrice": 1,
+        "typeGen": "dQuest",
+        "Type": "Anvil Expansion",
+        "description": "Unlocks the 8th tab of craftable items for all anvils! "
     },
     "EquipmentStatues1": {
         "internalName": "EquipmentStatues1",
@@ -24563,7 +25140,23 @@
     },
     "WWcoin": {
         "internalName": "WWcoin",
-        "displayName": "Commemorative Coin",
+        "displayName": "Medallion",
+        "sellPrice": 50,
+        "typeGen": "dQuest",
+        "Type": "Dungeon Evaporate",
+        "description": "You shouldnt be reading this... "
+    },
+    "ArcBallOmega": {
+        "internalName": "ArcBallOmega",
+        "displayName": "Omega Arcade Ball",
+        "sellPrice": 50,
+        "typeGen": "dQuest",
+        "Type": "Dungeon Evaporate",
+        "description": "You shouldnt be reading this... "
+    },
+    "Quest121": {
+        "internalName": "Quest121",
+        "displayName": "Crystal Skull",
         "sellPrice": 50,
         "typeGen": "dQuest",
         "Type": "Dungeon Evaporate",
@@ -30342,6 +30935,48 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentNametag44": {
+        "internalName": "EquipmentNametag44",
+        "displayName": "Spooky Scary Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 1,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "100% Research Exp",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentNametag45": {
+        "internalName": "EquipmentNametag45",
+        "displayName": "Evermine Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "400% Mining Eff Multi",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentNametagReplica0": {
         "internalName": "EquipmentNametagReplica0",
         "displayName": "Replica Nametag",
@@ -31241,6 +31876,69 @@
         "Defence": 0,
         "miscUp1": "50% Damage Bonus",
         "miscUp2": "10% Kills In World 7",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentNametagReplica43": {
+        "internalName": "EquipmentNametagReplica43",
+        "displayName": "Tome Immortal Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Replica Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "100% Best Ever",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentNametagReplica44": {
+        "internalName": "EquipmentNametagReplica44",
+        "displayName": "Spooky Scary Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Replica Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "100% Research Exp",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 0,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentNametagReplica45": {
+        "internalName": "EquipmentNametagReplica45",
+        "displayName": "Evermine Nametag",
+        "sellPrice": 1,
+        "typeGen": "aNametag",
+        "Type": "Replica Nametag",
+        "lvReqToCraft": 55,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "400% Mining Eff Multi",
+        "miscUp2": "00",
         "Upgrade_Slots_Left": 0,
         "Skill": "",
         "Skill_Power": 0
@@ -32715,6 +33413,90 @@
         "Skill": "",
         "Skill_Power": 0
     },
+    "EquipmentHats145": {
+        "internalName": "EquipmentHats145",
+        "displayName": "Witch Hat",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 5,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 1,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "1% Class Exp Multi",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats146": {
+        "internalName": "EquipmentHats146",
+        "displayName": "Stiltmole Mask",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 5,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 1,
+        "AGI": 1,
+        "WIS": 1,
+        "LUK": 1,
+        "Defence": 0,
+        "miscUp1": "1% Drop Rate",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats147": {
+        "internalName": "EquipmentHats147",
+        "displayName": "Warlock Hat",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 5,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 5,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "50% Damage Multi",
+        "miscUp2": "50% Class Exp Multi",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats152": {
+        "internalName": "EquipmentHats152",
+        "displayName": "Diggy Diggy Hat",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 5,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 5,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 0,
+        "Defence": 0,
+        "miscUp1": "400% Extra Mining Eff",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
     "EquipmentHats136": {
         "internalName": "EquipmentHats136",
         "displayName": "Bronze Tournament Spike Hat",
@@ -32823,6 +33605,69 @@
     "EquipmentHats144": {
         "internalName": "EquipmentHats144",
         "displayName": "Gold Tournament Wrapped Hat",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 69420,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 1,
+        "Defence": 0,
+        "miscUp1": "",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats148": {
+        "internalName": "EquipmentHats148",
+        "displayName": "Bronze Tournament Conehead",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 69420,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 1,
+        "Defence": 0,
+        "miscUp1": "",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats149": {
+        "internalName": "EquipmentHats149",
+        "displayName": "Silver Tournament Conehead",
+        "sellPrice": 1,
+        "typeGen": "aHelmetMTX",
+        "Type": "Premium Helmet",
+        "lvReqToCraft": 69420,
+        "lvReqToEquip": 1,
+        "Class": "All",
+        "Weapon_Power": 0,
+        "STR": 0,
+        "AGI": 0,
+        "WIS": 0,
+        "LUK": 1,
+        "Defence": 0,
+        "miscUp1": "",
+        "miscUp2": "00",
+        "Upgrade_Slots_Left": 5,
+        "Skill": "",
+        "Skill_Power": 0
+    },
+    "EquipmentHats150": {
+        "internalName": "EquipmentHats150",
+        "displayName": "Gold Tournament Conehead",
         "sellPrice": 1,
         "typeGen": "aHelmetMTX",
         "Type": "Premium Helmet",
@@ -34993,12 +35838,19 @@
     },
     "CardsF51": {
         "internalName": "CardsF51",
-        "displayName": "FILLER",
+        "displayName": "Burned Tunnel Card",
         "sellPrice": 1,
         "typeGen": "dCard",
         "Type": "Card",
-        "cardData": null,
-        "dropChance": 1
+        "cardData": {
+            "cardID": "F51",
+            "category": "Hard Resources",
+            "perTier": 4e+06,
+            "effect": "+{% Spelunking EXP",
+            "bonus": 30,
+            "order": 36
+        },
+        "dropChance": 2e-07
     },
     "CardsG1": {
         "internalName": "CardsG1",
@@ -36082,8 +36934,8 @@
             "cardID": "J22",
             "category": "Shimmerfin Deep",
             "perTier": 3e+07,
-            "effect": "+{% Drop Rate Multi",
-            "bonus": 1,
+            "effect": "+{% Lumi Hourly Gains (Passive)",
+            "bonus": 5,
             "order": 22
         },
         "dropChance": 1e-07
@@ -36135,6 +36987,230 @@
             "order": 25
         },
         "dropChance": 1e-06
+    },
+    "CardsK1": {
+        "internalName": "CardsK1",
+        "displayName": "Sparkie Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K1",
+            "category": "Extreme Resources",
+            "perTier": 10000,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 25,
+            "order": 1
+        },
+        "dropChance": 1e-07
+    },
+    "CardsK2": {
+        "internalName": "CardsK2",
+        "displayName": "Flintil Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K2",
+            "category": "Extreme Resources",
+            "perTier": 20000,
+            "effect": "+{% Mining EXP Multi (Passive)",
+            "bonus": 80,
+            "order": 2
+        },
+        "dropChance": 6e-08
+    },
+    "CardsK3": {
+        "internalName": "CardsK3",
+        "displayName": "Lunarite Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K3",
+            "category": "Extreme Resources",
+            "perTier": 50000,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 50,
+            "order": 3
+        },
+        "dropChance": 4e-08
+    },
+    "CardsK4": {
+        "internalName": "CardsK4",
+        "displayName": "Celestium Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K4",
+            "category": "Extreme Resources",
+            "perTier": 100000,
+            "effect": "+{% Multi Ore Drop (Passive)",
+            "bonus": 5,
+            "order": 4
+        },
+        "dropChance": 2e-08
+    },
+    "CardsK5": {
+        "internalName": "CardsK5",
+        "displayName": "Faberge Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K5",
+            "category": "Extreme Resources",
+            "perTier": 200000,
+            "effect": "+{% Mining EXP Multi (Passive)",
+            "bonus": 150,
+            "order": 5
+        },
+        "dropChance": 1e-08
+    },
+    "CardsK6": {
+        "internalName": "CardsK6",
+        "displayName": "Vampirium Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K6",
+            "category": "Extreme Resources",
+            "perTier": 350000,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 75,
+            "order": 6
+        },
+        "dropChance": 5e-09
+    },
+    "CardsK7": {
+        "internalName": "CardsK7",
+        "displayName": "Glausse Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K7",
+            "category": "Extreme Resources",
+            "perTier": 500000,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 100,
+            "order": 7
+        },
+        "dropChance": 2e-09
+    },
+    "CardsK8": {
+        "internalName": "CardsK8",
+        "displayName": "Evermere Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K8",
+            "category": "Extreme Resources",
+            "perTier": 1e+06,
+            "effect": "+{% Mining EXP Multi (Passive)",
+            "bonus": 250,
+            "order": 8
+        },
+        "dropChance": 8e-10
+    },
+    "CardsK9": {
+        "internalName": "CardsK9",
+        "displayName": "Molt Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K9",
+            "category": "Extreme Resources",
+            "perTier": 2e+06,
+            "effect": "+{% Multi Ore Drop (Passive)",
+            "bonus": 7,
+            "order": 9
+        },
+        "dropChance": 5e-10
+    },
+    "CardsK10": {
+        "internalName": "CardsK10",
+        "displayName": "Bauble Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K10",
+            "category": "Extreme Resources",
+            "perTier": 2.5e+06,
+            "effect": "+{% Mining EXP Multi (Passive)",
+            "bonus": 300,
+            "order": 10
+        },
+        "dropChance": 1e-10
+    },
+    "CardsK11": {
+        "internalName": "CardsK11",
+        "displayName": "Gemerald Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K11",
+            "category": "Extreme Resources",
+            "perTier": 5e+06,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 150,
+            "order": 11
+        },
+        "dropChance": 2e-11
+    },
+    "CardsK12": {
+        "internalName": "CardsK12",
+        "displayName": "Topazium Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K12",
+            "category": "Extreme Resources",
+            "perTier": 1e+07,
+            "effect": "+{% Mining EXP Multi (Passive)",
+            "bonus": 500,
+            "order": 12
+        },
+        "dropChance": 1e-11
+    },
+    "CardsK13": {
+        "internalName": "CardsK13",
+        "displayName": "Quartz Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K13",
+            "category": "Extreme Resources",
+            "perTier": 2e+07,
+            "effect": "+{% Mining Effncy Multi (Passive)",
+            "bonus": 200,
+            "order": 13
+        },
+        "dropChance": 7e-12
+    },
+    "CardsK14": {
+        "internalName": "CardsK14",
+        "displayName": "Behemoure Ore Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "K14",
+            "category": "Extreme Resources",
+            "perTier": 3.5e+07,
+            "effect": "+{% Multi Ore Drop (Passive)",
+            "bonus": 18,
+            "order": 14
+        },
+        "dropChance": 3e-12
     },
     "CardsX0": {
         "internalName": "CardsX0",
@@ -36794,7 +37870,7 @@
     },
     "CardsY18": {
         "internalName": "CardsY18",
-        "displayName": "Falloween Pumpkin Card",
+        "displayName": "Halloween Pumpkin Card",
         "sellPrice": 1,
         "typeGen": "dCard",
         "Type": "Card",
@@ -36901,6 +37977,22 @@
             "effect": "+{% Gold Food Effect (Passive)",
             "bonus": 5,
             "order": 25
+        },
+        "dropChance": 1
+    },
+    "CardsY25": {
+        "internalName": "CardsY25",
+        "displayName": "Halloween Grave Card",
+        "sellPrice": 1,
+        "typeGen": "dCard",
+        "Type": "Card",
+        "cardData": {
+            "cardID": "Y25",
+            "category": "Event",
+            "perTier": 5,
+            "effect": "+{% Total Damage (Passive)",
+            "bonus": 1,
+            "order": 26
         },
         "dropChance": 1
     },

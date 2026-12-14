@@ -1,0 +1,4250 @@
+[
+    {
+        "sourceMapId": 0,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "MininggA",
+        "destinationMapId": 6,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 0,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "zDesertaTown",
+        "destinationMapId": 50,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 0,
+        "transitionIndex": 2,
+        "transitionCode": "7",
+        "destinationScene": "GrasslandsA",
+        "destinationMapId": 1,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 1,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 1,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "GrasslandsB",
+        "destinationMapId": 2,
+        "requirementIndex": 0,
+        "initialRequirement": 21
+    },
+    {
+        "sourceMapId": 2,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "GrasslandsA",
+        "destinationMapId": 1,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 2,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "GrasslandsC",
+        "destinationMapId": 14,
+        "requirementIndex": 0,
+        "initialRequirement": 25
+    },
+    {
+        "sourceMapId": 2,
+        "transitionIndex": 2,
+        "transitionCode": "15",
+        "destinationScene": "GrasslandsE",
+        "destinationMapId": 39,
+        "requirementIndex": 1,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 3,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "MininggF",
+        "destinationMapId": 32,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 3,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "Miningz2",
+        "destinationMapId": 25,
+        "requirementIndex": 0,
+        "initialRequirement": 100
+    },
+    {
+        "sourceMapId": 4,
+        "transitionIndex": 0,
+        "transitionCode": "_",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 5,
+        "transitionIndex": 0,
+        "transitionCode": "_",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 6,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 6,
+        "transitionIndex": 1,
+        "transitionCode": "3",
+        "destinationScene": "MininggB",
+        "destinationMapId": 7,
+        "requirementIndex": 0,
+        "initialRequirement": 10
+    },
+    {
+        "sourceMapId": 7,
+        "transitionIndex": 0,
+        "transitionCode": "18",
+        "destinationScene": "MininggA",
+        "destinationMapId": 6,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 7,
+        "transitionIndex": 1,
+        "transitionCode": "19",
+        "destinationScene": "MininggC",
+        "destinationMapId": 10,
+        "requirementIndex": 0,
+        "initialRequirement": 25
+    },
+    {
+        "sourceMapId": 7,
+        "transitionIndex": 2,
+        "transitionCode": "20",
+        "destinationScene": "GrasslandsH",
+        "destinationMapId": 43,
+        "requirementIndex": 1,
+        "initialRequirement": 81
+    },
+    {
+        "sourceMapId": 8,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 8,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "SewerB",
+        "destinationMapId": 15,
+        "requirementIndex": 0,
+        "initialRequirement": 20000
+    },
+    {
+        "sourceMapId": 9,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "SewerB",
+        "destinationMapId": 15,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 9,
+        "transitionIndex": 1,
+        "transitionCode": "4",
+        "destinationScene": "SewerD",
+        "destinationMapId": 38,
+        "requirementIndex": 0,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 10,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "MininggB",
+        "destinationMapId": 7,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 10,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "MininggD",
+        "destinationMapId": 11,
+        "requirementIndex": 0,
+        "initialRequirement": 40
+    },
+    {
+        "sourceMapId": 11,
+        "transitionIndex": 0,
+        "transitionCode": "14",
+        "destinationScene": "MininggC",
+        "destinationMapId": 10,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 11,
+        "transitionIndex": 1,
+        "transitionCode": "99",
+        "destinationScene": "Miningg2",
+        "destinationMapId": null,
+        "requirementIndex": 0,
+        "initialRequirement": 50
+    },
+    {
+        "sourceMapId": 11,
+        "transitionIndex": 2,
+        "transitionCode": "16",
+        "destinationScene": "MininggE",
+        "destinationMapId": 12,
+        "requirementIndex": 1,
+        "initialRequirement": 60
+    },
+    {
+        "sourceMapId": 12,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "MininggD",
+        "destinationMapId": 11,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 12,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "MininggF",
+        "destinationMapId": 32,
+        "requirementIndex": 0,
+        "initialRequirement": 60
+    },
+    {
+        "sourceMapId": 13,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "JungleA",
+        "destinationMapId": 16,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 13,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "TreeInteriorB",
+        "destinationMapId": 18,
+        "requirementIndex": 0,
+        "initialRequirement": 2500
+    },
+    {
+        "sourceMapId": 13,
+        "transitionIndex": 2,
+        "transitionCode": "16",
+        "destinationScene": "TreeInteriorD",
+        "destinationMapId": 30,
+        "requirementIndex": 1,
+        "initialRequirement": 50000
+    },
+    {
+        "sourceMapId": 14,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "GrasslandsB",
+        "destinationMapId": 2,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 14,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "JungleA",
+        "destinationMapId": 16,
+        "requirementIndex": 0,
+        "initialRequirement": 50
+    },
+    {
+        "sourceMapId": 14,
+        "transitionIndex": 2,
+        "transitionCode": "10",
+        "destinationScene": "GrasslandsD",
+        "destinationMapId": 17,
+        "requirementIndex": 1,
+        "initialRequirement": 2000
+    },
+    {
+        "sourceMapId": 15,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "SewerA",
+        "destinationMapId": 8,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 15,
+        "transitionIndex": 1,
+        "transitionCode": "11",
+        "destinationScene": "SewerC",
+        "destinationMapId": 9,
+        "requirementIndex": 0,
+        "initialRequirement": 35000
+    },
+    {
+        "sourceMapId": 16,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "GrasslandsC",
+        "destinationMapId": 14,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 16,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "JungleB",
+        "destinationMapId": 19,
+        "requirementIndex": 0,
+        "initialRequirement": 60
+    },
+    {
+        "sourceMapId": 16,
+        "transitionIndex": 2,
+        "transitionCode": "11",
+        "destinationScene": "TreeInteriorA",
+        "destinationMapId": 13,
+        "requirementIndex": 1,
+        "initialRequirement": 3000
+    },
+    {
+        "sourceMapId": 17,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "GrasslandsC",
+        "destinationMapId": 14,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 18,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "TreeInteriorA",
+        "destinationMapId": 13,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 18,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "TreeInteriorC",
+        "destinationMapId": 31,
+        "requirementIndex": 0,
+        "initialRequirement": 5000
+    },
+    {
+        "sourceMapId": 19,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "JungleA",
+        "destinationMapId": 16,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 19,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "JungleC",
+        "destinationMapId": 24,
+        "requirementIndex": 0,
+        "initialRequirement": 90
+    },
+    {
+        "sourceMapId": 20,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "TutorialA",
+        "destinationMapId": 20,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 20,
+        "transitionIndex": 1,
+        "transitionCode": "2",
+        "destinationScene": "TutorialB",
+        "destinationMapId": 21,
+        "requirementIndex": 0,
+        "initialRequirement": 7
+    },
+    {
+        "sourceMapId": 21,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "TutorialA",
+        "destinationMapId": 20,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 21,
+        "transitionIndex": 1,
+        "transitionCode": "5",
+        "destinationScene": "TutorialC",
+        "destinationMapId": 22,
+        "requirementIndex": 0,
+        "initialRequirement": 5
+    },
+    {
+        "sourceMapId": 22,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "TreeInteriorA",
+        "destinationMapId": 13,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 23,
+        "transitionIndex": 0,
+        "transitionCode": "Na",
+        "destinationScene": "JungleZ",
+        "destinationMapId": null,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 24,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "JungleB",
+        "destinationMapId": 19,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 24,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "ForestA",
+        "destinationMapId": 26,
+        "requirementIndex": 0,
+        "initialRequirement": 120
+    },
+    {
+        "sourceMapId": 24,
+        "transitionIndex": 2,
+        "transitionCode": "15",
+        "destinationScene": "JungleGAME",
+        "destinationMapId": 37,
+        "requirementIndex": 1,
+        "initialRequirement": 2000
+    },
+    {
+        "sourceMapId": 25,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "Miningz1",
+        "destinationMapId": 3,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 25,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "Miningz3",
+        "destinationMapId": 33,
+        "requirementIndex": 0,
+        "initialRequirement": 200
+    },
+    {
+        "sourceMapId": 26,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "JungleC",
+        "destinationMapId": 24,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 26,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "ForestB",
+        "destinationMapId": 27,
+        "requirementIndex": 0,
+        "initialRequirement": 130
+    },
+    {
+        "sourceMapId": 27,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "ForestA",
+        "destinationMapId": 26,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 27,
+        "transitionIndex": 1,
+        "transitionCode": "16",
+        "destinationScene": "JungleGAME",
+        "destinationMapId": 37,
+        "requirementIndex": 0,
+        "initialRequirement": 30
+    },
+    {
+        "sourceMapId": 27,
+        "transitionIndex": 2,
+        "transitionCode": "11",
+        "destinationScene": "ForestC",
+        "destinationMapId": 28,
+        "requirementIndex": 1,
+        "initialRequirement": 4200
+    },
+    {
+        "sourceMapId": 28,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "ForestB",
+        "destinationMapId": 27,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 29,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "ForestB",
+        "destinationMapId": 27,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 30,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "TreeInteriorA",
+        "destinationMapId": 13,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 31,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "TreeInteriorB",
+        "destinationMapId": 18,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 32,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "MininggE",
+        "destinationMapId": 12,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 32,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "Miningz1",
+        "destinationMapId": 3,
+        "requirementIndex": 0,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 33,
+        "transitionIndex": 0,
+        "transitionCode": "17",
+        "destinationScene": "Miningz2",
+        "destinationMapId": 25,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 33,
+        "transitionIndex": 1,
+        "transitionCode": "18",
+        "destinationScene": "Miningz4",
+        "destinationMapId": 34,
+        "requirementIndex": 0,
+        "initialRequirement": 350
+    },
+    {
+        "sourceMapId": 34,
+        "transitionIndex": 0,
+        "transitionCode": "17",
+        "destinationScene": "Miningz3",
+        "destinationMapId": 33,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 34,
+        "transitionIndex": 1,
+        "transitionCode": "18",
+        "destinationScene": "Miningz5",
+        "destinationMapId": 35,
+        "requirementIndex": 0,
+        "initialRequirement": 500
+    },
+    {
+        "sourceMapId": 35,
+        "transitionIndex": 0,
+        "transitionCode": "19",
+        "destinationScene": "Miningz4",
+        "destinationMapId": 34,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 35,
+        "transitionIndex": 1,
+        "transitionCode": "20",
+        "destinationScene": "Miningz6",
+        "destinationMapId": 44,
+        "requirementIndex": 0,
+        "initialRequirement": 750
+    },
+    {
+        "sourceMapId": 36,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "GrasslandsB",
+        "destinationMapId": 2,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 37,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "PREVIOUSMAP",
+        "destinationMapId": null,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 38,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "SewerC",
+        "destinationMapId": 9,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 39,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "GrasslandsB",
+        "destinationMapId": 2,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 40,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 41,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 42,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "GrasslandsD",
+        "destinationMapId": 17,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 43,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "PREVIOUSMAP",
+        "destinationMapId": null,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 44,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "Miningz5",
+        "destinationMapId": 35,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 44,
+        "transitionIndex": 1,
+        "transitionCode": "16",
+        "destinationScene": "Miningz7",
+        "destinationMapId": 45,
+        "requirementIndex": 0,
+        "initialRequirement": 1000
+    },
+    {
+        "sourceMapId": 45,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "Miningz6",
+        "destinationMapId": 44,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 45,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "Miningz7",
+        "destinationMapId": 45,
+        "requirementIndex": 0,
+        "initialRequirement": 1500
+    },
+    {
+        "sourceMapId": 46,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 47,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 48,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 49,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 50,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "zFishingA",
+        "destinationMapId": 54,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 50,
+        "transitionIndex": 1,
+        "transitionCode": "5",
+        "destinationScene": "ySnowaTown",
+        "destinationMapId": 100,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 50,
+        "transitionIndex": 2,
+        "transitionCode": "6",
+        "destinationScene": "zDesertCalmA",
+        "destinationMapId": 51,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 50,
+        "transitionIndex": 3,
+        "transitionCode": "15",
+        "destinationScene": "GrasslandaTown",
+        "destinationMapId": 0,
+        "requirementIndex": 2,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 51,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "zDesertaTown",
+        "destinationMapId": 50,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 51,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "zDesertCalmB",
+        "destinationMapId": 52,
+        "requirementIndex": 0,
+        "initialRequirement": 100
+    },
+    {
+        "sourceMapId": 52,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "zDesertCalmA",
+        "destinationMapId": 51,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 52,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "zDesertCalmC",
+        "destinationMapId": 53,
+        "requirementIndex": 0,
+        "initialRequirement": 120
+    },
+    {
+        "sourceMapId": 52,
+        "transitionIndex": 2,
+        "transitionCode": "10",
+        "destinationScene": "zDesertCavernA",
+        "destinationMapId": 67,
+        "requirementIndex": 1,
+        "initialRequirement": 1000
+    },
+    {
+        "sourceMapId": 53,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "zDesertCalmB",
+        "destinationMapId": 52,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 53,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "zDesertMildA",
+        "destinationMapId": 57,
+        "requirementIndex": 0,
+        "initialRequirement": 150
+    },
+    {
+        "sourceMapId": 54,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "zDesertaTown",
+        "destinationMapId": 50,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 54,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "zFishingB",
+        "destinationMapId": 55,
+        "requirementIndex": 0,
+        "initialRequirement": 15
+    },
+    {
+        "sourceMapId": 55,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "zFishingA",
+        "destinationMapId": 54,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 55,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "zFishingC",
+        "destinationMapId": 61,
+        "requirementIndex": 0,
+        "initialRequirement": 30
+    },
+    {
+        "sourceMapId": 56,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "zFishingA",
+        "destinationMapId": 54,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 56,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "zFishingC",
+        "destinationMapId": 61,
+        "requirementIndex": 0,
+        "initialRequirement": 30
+    },
+    {
+        "sourceMapId": 57,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "zDesertCalmC",
+        "destinationMapId": 53,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 57,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "zDesertMildB",
+        "destinationMapId": 58,
+        "requirementIndex": 0,
+        "initialRequirement": 200
+    },
+    {
+        "sourceMapId": 58,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "zDesertMildA",
+        "destinationMapId": 57,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 58,
+        "transitionIndex": 1,
+        "transitionCode": "5",
+        "destinationScene": "zDesertMildC",
+        "destinationMapId": 59,
+        "requirementIndex": 0,
+        "initialRequirement": 250
+    },
+    {
+        "sourceMapId": 59,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "zDesertMildB",
+        "destinationMapId": 58,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 59,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "zDesertMildD",
+        "destinationMapId": 60,
+        "requirementIndex": 0,
+        "initialRequirement": 300
+    },
+    {
+        "sourceMapId": 60,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "zDesertMildC",
+        "destinationMapId": 59,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 60,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "zDesertNightA",
+        "destinationMapId": 62,
+        "requirementIndex": 0,
+        "initialRequirement": 500
+    },
+    {
+        "sourceMapId": 61,
+        "transitionIndex": 0,
+        "transitionCode": "1",
+        "destinationScene": "zFishingB",
+        "destinationMapId": 55,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 62,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "zDesertMildD",
+        "destinationMapId": 60,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 62,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "zDesertNightB",
+        "destinationMapId": 63,
+        "requirementIndex": 0,
+        "initialRequirement": 1000
+    },
+    {
+        "sourceMapId": 63,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "zDesertNightA",
+        "destinationMapId": 62,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 63,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "zDesertNightC",
+        "destinationMapId": 64,
+        "requirementIndex": 0,
+        "initialRequirement": 2000
+    },
+    {
+        "sourceMapId": 64,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "zDesertNightB",
+        "destinationMapId": 63,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 64,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "zDesertNightD",
+        "destinationMapId": 65,
+        "requirementIndex": 0,
+        "initialRequirement": 3000
+    },
+    {
+        "sourceMapId": 64,
+        "transitionIndex": 2,
+        "transitionCode": "11",
+        "destinationScene": "zDesertMummy",
+        "destinationMapId": 69,
+        "requirementIndex": 1,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 65,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "zDesertNightC",
+        "destinationMapId": 64,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 66,
+        "transitionIndex": 0,
+        "transitionCode": "16",
+        "destinationScene": "zDesertNightD",
+        "destinationMapId": 65,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 67,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "zDesertCalmB",
+        "destinationMapId": 52,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 67,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "zDesertCavernB",
+        "destinationMapId": 70,
+        "requirementIndex": 0,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 68,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "zDesertCalmB",
+        "destinationMapId": 52,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 69,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "zDesertNightC",
+        "destinationMapId": 64,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 70,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "zDesertCavernA",
+        "destinationMapId": 67,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 71,
+        "transitionIndex": 0,
+        "transitionCode": "99",
+        "destinationScene": "zDesertCavernA",
+        "destinationMapId": 67,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 72,
+        "transitionIndex": 0,
+        "transitionCode": "99",
+        "destinationScene": "zFishingD",
+        "destinationMapId": 72,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 73,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "zDesertCalmC",
+        "destinationMapId": 53,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 74,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 75,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 76,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 77,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 78,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 79,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 80,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 81,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 82,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 83,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 84,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 85,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 86,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 87,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 88,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 89,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 90,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 91,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 92,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 93,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 94,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 95,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 96,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 97,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 98,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 99,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 100,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "ySnowA1",
+        "destinationMapId": 101,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 100,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "xSpaceaaTown",
+        "destinationMapId": 150,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 100,
+        "transitionIndex": 2,
+        "transitionCode": "8",
+        "destinationScene": "ySnowZ1",
+        "destinationMapId": 102,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 100,
+        "transitionIndex": 3,
+        "transitionCode": "10",
+        "destinationScene": "zDesertaTown",
+        "destinationMapId": 50,
+        "requirementIndex": 2,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 100,
+        "transitionIndex": 4,
+        "transitionCode": "21",
+        "destinationScene": "ySnowA4",
+        "destinationMapId": 118,
+        "requirementIndex": 3,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 101,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "ySnowaTown",
+        "destinationMapId": 100,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 101,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "ySnowA2",
+        "destinationMapId": 103,
+        "requirementIndex": 0,
+        "initialRequirement": 1000
+    },
+    {
+        "sourceMapId": 102,
+        "transitionIndex": 0,
+        "transitionCode": "3",
+        "destinationScene": "ySnowaTown",
+        "destinationMapId": 100,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 103,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "ySnowA1",
+        "destinationMapId": 101,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 103,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "ySnowA3",
+        "destinationMapId": 104,
+        "requirementIndex": 0,
+        "initialRequirement": 2000
+    },
+    {
+        "sourceMapId": 104,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "ySnowA2",
+        "destinationMapId": 103,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 104,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "ySnowB1",
+        "destinationMapId": 105,
+        "requirementIndex": 0,
+        "initialRequirement": 3000
+    },
+    {
+        "sourceMapId": 104,
+        "transitionIndex": 2,
+        "transitionCode": "11",
+        "destinationScene": "ySnowD1",
+        "destinationMapId": 116,
+        "requirementIndex": 1,
+        "initialRequirement": 100000
+    },
+    {
+        "sourceMapId": 105,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "ySnowA3",
+        "destinationMapId": 104,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 105,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "ySnowB2",
+        "destinationMapId": 106,
+        "requirementIndex": 0,
+        "initialRequirement": 4000
+    },
+    {
+        "sourceMapId": 106,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "ySnowB1",
+        "destinationMapId": 105,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 106,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "ySnowB3",
+        "destinationMapId": 107,
+        "requirementIndex": 0,
+        "initialRequirement": 6000
+    },
+    {
+        "sourceMapId": 107,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "ySnowB2",
+        "destinationMapId": 106,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 107,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "ySnowB4",
+        "destinationMapId": 108,
+        "requirementIndex": 0,
+        "initialRequirement": 8000
+    },
+    {
+        "sourceMapId": 108,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "ySnowB3",
+        "destinationMapId": 107,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 108,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "ySnowB5",
+        "destinationMapId": 109,
+        "requirementIndex": 0,
+        "initialRequirement": 11000
+    },
+    {
+        "sourceMapId": 109,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "ySnowB4",
+        "destinationMapId": 108,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 109,
+        "transitionIndex": 1,
+        "transitionCode": "11",
+        "destinationScene": "ySnowC1",
+        "destinationMapId": 110,
+        "requirementIndex": 0,
+        "initialRequirement": 15000
+    },
+    {
+        "sourceMapId": 110,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "ySnowB5",
+        "destinationMapId": 109,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 110,
+        "transitionIndex": 1,
+        "transitionCode": "11",
+        "destinationScene": "ySnowC2",
+        "destinationMapId": 111,
+        "requirementIndex": 0,
+        "initialRequirement": 18000
+    },
+    {
+        "sourceMapId": 111,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "ySnowC1",
+        "destinationMapId": 110,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 111,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "ySnowC3",
+        "destinationMapId": 112,
+        "requirementIndex": 0,
+        "initialRequirement": 22000
+    },
+    {
+        "sourceMapId": 112,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "ySnowC2",
+        "destinationMapId": 111,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 112,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "ySnowC4",
+        "destinationMapId": 113,
+        "requirementIndex": 0,
+        "initialRequirement": 35000
+    },
+    {
+        "sourceMapId": 113,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "ySnowC3",
+        "destinationMapId": 112,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 114,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "ySnowC4",
+        "destinationMapId": 113,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 115,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "ySnowA2",
+        "destinationMapId": 103,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 116,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "ySnowA3",
+        "destinationMapId": 104,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 116,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "ySnowD2",
+        "destinationMapId": 117,
+        "requirementIndex": 0,
+        "initialRequirement": 250000
+    },
+    {
+        "sourceMapId": 117,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "ySnowD1",
+        "destinationMapId": 116,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 118,
+        "transitionIndex": 0,
+        "transitionCode": "3",
+        "destinationScene": "ySnowaTown",
+        "destinationMapId": 100,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 119,
+        "transitionIndex": 0,
+        "transitionCode": "99",
+        "destinationScene": "ySnowA4",
+        "destinationMapId": 118,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 120,
+        "transitionIndex": 0,
+        "transitionCode": "3",
+        "destinationScene": "ySnowD2",
+        "destinationMapId": 117,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 121,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 122,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 123,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 124,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 125,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 126,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 127,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 128,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 129,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 130,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 131,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 132,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 133,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 134,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 135,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 136,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 137,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 138,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 139,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 140,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 141,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 142,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 143,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 144,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 145,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 146,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 147,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 148,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 149,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 150,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "ySnowaTown",
+        "destinationMapId": 100,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 150,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "wLavaaTown",
+        "destinationMapId": 200,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 150,
+        "transitionIndex": 2,
+        "transitionCode": "11",
+        "destinationScene": "xSpaceA1",
+        "destinationMapId": 151,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 151,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "xSpaceaaTown",
+        "destinationMapId": 150,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 151,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "xSpaceA2",
+        "destinationMapId": 152,
+        "requirementIndex": 0,
+        "initialRequirement": 5000
+    },
+    {
+        "sourceMapId": 152,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "xSpaceA1",
+        "destinationMapId": 151,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 152,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "xSpaceA3",
+        "destinationMapId": 153,
+        "requirementIndex": 0,
+        "initialRequirement": 12000
+    },
+    {
+        "sourceMapId": 153,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "xSpaceA2",
+        "destinationMapId": 152,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 153,
+        "transitionIndex": 1,
+        "transitionCode": "5",
+        "destinationScene": "xSpaceA4",
+        "destinationMapId": 154,
+        "requirementIndex": 0,
+        "initialRequirement": 18000
+    },
+    {
+        "sourceMapId": 154,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "xSpaceA3",
+        "destinationMapId": 153,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 154,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "xSpaceB1",
+        "destinationMapId": 155,
+        "requirementIndex": 0,
+        "initialRequirement": 25000
+    },
+    {
+        "sourceMapId": 155,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "xSpaceA4",
+        "destinationMapId": 154,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 155,
+        "transitionIndex": 1,
+        "transitionCode": "16",
+        "destinationScene": "xSpaceB2",
+        "destinationMapId": 156,
+        "requirementIndex": 0,
+        "initialRequirement": 40000
+    },
+    {
+        "sourceMapId": 156,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "xSpaceB1",
+        "destinationMapId": 155,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 156,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "xSpaceB3",
+        "destinationMapId": 157,
+        "requirementIndex": 0,
+        "initialRequirement": 60000
+    },
+    {
+        "sourceMapId": 157,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "xSpaceB2",
+        "destinationMapId": 156,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 157,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "xSpaceB4",
+        "destinationMapId": 158,
+        "requirementIndex": 0,
+        "initialRequirement": 90000
+    },
+    {
+        "sourceMapId": 158,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "xSpaceB3",
+        "destinationMapId": 157,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 158,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "xSpaceB5",
+        "destinationMapId": 159,
+        "requirementIndex": 0,
+        "initialRequirement": 120000
+    },
+    {
+        "sourceMapId": 159,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "xSpaceB4",
+        "destinationMapId": 158,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 159,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "xSpaceC1",
+        "destinationMapId": 160,
+        "requirementIndex": 0,
+        "initialRequirement": 150000
+    },
+    {
+        "sourceMapId": 160,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "xSpaceB5",
+        "destinationMapId": 159,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 160,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "xSpaceC2",
+        "destinationMapId": 161,
+        "requirementIndex": 0,
+        "initialRequirement": 190000
+    },
+    {
+        "sourceMapId": 161,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "xSpaceC1",
+        "destinationMapId": 160,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 161,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "xSpaceC3",
+        "destinationMapId": 162,
+        "requirementIndex": 0,
+        "initialRequirement": 250000
+    },
+    {
+        "sourceMapId": 162,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "xSpaceC2",
+        "destinationMapId": 161,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 162,
+        "transitionIndex": 1,
+        "transitionCode": "11",
+        "destinationScene": "xSpaceC4",
+        "destinationMapId": 163,
+        "requirementIndex": 0,
+        "initialRequirement": 300000
+    },
+    {
+        "sourceMapId": 163,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "xSpaceC3",
+        "destinationMapId": 162,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 164,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "xSpaceA2",
+        "destinationMapId": 152,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 165,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "xSpaceC4",
+        "destinationMapId": 163,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 166,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "xSpaceC2",
+        "destinationMapId": 161,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 167,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 168,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 169,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 170,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 171,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 172,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 173,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 174,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 175,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 176,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 177,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 178,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 179,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 180,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 181,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 182,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 183,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 184,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 185,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 186,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 187,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 188,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 189,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 190,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 191,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 192,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 193,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 194,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 195,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 196,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 197,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 198,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 199,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 200,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "xSpaceaaTown",
+        "destinationMapId": 150,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 200,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "vSpiritaTown",
+        "destinationMapId": 250,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 200,
+        "transitionIndex": 2,
+        "transitionCode": "14",
+        "destinationScene": "wLavaA1",
+        "destinationMapId": 201,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 201,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "wLavaaTown",
+        "destinationMapId": 200,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 201,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "wLavaA2",
+        "destinationMapId": 202,
+        "requirementIndex": 0,
+        "initialRequirement": 15000
+    },
+    {
+        "sourceMapId": 202,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "wLavaA1",
+        "destinationMapId": 201,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 202,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "wLavaA3",
+        "destinationMapId": 203,
+        "requirementIndex": 0,
+        "initialRequirement": 25000
+    },
+    {
+        "sourceMapId": 203,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "wLavaA2",
+        "destinationMapId": 202,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 203,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "wLavaA4",
+        "destinationMapId": 204,
+        "requirementIndex": 0,
+        "initialRequirement": 40000
+    },
+    {
+        "sourceMapId": 203,
+        "transitionIndex": 2,
+        "transitionCode": "12",
+        "destinationScene": "wLavaAhole",
+        "destinationMapId": 216,
+        "requirementIndex": 1,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 204,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "wLavaA3",
+        "destinationMapId": 203,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 204,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "wLavaA5",
+        "destinationMapId": 205,
+        "requirementIndex": 0,
+        "initialRequirement": 50000
+    },
+    {
+        "sourceMapId": 205,
+        "transitionIndex": 0,
+        "transitionCode": "16",
+        "destinationScene": "wLavaA4",
+        "destinationMapId": 204,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 205,
+        "transitionIndex": 1,
+        "transitionCode": "17",
+        "destinationScene": "wLavaB1",
+        "destinationMapId": 206,
+        "requirementIndex": 0,
+        "initialRequirement": 75000
+    },
+    {
+        "sourceMapId": 206,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "wLavaA5",
+        "destinationMapId": 205,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 206,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "wLavaB2",
+        "destinationMapId": 207,
+        "requirementIndex": 0,
+        "initialRequirement": 100000
+    },
+    {
+        "sourceMapId": 207,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "wLavaB1",
+        "destinationMapId": 206,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 207,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "wLavaB3",
+        "destinationMapId": 208,
+        "requirementIndex": 0,
+        "initialRequirement": 200000
+    },
+    {
+        "sourceMapId": 208,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "wLavaB2",
+        "destinationMapId": 207,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 208,
+        "transitionIndex": 1,
+        "transitionCode": "5",
+        "destinationScene": "wLavaB4",
+        "destinationMapId": 209,
+        "requirementIndex": 0,
+        "initialRequirement": 300000
+    },
+    {
+        "sourceMapId": 209,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "wLavaB3",
+        "destinationMapId": 208,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 209,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "wLavaB5",
+        "destinationMapId": 210,
+        "requirementIndex": 0,
+        "initialRequirement": 450000
+    },
+    {
+        "sourceMapId": 210,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "wLavaB4",
+        "destinationMapId": 209,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 210,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "wLavaB6",
+        "destinationMapId": 211,
+        "requirementIndex": 0,
+        "initialRequirement": 600000
+    },
+    {
+        "sourceMapId": 211,
+        "transitionIndex": 0,
+        "transitionCode": "10",
+        "destinationScene": "wLavaB5",
+        "destinationMapId": 210,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 211,
+        "transitionIndex": 1,
+        "transitionCode": "11",
+        "destinationScene": "wLavaC1",
+        "destinationMapId": 212,
+        "requirementIndex": 0,
+        "initialRequirement": 1000000
+    },
+    {
+        "sourceMapId": 212,
+        "transitionIndex": 0,
+        "transitionCode": "13",
+        "destinationScene": "wLavaB6",
+        "destinationMapId": 211,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 212,
+        "transitionIndex": 1,
+        "transitionCode": "14",
+        "destinationScene": "wLavaC2",
+        "destinationMapId": 213,
+        "requirementIndex": 0,
+        "initialRequirement": 3000000
+    },
+    {
+        "sourceMapId": 213,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "wLavaC1",
+        "destinationMapId": 212,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 214,
+        "transitionIndex": 0,
+        "transitionCode": "2",
+        "destinationScene": "wLavaB6",
+        "destinationMapId": 211,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 215,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "wLavaA2",
+        "destinationMapId": 202,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 216,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "wLavaA3",
+        "destinationMapId": 203,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 217,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 218,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 219,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 220,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 221,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 222,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 223,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 224,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 225,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 226,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 227,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 228,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 229,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 230,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 231,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 232,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 233,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 234,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 235,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 236,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 237,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 238,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 239,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 240,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 241,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 242,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 243,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 244,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 245,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 246,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 247,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 248,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 249,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 250,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "wLavaaTown",
+        "destinationMapId": 200,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 250,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "uAquaaTown",
+        "destinationMapId": 300,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 250,
+        "transitionIndex": 2,
+        "transitionCode": "14",
+        "destinationScene": "vSpiritA1",
+        "destinationMapId": 251,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 251,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "vSpiritaTown",
+        "destinationMapId": 250,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 251,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritA2",
+        "destinationMapId": 252,
+        "requirementIndex": 0,
+        "initialRequirement": 30000
+    },
+    {
+        "sourceMapId": 252,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritA1",
+        "destinationMapId": 251,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 252,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "vSpiritA3",
+        "destinationMapId": 253,
+        "requirementIndex": 0,
+        "initialRequirement": 50000
+    },
+    {
+        "sourceMapId": 253,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "vSpiritA2",
+        "destinationMapId": 252,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 253,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "vSpiritA4",
+        "destinationMapId": 254,
+        "requirementIndex": 0,
+        "initialRequirement": 100000
+    },
+    {
+        "sourceMapId": 254,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritA3",
+        "destinationMapId": 253,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 254,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "vSpiritA5",
+        "destinationMapId": 255,
+        "requirementIndex": 0,
+        "initialRequirement": 250000
+    },
+    {
+        "sourceMapId": 255,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "vSpiritA4",
+        "destinationMapId": 254,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 255,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "vSpiritB1",
+        "destinationMapId": 256,
+        "requirementIndex": 0,
+        "initialRequirement": 400000
+    },
+    {
+        "sourceMapId": 256,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritA5",
+        "destinationMapId": 255,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 256,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "vSpiritB2",
+        "destinationMapId": 257,
+        "requirementIndex": 0,
+        "initialRequirement": 1100000
+    },
+    {
+        "sourceMapId": 257,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "vSpiritB1",
+        "destinationMapId": 256,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 257,
+        "transitionIndex": 1,
+        "transitionCode": "6",
+        "destinationScene": "vSpiritB3",
+        "destinationMapId": 258,
+        "requirementIndex": 0,
+        "initialRequirement": 3200000
+    },
+    {
+        "sourceMapId": 258,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "vSpiritB2",
+        "destinationMapId": 257,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 258,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "vSpiritB4",
+        "destinationMapId": 259,
+        "requirementIndex": 0,
+        "initialRequirement": 8000000
+    },
+    {
+        "sourceMapId": 259,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "vSpiritB3",
+        "destinationMapId": 258,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 259,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "vSpiritC1",
+        "destinationMapId": 260,
+        "requirementIndex": 0,
+        "initialRequirement": 12000000
+    },
+    {
+        "sourceMapId": 260,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "vSpiritB4",
+        "destinationMapId": 259,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 260,
+        "transitionIndex": 1,
+        "transitionCode": "16",
+        "destinationScene": "vSpiritC2",
+        "destinationMapId": 261,
+        "requirementIndex": 0,
+        "initialRequirement": 25000000
+    },
+    {
+        "sourceMapId": 261,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritC1",
+        "destinationMapId": 260,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 261,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "vSpiritD1",
+        "destinationMapId": 262,
+        "requirementIndex": 0,
+        "initialRequirement": 70000000
+    },
+    {
+        "sourceMapId": 262,
+        "transitionIndex": 0,
+        "transitionCode": "21",
+        "destinationScene": "vSpiritC2",
+        "destinationMapId": 261,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 262,
+        "transitionIndex": 1,
+        "transitionCode": "22",
+        "destinationScene": "vSpiritD2",
+        "destinationMapId": 263,
+        "requirementIndex": 0,
+        "initialRequirement": 100000000
+    },
+    {
+        "sourceMapId": 263,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "vSpiritD1",
+        "destinationMapId": 262,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 263,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "vSpiritD3",
+        "destinationMapId": 264,
+        "requirementIndex": 0,
+        "initialRequirement": 150000000
+    },
+    {
+        "sourceMapId": 264,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "vSpiritD2",
+        "destinationMapId": 263,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 265,
+        "transitionIndex": 0,
+        "transitionCode": "4",
+        "destinationScene": "vSpiritA2",
+        "destinationMapId": 252,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 266,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "vSpiritD3",
+        "destinationMapId": 264,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 267,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 268,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 269,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 270,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 271,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 272,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 273,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 274,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 275,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 276,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 277,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 278,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 279,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 280,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 281,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 282,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 283,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 284,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 285,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 286,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 287,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 288,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 289,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 290,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 291,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 292,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 293,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 294,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 295,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 296,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 297,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 298,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 299,
+        "transitionIndex": 0,
+        "transitionCode": "Z",
+        "destinationScene": "Z",
+        "destinationMapId": 46,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 300,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "vSpiritaTown",
+        "destinationMapId": 250,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 300,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "NEXTWORLD",
+        "destinationMapId": null,
+        "requirementIndex": 0,
+        "initialRequirement": 1
+    },
+    {
+        "sourceMapId": 300,
+        "transitionIndex": 2,
+        "transitionCode": "14",
+        "destinationScene": "uAquaA1",
+        "destinationMapId": 301,
+        "requirementIndex": 1,
+        "initialRequirement": 0
+    },
+    {
+        "sourceMapId": 301,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "uAquaaTown",
+        "destinationMapId": 300,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 301,
+        "transitionIndex": 1,
+        "transitionCode": "7",
+        "destinationScene": "uAquaA2",
+        "destinationMapId": 302,
+        "requirementIndex": 0,
+        "initialRequirement": 100000
+    },
+    {
+        "sourceMapId": 302,
+        "transitionIndex": 0,
+        "transitionCode": "15",
+        "destinationScene": "uAquaA1",
+        "destinationMapId": 301,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 302,
+        "transitionIndex": 1,
+        "transitionCode": "16",
+        "destinationScene": "uAquaA3",
+        "destinationMapId": 303,
+        "requirementIndex": 0,
+        "initialRequirement": 250000
+    },
+    {
+        "sourceMapId": 303,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "uAquaA2",
+        "destinationMapId": 302,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 303,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "uAquaA7",
+        "destinationMapId": 307,
+        "requirementIndex": 0,
+        "initialRequirement": 10000000
+    },
+    {
+        "sourceMapId": 303,
+        "transitionIndex": 2,
+        "transitionCode": "7",
+        "destinationScene": "uAquaA4",
+        "destinationMapId": 304,
+        "requirementIndex": 1,
+        "initialRequirement": 1500000
+    },
+    {
+        "sourceMapId": 304,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "uAquaA3",
+        "destinationMapId": 303,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 304,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "uAquaA5",
+        "destinationMapId": 305,
+        "requirementIndex": 0,
+        "initialRequirement": 5000000
+    },
+    {
+        "sourceMapId": 305,
+        "transitionIndex": 0,
+        "transitionCode": "27",
+        "destinationScene": "uAquaA4",
+        "destinationMapId": 304,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 305,
+        "transitionIndex": 1,
+        "transitionCode": "28",
+        "destinationScene": "uAquaB1",
+        "destinationMapId": 315,
+        "requirementIndex": 0,
+        "initialRequirement": 20000000
+    },
+    {
+        "sourceMapId": 305,
+        "transitionIndex": 2,
+        "transitionCode": "29",
+        "destinationScene": "uAquaA6",
+        "destinationMapId": 306,
+        "requirementIndex": 1,
+        "initialRequirement": 1000000
+    },
+    {
+        "sourceMapId": 306,
+        "transitionIndex": 0,
+        "transitionCode": "3",
+        "destinationScene": "uAquaA5",
+        "destinationMapId": 305,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 307,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "uAquaA3",
+        "destinationMapId": 303,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 307,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "uAquaA10",
+        "destinationMapId": 310,
+        "requirementIndex": 0,
+        "initialRequirement": 250000000
+    },
+    {
+        "sourceMapId": 307,
+        "transitionIndex": 2,
+        "transitionCode": "13",
+        "destinationScene": "uAquaA8",
+        "destinationMapId": 308,
+        "requirementIndex": 1,
+        "initialRequirement": 20000000
+    },
+    {
+        "sourceMapId": 308,
+        "transitionIndex": 0,
+        "transitionCode": "20",
+        "destinationScene": "uAquaA7",
+        "destinationMapId": 307,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 308,
+        "transitionIndex": 1,
+        "transitionCode": "21",
+        "destinationScene": "uAquaA9",
+        "destinationMapId": 309,
+        "requirementIndex": 0,
+        "initialRequirement": 60000000
+    },
+    {
+        "sourceMapId": 309,
+        "transitionIndex": 0,
+        "transitionCode": "16",
+        "destinationScene": "uAquaA8",
+        "destinationMapId": 308,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 310,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "uAquaA7",
+        "destinationMapId": 307,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 310,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "uAquaA11",
+        "destinationMapId": 311,
+        "requirementIndex": 0,
+        "initialRequirement": 500000000
+    },
+    {
+        "sourceMapId": 310,
+        "transitionIndex": 2,
+        "transitionCode": "10",
+        "destinationScene": "uAquaA10",
+        "destinationMapId": 310,
+        "requirementIndex": 1,
+        "initialRequirement": 75000000
+    },
+    {
+        "sourceMapId": 311,
+        "transitionIndex": 0,
+        "transitionCode": "14",
+        "destinationScene": "uAquaA10",
+        "destinationMapId": 310,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 311,
+        "transitionIndex": 1,
+        "transitionCode": "15",
+        "destinationScene": "uAquaA12",
+        "destinationMapId": 312,
+        "requirementIndex": 0,
+        "initialRequirement": 1000000000
+    },
+    {
+        "sourceMapId": 312,
+        "transitionIndex": 0,
+        "transitionCode": "5",
+        "destinationScene": "uAquaA11",
+        "destinationMapId": 311,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 313,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "uAquaA10",
+        "destinationMapId": 310,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 314,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "uAquaA2",
+        "destinationMapId": 302,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 315,
+        "transitionIndex": 0,
+        "transitionCode": "14",
+        "destinationScene": "uAquaA5",
+        "destinationMapId": 305,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 315,
+        "transitionIndex": 1,
+        "transitionCode": "15",
+        "destinationScene": "uAquaB2",
+        "destinationMapId": 316,
+        "requirementIndex": 0,
+        "initialRequirement": 2000000
+    },
+    {
+        "sourceMapId": 316,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "uAquaB1",
+        "destinationMapId": 315,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 316,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "uAquaB3",
+        "destinationMapId": 317,
+        "requirementIndex": 0,
+        "initialRequirement": 6000000
+    },
+    {
+        "sourceMapId": 317,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "uAquaB2",
+        "destinationMapId": 316,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 317,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "uAquaB11",
+        "destinationMapId": 325,
+        "requirementIndex": 0,
+        "initialRequirement": 1000000000
+    },
+    {
+        "sourceMapId": 317,
+        "transitionIndex": 2,
+        "transitionCode": "13",
+        "destinationScene": "uAquaB4",
+        "destinationMapId": 318,
+        "requirementIndex": 1,
+        "initialRequirement": 40000000
+    },
+    {
+        "sourceMapId": 318,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "uAquaB3",
+        "destinationMapId": 317,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 318,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "uAquaB5",
+        "destinationMapId": 319,
+        "requirementIndex": 0,
+        "initialRequirement": 60000000
+    },
+    {
+        "sourceMapId": 319,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "uAquaB4",
+        "destinationMapId": 318,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 319,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "uAquaB6",
+        "destinationMapId": 320,
+        "requirementIndex": 0,
+        "initialRequirement": 125000000
+    },
+    {
+        "sourceMapId": 320,
+        "transitionIndex": 0,
+        "transitionCode": "17",
+        "destinationScene": "uAquaB5",
+        "destinationMapId": 319,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 320,
+        "transitionIndex": 1,
+        "transitionCode": "18",
+        "destinationScene": "uAquaB7",
+        "destinationMapId": 321,
+        "requirementIndex": 0,
+        "initialRequirement": 250000000
+    },
+    {
+        "sourceMapId": 321,
+        "transitionIndex": 0,
+        "transitionCode": "7",
+        "destinationScene": "uAquaB6",
+        "destinationMapId": 320,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 321,
+        "transitionIndex": 1,
+        "transitionCode": "8",
+        "destinationScene": "uAquaB8",
+        "destinationMapId": 322,
+        "requirementIndex": 0,
+        "initialRequirement": 350000000
+    },
+    {
+        "sourceMapId": 322,
+        "transitionIndex": 0,
+        "transitionCode": "9",
+        "destinationScene": "uAquaB7",
+        "destinationMapId": 321,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 322,
+        "transitionIndex": 1,
+        "transitionCode": "10",
+        "destinationScene": "uAquaB9",
+        "destinationMapId": 323,
+        "requirementIndex": 0,
+        "initialRequirement": 500000000
+    },
+    {
+        "sourceMapId": 323,
+        "transitionIndex": 0,
+        "transitionCode": "12",
+        "destinationScene": "uAquaB8",
+        "destinationMapId": 322,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 323,
+        "transitionIndex": 1,
+        "transitionCode": "13",
+        "destinationScene": "uAquaB10",
+        "destinationMapId": 324,
+        "requirementIndex": 0,
+        "initialRequirement": 750000000
+    },
+    {
+        "sourceMapId": 324,
+        "transitionIndex": 0,
+        "transitionCode": "8",
+        "destinationScene": "uAquaB9",
+        "destinationMapId": 323,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 324,
+        "transitionIndex": 1,
+        "transitionCode": "9",
+        "destinationScene": "uAquaB10",
+        "destinationMapId": 324,
+        "requirementIndex": 0,
+        "initialRequirement": 1000000000
+    },
+    {
+        "sourceMapId": 325,
+        "transitionIndex": 0,
+        "transitionCode": "11",
+        "destinationScene": "uAquaB3",
+        "destinationMapId": 317,
+        "requirementIndex": null,
+        "initialRequirement": null
+    },
+    {
+        "sourceMapId": 325,
+        "transitionIndex": 1,
+        "transitionCode": "12",
+        "destinationScene": "uAquaB12",
+        "destinationMapId": 326,
+        "requirementIndex": 0,
+        "initialRequirement": 2000000000
+    },
+    {
+        "sourceMapId": 326,
+        "transitionIndex": 0,
+        "transitionCode": "6",
+        "destinationScene": "uAquaB11",
+        "destinationMapId": 325,
+        "requirementIndex": null,
+        "initialRequirement": null
+    }
+]

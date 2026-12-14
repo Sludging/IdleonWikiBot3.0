@@ -65,6 +65,20 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "Marble", "chance": 0.014, "quantity": 2},
                     <SubTableModel>{"name": "Godshard", "chance": 0.015, "quantity": 2},
                     <SubTableModel>{"name": "Prehistrium", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore1", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore2", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore3", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore4", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore5", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore6", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore7", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore8", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore9", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore10", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore11", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore12", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore13", "chance": 0.015, "quantity": 2},
+                    <SubTableModel>{"name": "Ore14", "chance": 0.015, "quantity": 2},
                     <SubTableModel>{"name": "Motherlode", "chance": 1e-08, "quantity": 2},
                     <SubTableModel>{"name": "Bug14", "chance": 1e-08, "quantity": 2},
                     <SubTableModel>{"name": "MotherlodeTREE", "chance": 1e-08, "quantity": 2},
@@ -74,7 +88,8 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "Spelunking2", "chance": 0, "quantity": 1},
                     <SubTableModel>{"name": "Spelunking3", "chance": 0, "quantity": 1},
                     <SubTableModel>{"name": "Spelunking4", "chance": 0, "quantity": 1},
-                    <SubTableModel>{"name": "Spelunking5", "chance": 0, "quantity": 1}
+                    <SubTableModel>{"name": "Spelunking5", "chance": 0, "quantity": 1},
+                    <SubTableModel>{"name": "Spelunking6", "chance": 0, "quantity": 1}
                 ]
             }),
         new SubTablesBase("DropTable5", <SubTablesModel>{
@@ -390,6 +405,7 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "w7b10", "chance": 0.001, "quantity": 1},
                     <SubTableModel>{"name": "w7b11", "chance": 0.001, "quantity": 1},
                     <SubTableModel>{"name": "w7b12", "chance": 0.001, "quantity": 1},
+                    <SubTableModel>{"name": "w7c3", "chance": 0.001, "quantity": 1},
                     <SubTableModel>{"name": "w7d1", "chance": 0.0025, "quantity": 1}
                 ]
             }),
@@ -489,6 +505,20 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "Marble", "chance": 8.4e-05, "quantity": 2},
                     <SubTableModel>{"name": "Godshard", "chance": 9e-05, "quantity": 2},
                     <SubTableModel>{"name": "Prehistrium", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore1", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore2", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore3", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore4", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore5", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore6", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore7", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore8", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore9", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore10", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore11", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore12", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore13", "chance": 9e-05, "quantity": 2},
+                    <SubTableModel>{"name": "Ore14", "chance": 9e-05, "quantity": 2},
                     <SubTableModel>{"name": "Motherlode", "chance": 6e-11, "quantity": 2},
                     <SubTableModel>{"name": "Bug14", "chance": 6e-11, "quantity": 2},
                     <SubTableModel>{"name": "MotherlodeTREE", "chance": 6e-11, "quantity": 2},
@@ -499,6 +529,7 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "Spelunking3", "chance": 0, "quantity": 1},
                     <SubTableModel>{"name": "Spelunking4", "chance": 0, "quantity": 1},
                     <SubTableModel>{"name": "Spelunking5", "chance": 0, "quantity": 1},
+                    <SubTableModel>{"name": "Spelunking6", "chance": 0, "quantity": 1},
                     <SubTableModel>{"name": "Crystal0", "chance": 0.003, "quantity": 1},
                     <SubTableModel>{"name": "OakTree", "chance": 4.8e-05, "quantity": 1},
                     <SubTableModel>{"name": "BirchTree", "chance": 5.1e-05, "quantity": 1},
@@ -742,6 +773,7 @@ export const initSubTableRepo = () => {
                     <SubTableModel>{"name": "w7b10", "chance": 5e-06, "quantity": 1},
                     <SubTableModel>{"name": "w7b11", "chance": 5e-06, "quantity": 1},
                     <SubTableModel>{"name": "w7b12", "chance": 5e-06, "quantity": 1},
+                    <SubTableModel>{"name": "w7c3", "chance": 5e-06, "quantity": 1},
                     <SubTableModel>{"name": "w7d1", "chance": 1.25e-05, "quantity": 1}
                 ]
             })    

@@ -26,7 +26,7 @@ class ClamworksBonusRepo(Repository[ClamworksBonus]):
             toAdd = ClamworksBonus(
                 description=replaceUnderscores(desc),
                 value=values[n],
-                cost=costs[n],
+                cost=costs[n] if n < len(costs) else None,
             )
             cls.addList(toAdd)
             cls.add(f"{n}", toAdd)

@@ -611,7 +611,7 @@ export const initResearchGridBonusRepo = () => {
             }),
         new ResearchGridBonusBase(67, <ResearchGridBonusModel>{
                 "index": 67,
-                "name": "Sticky Crowns",
+                "name": "Stickery Crowns",
                 "maxLevel": 3,
                 "bonusPerLevel": 25,
                 "x3": 0,
@@ -1484,21 +1484,21 @@ export const initResearchGridBonusRepo = () => {
             }),
         new ResearchGridBonusBase(164, <ResearchGridBonusModel>{
                 "index": 164,
-                "name": "Name",
-                "maxLevel": 1,
-                "bonusPerLevel": 1,
+                "name": "Menagerie Missionary",
+                "maxLevel": 4,
+                "bonusPerLevel": 8,
                 "x3": 0,
                 "x4": 0,
-                "description": "desc"
+                "description": "Unlocks +| more Missions for the Luminous Menagerie, so you can claim more shells and rank up! @ Also, +{% hourly Lumi Gains"
             }),
         new ResearchGridBonusBase(165, <ResearchGridBonusModel>{
                 "index": 165,
-                "name": "Name",
-                "maxLevel": 1,
-                "bonusPerLevel": 1,
+                "name": "Lil' Baby Menagerie",
+                "maxLevel": 4,
+                "bonusPerLevel": 5,
                 "x3": 0,
                 "x4": 0,
-                "description": "desc"
+                "description": "Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie! @ Also boosts hourly Lumi Gains by }x"
             }),
         new ResearchGridBonusBase(166, <ResearchGridBonusModel>{
                 "index": 166,

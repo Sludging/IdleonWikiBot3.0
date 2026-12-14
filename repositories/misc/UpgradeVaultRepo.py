@@ -1,7 +1,7 @@
 from typing import List, Dict
 
 from definitions.misc.UpgradeVault import UpgradeVault
-from helpers.HelperFunctions import replaceUnderscores, getFromSplitArray
+from helpers.HelperFunctions import replaceUnderscores, getFromSplitArray, getFromMixedArray
 from repositories.master.Repository import Repository
 
 
@@ -46,11 +46,13 @@ class UpgradeVaultRepo(Repository[UpgradeVault]):
 
 	@classmethod
 	def getSections(cls) -> List[str]:
-		return ["UpgradeVault"]
+		return ["UpgradeVault", "Research"]
 
 	@classmethod
 	def generateRepo(cls) -> None:
 		vault_data = getFromSplitArray(cls.getSection())
+		research = getFromMixedArray(cls.getSection(1), replaceUnderscores=False, respectDelimiter=True)
+		event_shop_eligible_ids = set(research[63])
 
 		for index, data in enumerate(vault_data):
 			if not data or len(data) < 11:  # We need at least 11 fields since we use index 10
@@ -83,6 +85,7 @@ class UpgradeVaultRepo(Repository[UpgradeVault]):
 				scaling_factor = data[2],
 				x1 = data[3],
 				max_level = data[4],
+				eventShopMaxLevelEligible = str(index) in event_shop_eligible_ids,
 				value = data[5],
 				unlock_req = data[6],
 				x2 = x2,

@@ -1,0 +1,50 @@
+[
+    {
+        "colour": 0,
+        "knowledgeUpgradeId": 65,
+        "victoryUpgradeId": 0,
+        "unlockUpgradeId": null
+    },
+    {
+        "colour": 1,
+        "knowledgeUpgradeId": 66,
+        "victoryUpgradeId": 11,
+        "unlockUpgradeId": 4
+    },
+    {
+        "colour": 2,
+        "knowledgeUpgradeId": 67,
+        "victoryUpgradeId": 18,
+        "unlockUpgradeId": 13
+    },
+    {
+        "colour": 3,
+        "knowledgeUpgradeId": 30,
+        "victoryUpgradeId": 27,
+        "unlockUpgradeId": 23
+    },
+    {
+        "colour": 4,
+        "knowledgeUpgradeId": 40,
+        "victoryUpgradeId": 38,
+        "unlockUpgradeId": 33
+    },
+    {
+        "colour": 5,
+        "knowledgeUpgradeId": 52,
+        "victoryUpgradeId": 46,
+        "unlockUpgradeId": 44
+    },
+    {
+        "colour": 6,
+        "knowledgeUpgradeId": 58,
+        "victoryUpgradeId": 54,
+        "unlockUpgradeId": 53
+    },
+    {
+        "colour": 7,
+        "knowledgeUpgradeId": 80,
+        "victoryUpgradeId": 73,
+        "unlockUpgradeId": null
+    }
+]

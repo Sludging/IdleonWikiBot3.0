@@ -759,8 +759,8 @@ export const initCompanionRepo = () => {
                 "x5": 140,
                 "x6": 2800,
                 "x7": 220,
-                "desc2": "200x Gaming Bits gained (World 5 feature)",
-                "bonus2": 199
+                "desc2": "500x Gaming Bits gained (World 5 feature)",
+                "bonus2": 499
             }),
         new CompanionBase(54, <CompanionModel>{
                 "id": "w7b6b",
@@ -771,9 +771,9 @@ export const initCompanionRepo = () => {
                 "x3": -26,
                 "x4": 1,
                 "x5": 165,
-                "x6": 3900,
+                "x6": 3100,
                 "x7": 250,
-                "desc2": "{1 new Research Shape, and a new 1.15x Research EXP multi",
+                "desc2": "{1 Research Shape, and a new 1.50x Research EXP multi",
                 "bonus2": 1
             }),
         new CompanionBase(55, <CompanionModel>{
@@ -785,24 +785,24 @@ export const initCompanionRepo = () => {
                 "x3": -28,
                 "x4": 1,
                 "x5": 200,
-                "x6": 4900,
+                "x6": 3750,
                 "x7": 300,
-                "desc2": "Multiplies ALL Research Grid bonuses by 1.20x (World 7 feature)",
-                "bonus2": 20
+                "desc2": "Multiplies ALL Research Grid bonuses by 1.25x (World 7 feature)",
+                "bonus2": 25
             }),
         new CompanionBase(56, <CompanionModel>{
                 "id": "w7b10",
-                "desc": "Not officially in the game and may never be",
-                "bonus": 1,
+                "desc": "25x Sailing Loot, 100x Captain EXP, and 5x Artifact Find Chance",
+                "bonus": 25,
                 "x1": -43,
                 "x2": 0,
                 "x3": -30,
                 "x4": 1,
                 "x5": 260,
-                "x6": 5400,
-                "x7": 370,
-                "desc2": "Not officially in the game and may never be",
-                "bonus2": 1
+                "x6": 4750,
+                "x7": 400,
+                "desc2": "100x Sailing Loot, 400x Captain EXP, and 20x Artifact Find Chance",
+                "bonus2": 100
             }),
         new CompanionBase(57, <CompanionModel>{
                 "id": "w7b12",
@@ -1477,18 +1477,18 @@ export const initCompanionRepo = () => {
                 "bonus2": 1
             }),
         new CompanionBase(105, <CompanionModel>{
-                "id": "thermostat",
-                "desc": "Not officially in the game and may never be",
-                "bonus": 1,
-                "x1": 0,
+                "id": "cathie",
+                "desc": "{10% Cape Vine Bonus Multi",
+                "bonus": 10,
+                "x1": -29,
                 "x2": 0,
-                "x3": 0,
+                "x3": -6,
                 "x4": 1,
-                "x5": 100,
-                "x6": 9999,
-                "x7": 99,
-                "desc2": "Not officially in the game and may never be",
-                "bonus2": 1
+                "x5": 180,
+                "x6": 3800,
+                "x7": 260,
+                "desc2": "{20% Cape Vine Bonus Multi",
+                "bonus2": 20
             }),
         new CompanionBase(106, <CompanionModel>{
                 "id": "w4a2",
@@ -1632,17 +1632,17 @@ export const initCompanionRepo = () => {
             }),
         new CompanionBase(116, <CompanionModel>{
                 "id": "w5a2",
-                "desc": "Not officially in the game and may never be",
-                "bonus": 1,
+                "desc": "{30% Lumi Hourly Gains for the Luminous Menagerie",
+                "bonus": 30,
                 "x1": 0,
                 "x2": 0,
                 "x3": 0,
                 "x4": 1,
-                "x5": 100,
-                "x6": 9999,
-                "x7": 99,
-                "desc2": "Not officially in the game and may never be",
-                "bonus2": 1
+                "x5": 160,
+                "x6": 4250,
+                "x7": 250,
+                "desc2": "+80% Lumi Hourly Gains for the Luminous Menagerie",
+                "bonus2": 80
             }),
         new CompanionBase(117, <CompanionModel>{
                 "id": "w5a3",
@@ -2080,31 +2080,31 @@ export const initCompanionRepo = () => {
             }),
         new CompanionBase(148, <CompanionModel>{
                 "id": "w7b8",
-                "desc": "Both +200 and 1.20x Max Stamina for Spelunking!",
+                "desc": "Both {200 and 1.20x Max Stamina for Spelunking!",
                 "bonus": 20,
-                "x1": 0,
+                "x1": -32,
                 "x2": 0,
-                "x3": 0,
+                "x3": -23,
                 "x4": 1,
                 "x5": 185,
                 "x6": 3500,
                 "x7": 280,
-                "desc2": "Both +350 and 1.35x Max Stamina for Spelunking!",
-                "bonus2": 35
+                "desc2": "Both +500 and 1.50x Max Stamina for Spelunking!",
+                "bonus2": 50
             }),
         new CompanionBase(149, <CompanionModel>{
                 "id": "w7b9",
-                "desc": "Not officially in the game and may never be",
+                "desc": "{1 Minehead Doubler, {1 Sushi Doubler, and {1 Jelly Operator Doubler",
                 "bonus": 1,
-                "x1": 0,
+                "x1": -35,
                 "x2": 0,
-                "x3": 0,
+                "x3": -35,
                 "x4": 1,
                 "x5": 220,
                 "x6": 4150,
                 "x7": 320,
-                "desc2": "Not officially in the game and may never be",
-                "bonus2": 1
+                "desc2": "{2 Minehead Doublers, {2 Sushi Doublers, and {2 Jelly Operator Doublers",
+                "bonus2": 2
             }),
         new CompanionBase(150, <CompanionModel>{
                 "id": "T1a",
@@ -2430,8 +2430,8 @@ export const initCompanionRepo = () => {
             }),
         new CompanionBase(173, <CompanionModel>{
                 "id": "r0d",
-                "desc": "The lord of amber herself is keeping her bonus a secret... for now...",
-                "bonus": 1,
+                "desc": "Get +2 Omnijade. Each one now gives +2 LVs daily without raising cost.",
+                "bonus": 2,
                 "x1": -100,
                 "x2": 0,
                 "x3": -60,
@@ -2439,8 +2439,8 @@ export const initCompanionRepo = () => {
                 "x5": 480,
                 "x6": 7200,
                 "x7": 650,
-                "desc2": "Bonus still unknown... for now...",
-                "bonus2": 1
+                "desc2": "Get +3 Omnijade. Each now gives +3 LVs daily without raising cost.",
+                "bonus2": 3
             }),
         new CompanionBase(174, <CompanionModel>{
                 "id": "fm rat",
@@ -2497,6 +2497,34 @@ export const initCompanionRepo = () => {
                 "x7": 12,
                 "desc2": "Congratulations on winning the Tournament!",
                 "bonus2": 1
+            }),
+        new CompanionBase(178, <CompanionModel>{
+                "id": "w7c3",
+                "desc": "Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...",
+                "bonus": 1,
+                "x1": -40,
+                "x2": 0,
+                "x3": -42,
+                "x4": 1,
+                "x5": 480,
+                "x6": 7200,
+                "x7": 650,
+                "desc2": "Bonus still unknown... for now...",
+                "bonus2": 1
+            }),
+        new CompanionBase(179, <CompanionModel>{
+                "id": "OM1",
+                "desc": "2x all Ore Muncher EXP Gain",
+                "bonus": 100,
+                "x1": -40,
+                "x2": 0,
+                "x3": -25,
+                "x4": 1,
+                "x5": 210,
+                "x6": 3900,
+                "x7": 300,
+                "desc2": "3.5x all Ore Muncher EXP Gain",
+                "bonus2": 250
             })    
 ]
 }

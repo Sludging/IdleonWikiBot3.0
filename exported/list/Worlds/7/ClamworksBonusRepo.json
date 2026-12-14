@@ -31,5 +31,42 @@
         "value": 10,
         "cost": 1.25
     },
-    {"description": "All upgrades are }x cheaper", "value": 16, "cost": 1.22}
+    {"description": "All upgrades are }x cheaper", "value": 16, "cost": 1.22},
+    {
+        "description": "Active clam kills give +$ @  Scurge EXP, with each Scurge Lv earning green pearls!",
+        "value": 1,
+        "cost": null
+    },
+    {
+        "description": "Increases the value of all pearls found by }x",
+        "value": 50,
+        "cost": null
+    },
+    {
+        "description": "Reduce your DMG by $x, and get }x more Scurge EXP! (Hold down to reset)",
+        "value": 200,
+        "cost": null
+    },
+    {"description": "All pearl upgrades are $% cheaper", "value": 25, "cost": null},
+    {"description": "Boost Scurge EXP gain by }x", "value": 150, "cost": null},
+    {
+        "description": "Each Upgrade LV on this page lowers cost of the pearl upgrade in the same slot by }x",
+        "value": 10,
+        "cost": null
+    },
+    {
+        "description": "Start with $% Scurge EXP instead of 0% every time you level up",
+        "value": 1,
+        "cost": null
+    },
+    {
+        "description": "Get a }x Scurge EXP multi for each real player in the map! @ Total Bonus:$x",
+        "value": 10,
+        "cost": null
+    },
+    {
+        "description": "Each Scurge LV gives a }x multiplier to Pearl Value",
+        "value": 10,
+        "cost": null
+    }
 ]

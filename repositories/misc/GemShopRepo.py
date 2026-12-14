@@ -39,8 +39,9 @@ class GemShopRepo(Repository[GemShopItem]):
 		gemShopItems = getFrom4dArray(cls.getSection())[0]
 		for n, parentSection in enumerate(gemShopItems):
 			for m, childSection in enumerate(parentSection):
-				for gemShopSlot in childSection:
+				for slot, gemShopSlot in enumerate(childSection):
 					gemShop = getFromSplit(gemShopSlot)
+					isOffer = gemShop[0] != "Blank" and gemShop[3] != "GemCostNum"
 					gemShop = [replaceUnderscores(x) for x in gemShop]
 					if gemShop[0] in cls.descOverrides:
 						gemShop[2] = cls.descOverrides[gemShop[0]]
@@ -58,12 +59,14 @@ class GemShopRepo(Repository[GemShopItem]):
 						no = gemShop[4],
 						maxPurchases = gemShop[5],
 						qty = gemShop[6],
-						costIncrement = gemShop[7]
+						costIncrement = gemShop[7],
+						groupId = n,
+						sectionId = m,
+						slot = slot,
+						isOffer = isOffer
 					)
 					cls.addList(toAdd)
-					if gemShop[3] == "GemCostNum":
-						continue
-					cls.add(gemShop[0], toAdd)
+					cls.add(f"{n}:{m}:{slot}", toAdd)
 
 	@classmethod
 	def getWikiName(cls, name: str) -> str:

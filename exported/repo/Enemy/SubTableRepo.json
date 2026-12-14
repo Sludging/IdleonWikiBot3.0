@@ -57,6 +57,20 @@
             {"name": "Marble", "chance": 0.014, "quantity": 2},
             {"name": "Godshard", "chance": 0.015, "quantity": 2},
             {"name": "Prehistrium", "chance": 0.015, "quantity": 2},
+            {"name": "Ore1", "chance": 0.015, "quantity": 2},
+            {"name": "Ore2", "chance": 0.015, "quantity": 2},
+            {"name": "Ore3", "chance": 0.015, "quantity": 2},
+            {"name": "Ore4", "chance": 0.015, "quantity": 2},
+            {"name": "Ore5", "chance": 0.015, "quantity": 2},
+            {"name": "Ore6", "chance": 0.015, "quantity": 2},
+            {"name": "Ore7", "chance": 0.015, "quantity": 2},
+            {"name": "Ore8", "chance": 0.015, "quantity": 2},
+            {"name": "Ore9", "chance": 0.015, "quantity": 2},
+            {"name": "Ore10", "chance": 0.015, "quantity": 2},
+            {"name": "Ore11", "chance": 0.015, "quantity": 2},
+            {"name": "Ore12", "chance": 0.015, "quantity": 2},
+            {"name": "Ore13", "chance": 0.015, "quantity": 2},
+            {"name": "Ore14", "chance": 0.015, "quantity": 2},
             {"name": "Motherlode", "chance": 1e-08, "quantity": 2},
             {"name": "Bug14", "chance": 1e-08, "quantity": 2},
             {"name": "MotherlodeTREE", "chance": 1e-08, "quantity": 2},
@@ -66,7 +80,8 @@
             {"name": "Spelunking2", "chance": 0, "quantity": 1},
             {"name": "Spelunking3", "chance": 0, "quantity": 1},
             {"name": "Spelunking4", "chance": 0, "quantity": 1},
-            {"name": "Spelunking5", "chance": 0, "quantity": 1}
+            {"name": "Spelunking5", "chance": 0, "quantity": 1},
+            {"name": "Spelunking6", "chance": 0, "quantity": 1}
         ]
     },
     "DropTable5": {
@@ -384,6 +399,7 @@
             {"name": "w7b10", "chance": 0.001, "quantity": 1},
             {"name": "w7b11", "chance": 0.001, "quantity": 1},
             {"name": "w7b12", "chance": 0.001, "quantity": 1},
+            {"name": "w7c3", "chance": 0.001, "quantity": 1},
             {"name": "w7d1", "chance": 0.0025, "quantity": 1}
         ]
     },
@@ -485,6 +501,20 @@
             {"name": "Marble", "chance": 8.4e-05, "quantity": 2},
             {"name": "Godshard", "chance": 9e-05, "quantity": 2},
             {"name": "Prehistrium", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore1", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore2", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore3", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore4", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore5", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore6", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore7", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore8", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore9", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore10", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore11", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore12", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore13", "chance": 9e-05, "quantity": 2},
+            {"name": "Ore14", "chance": 9e-05, "quantity": 2},
             {"name": "Motherlode", "chance": 6e-11, "quantity": 2},
             {"name": "Bug14", "chance": 6e-11, "quantity": 2},
             {"name": "MotherlodeTREE", "chance": 6e-11, "quantity": 2},
@@ -495,6 +525,7 @@
             {"name": "Spelunking3", "chance": 0, "quantity": 1},
             {"name": "Spelunking4", "chance": 0, "quantity": 1},
             {"name": "Spelunking5", "chance": 0, "quantity": 1},
+            {"name": "Spelunking6", "chance": 0, "quantity": 1},
             {"name": "Crystal0", "chance": 0.003, "quantity": 1},
             {"name": "OakTree", "chance": 4.8e-05, "quantity": 1},
             {"name": "BirchTree", "chance": 5.1e-05, "quantity": 1},
@@ -738,6 +769,7 @@
             {"name": "w7b10", "chance": 5e-06, "quantity": 1},
             {"name": "w7b11", "chance": 5e-06, "quantity": 1},
             {"name": "w7b12", "chance": 5e-06, "quantity": 1},
+            {"name": "w7c3", "chance": 5e-06, "quantity": 1},
             {"name": "w7d1", "chance": 1.25e-05, "quantity": 1}
         ]
     }

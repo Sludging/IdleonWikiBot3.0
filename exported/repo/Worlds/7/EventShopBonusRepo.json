@@ -194,7 +194,7 @@
     "40": {
         "name": "Glimbo VIP Pass",
         "desc": "Each Glimbo Trade boosts Vault Max LV by +2 not +1",
-        "price": 199
+        "price": 210
     },
     "41": {
         "name": "Golden Registrant",
@@ -262,5 +262,57 @@
         "name": "Boat Discount",
         "desc": "All sailing boat upgrades are 30% cheaper",
         "price": 100
+    },
+    "56": {
+        "name": "Big Clot",
+        "desc": "Earn 2x more currency from World 7's Jelly Operator",
+        "price": 30
+    },
+    "57": {"name": "Ivory Locket", "desc": "+3 Slot Unlocks for Jelly Operator", "price": 100},
+    "58": {
+        "name": "Meatmaxxing",
+        "desc": "3x Fish and 50% cheaper upgrades for Bubba!",
+        "price": 250
+    },
+    "59": {
+        "name": "Smol Pouch",
+        "desc": "Get +2 Inventory slots for your Items Backpack",
+        "price": 25
+    },
+    "60": {
+        "name": "A North Star",
+        "desc": "+1 Black Star to use in the Gaming Palette",
+        "price": 60
+    },
+    "61": {
+        "name": "Organic Label",
+        "desc": "+5 uses, doubles your choice of Exotic Market upgrade!",
+        "price": 90
+    },
+    "62": {
+        "name": "Extra Lumi",
+        "desc": "+50% Lumi Gains for the Menagerie in World 7",
+        "price": 50
+    },
+    "63": {
+        "name": "Menagerie Shell",
+        "desc": "Instantly get +5 Shells for the Luminous Menagerie",
+        "price": 250
+    },
+    "64": {"name": "Graduate Thesis", "desc": "Get +1 Research PTS", "price": 15},
+    "65": {
+        "name": "Gilded Awnings",
+        "desc": "+25 Max LV for most of the Upgrade Vault",
+        "price": 120
+    },
+    "66": {
+        "name": "Full Kitchen Simmer",
+        "desc": "10x Max Fuel Capacity for the Sushi Station",
+        "price": 190
+    },
+    "67": {
+        "name": "Slot of Friendship",
+        "desc": "Adds +1 more slot for your Friend Bonuses",
+        "price": 200
     }
 }

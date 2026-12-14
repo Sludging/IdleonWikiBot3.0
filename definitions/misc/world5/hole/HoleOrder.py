@@ -18,6 +18,7 @@ class HoleOrder(Enum):
 	# Bell Improvement  
 	BellImprovementCosts = 42
 	BellImprovementCharges = 60
+	BellImprovementQuantityCoefficients = 61
 	# Bell Bonus
 	BellBonusTypes = 59
 	# Harp System

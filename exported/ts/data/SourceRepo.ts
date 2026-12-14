@@ -3087,7 +3087,6 @@ export const initSourceRepo = () => {
                         "txtName": "Task Unlocks Tab 5"
                     },
                     <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-                    <SourceModel>{"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"},
                     <SourceModel>{
                         "wikiName": "[[Alchemy#Level up Gift|Level up Gift]]",
                         "txtName": "Alchemy: Level up Gift"
@@ -3770,7 +3769,8 @@ export const initSourceRepo = () => {
                     <SourceModel>{
                         "wikiName": "[[Dreadnaught Captain|Recipe from Dreadnaught Captain]]",
                         "txtName": "Dreadnaught Captain"
-                    }
+                    },
+                    <SourceModel>{"wikiName": "[[Guppy|Recipe from Guppy]]", "txtName": "Guppy"}
                 ],
                 "recipeFrom": [
                     <SourceModel>{"wikiName": "[[Equinox Broadbass]]", "txtName": "Equinox Broadbass"},
@@ -3785,7 +3785,8 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Ancientfish]]", "txtName": "Ancientfish"},
                     <SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
                     <SourceModel>{"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
-                    <SourceModel>{"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"}
+                    <SourceModel>{"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"}
                 ],
                 "questAss": []
             }),
@@ -4091,6 +4092,7 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
                     <SourceModel>{"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
                     <SourceModel>{"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"},
                     <SourceModel>{"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"},
                     <SourceModel>{
                         "wikiName": "[[Colosseum/Dewdrop#Bronze Chest(W1)|Dewdrop Bronze Chest(W1)]]",
@@ -4202,12 +4204,13 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Plasti Doug]]", "txtName": "Plasti Doug"},
                     <SourceModel>{"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
                     <SourceModel>{"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
                     <SourceModel>{"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
                     <SourceModel>{"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
                     <SourceModel>{"wikiName": "[[Potluck]]", "txtName": "Potluck"},
                     <SourceModel>{"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
                     <SourceModel>{"wikiName": "[[Copper]]", "txtName": "Copper"},
                     <SourceModel>{"wikiName": "[[Iron]]", "txtName": "Iron"},
                     <SourceModel>{"wikiName": "[[Gold]]", "txtName": "Gold"},
@@ -4220,6 +4223,20 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Marble]]", "txtName": "Marble"},
                     <SourceModel>{"wikiName": "[[Godshard]]", "txtName": "Godshard"},
                     <SourceModel>{"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+                    <SourceModel>{"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+                    <SourceModel>{"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+                    <SourceModel>{"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+                    <SourceModel>{"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+                    <SourceModel>{"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+                    <SourceModel>{"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+                    <SourceModel>{"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+                    <SourceModel>{"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+                    <SourceModel>{"wikiName": "[[Molt]]", "txtName": "Molt"},
+                    <SourceModel>{"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+                    <SourceModel>{"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+                    <SourceModel>{"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+                    <SourceModel>{"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+                    <SourceModel>{"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
                     <SourceModel>{"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
                     <SourceModel>{"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
                     <SourceModel>{"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -4298,12 +4315,14 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
                     <SourceModel>{"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
                     <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+                    <SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
                     <SourceModel>{"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"},
                     <SourceModel>{"wikiName": "[[Decaying Crevasse]]", "txtName": "Decaying Crevasse"},
                     <SourceModel>{"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
                     <SourceModel>{"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
                     <SourceModel>{"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
                     <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+                    <SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
                     <SourceModel>{"wikiName": "[[DropTable1]]", "txtName": "DropTable1"},
                     <SourceModel>{"wikiName": "[[DropTable2]]", "txtName": "DropTable2"},
                     <SourceModel>{"wikiName": "[[DropTable3]]", "txtName": "DropTable3"},
@@ -4576,6 +4595,20 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Marble]]", "txtName": "Marble"},
                     <SourceModel>{"wikiName": "[[Godshard]]", "txtName": "Godshard"},
                     <SourceModel>{"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+                    <SourceModel>{"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+                    <SourceModel>{"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+                    <SourceModel>{"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+                    <SourceModel>{"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+                    <SourceModel>{"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+                    <SourceModel>{"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+                    <SourceModel>{"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+                    <SourceModel>{"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+                    <SourceModel>{"wikiName": "[[Molt]]", "txtName": "Molt"},
+                    <SourceModel>{"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+                    <SourceModel>{"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+                    <SourceModel>{"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+                    <SourceModel>{"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+                    <SourceModel>{"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
                     <SourceModel>{"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
                     <SourceModel>{"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
                     <SourceModel>{"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -4585,7 +4618,8 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
                     <SourceModel>{"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
                     <SourceModel>{"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-                    <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+                    <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+                    <SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
                 ],
                 "recipeFrom": [],
                 "questAss": []
@@ -5029,6 +5063,7 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
                     <SourceModel>{"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
                     <SourceModel>{"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"},
                     <SourceModel>{"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"}
                 ],
                 "recipeFrom": [],
@@ -5146,6 +5181,7 @@ export const initSourceRepo = () => {
         new SourcesBase("Grasslands2", <SourcesModel>{
                 "sources": [
                     <SourceModel>{"wikiName": "[[Frog]]", "txtName": "Frog"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"},
                     <SourceModel>{"wikiName": "[[Fly Nest]]", "txtName": "Fly Nest"},
                     <SourceModel>{"wikiName": "[[Butterfly Bar]]", "txtName": "Butterfly Bar"},
                     <SourceModel>{"wikiName": "[[Sentient Bowl]]", "txtName": "Sentient Bowl"},
@@ -6205,11 +6241,12 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Chocco Box]]", "txtName": "Chocco Box"},
                     <SourceModel>{"wikiName": "[[Egg Capsule]]", "txtName": "Egg Capsule"},
                     <SourceModel>{"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
                     <SourceModel>{"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
                     <SourceModel>{"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
                     <SourceModel>{"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
                     <SourceModel>{
                         "wikiName": "[[Post Office#Simple Shippin|Simple Shippin]]",
                         "txtName": "Post Office: Simple Shippin"
@@ -8225,7 +8262,18 @@ export const initSourceRepo = () => {
                 "questAss": []
             }),
         new SourcesBase("CardsJ22", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"}],
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"}
+                ],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Coral6", <SourcesModel>{
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+                    <SourceModel>{"wikiName": "[[Guppy]]", "txtName": "Guppy"}
+                ],
                 "recipeFrom": [],
                 "questAss": []
             }),
@@ -9575,7 +9623,8 @@ export const initSourceRepo = () => {
         new SourcesBase("EquipmentHats88", <SourcesModel>{
                 "sources": [
                     <SourceModel>{"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
                 ],
                 "recipeFrom": [],
                 "questAss": []
@@ -9583,7 +9632,8 @@ export const initSourceRepo = () => {
         new SourcesBase("EquipmentHats85", <SourcesModel>{
                 "sources": [
                     <SourceModel>{"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
                 ],
                 "recipeFrom": [],
                 "questAss": []
@@ -9876,12 +9926,13 @@ export const initSourceRepo = () => {
                 "sources": [
                     <SourceModel>{"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
                     <SourceModel>{"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
                     <SourceModel>{"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
                     <SourceModel>{"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
                     <SourceModel>{"wikiName": "[[Potluck]]", "txtName": "Potluck"},
                     <SourceModel>{"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
                     <SourceModel>{"wikiName": "[[2021 Giftmas Box]]", "txtName": "2021 Giftmas Box"},
                     <SourceModel>{"wikiName": "[[Choco Box]]", "txtName": "Choco Box"}
                 ],
@@ -9931,7 +9982,7 @@ export const initSourceRepo = () => {
         new SourcesBase("EquipmentHats32", <SourcesModel>{
                 "sources": [
                     <SourceModel>{"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
                 ],
                 "recipeFrom": [],
@@ -9967,7 +10018,7 @@ export const initSourceRepo = () => {
             }),
         new SourcesBase("Timecandy8", <SourcesModel>{
                 "sources": [
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{
                         "wikiName": "[[Falloween Pumpkin#The Spookyness|The Spookyness]]",
                         "txtName": "Falloween Pumpkin: The Spookyness"
@@ -9993,21 +10044,25 @@ export const initSourceRepo = () => {
                 "questAss": []
             }),
         new SourcesBase("EquipmentHats86", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}],
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
+                ],
                 "recipeFrom": [],
                 "questAss": []
             }),
         new SourcesBase("EquipmentHats87", <SourcesModel>{
                 "sources": [
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
-                    <SourceModel>{"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"}
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
                 ],
                 "recipeFrom": [],
                 "questAss": []
             }),
         new SourcesBase("EquipmentHats31", <SourcesModel>{
                 "sources": [
-                    <SourceModel>{"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+                    <SourceModel>{"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
                     <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
                 ],
                 "recipeFrom": [],
@@ -10051,7 +10106,10 @@ export const initSourceRepo = () => {
                 "questAss": []
             }),
         new SourcesBase("EquipmentNametag12", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"}],
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
+                    <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+                ],
                 "recipeFrom": [],
                 "questAss": []
             }),
@@ -10130,6 +10188,24 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
+        new SourcesBase("EquipmentHats145", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("EquipmentHats146", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("EquipmentHats36", <SourcesModel>{
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
+                    <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+                ],
+                "recipeFrom": [],
+                "questAss": []
+            }),
         new SourcesBase("CardsC1", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Copper]]", "txtName": "Copper"}],
                 "recipeFrom": [],
@@ -10191,6 +10267,76 @@ export const initSourceRepo = () => {
             }),
         new SourcesBase("CardsF44", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK1", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Sparkie]]", "txtName": "Sparkie"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK2", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Flintil]]", "txtName": "Flintil"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK3", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Lunarite]]", "txtName": "Lunarite"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK4", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Celestium]]", "txtName": "Celestium"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK5", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Faberge]]", "txtName": "Faberge"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK6", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Vampirium]]", "txtName": "Vampirium"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK7", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Glausse]]", "txtName": "Glausse"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK8", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Evermere]]", "txtName": "Evermere"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK9", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Molt]]", "txtName": "Molt"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK10", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Bauble]]", "txtName": "Bauble"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK11", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Gemerald]]", "txtName": "Gemerald"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK12", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Topazium]]", "txtName": "Topazium"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK13", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Quartz]]", "txtName": "Quartz"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("CardsK14", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Behemoure]]", "txtName": "Behemoure"}],
                 "recipeFrom": [],
                 "questAss": []
             }),
@@ -10320,7 +10466,8 @@ export const initSourceRepo = () => {
                     <SourceModel>{"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
                     <SourceModel>{"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
                     <SourceModel>{"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-                    <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+                    <SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+                    <SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
                 ],
                 "recipeFrom": [],
                 "questAss": []
@@ -10464,6 +10611,11 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
+        new SourcesBase("CardsF51", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
         new SourcesBase("Spelunking0", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"}],
                 "recipeFrom": [],
@@ -10491,6 +10643,11 @@ export const initSourceRepo = () => {
             }),
         new SourcesBase("Spelunking5", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Spelunking6", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}],
                 "recipeFrom": [],
                 "questAss": []
             }),
@@ -15488,11 +15645,6 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
-        new SourcesBase("Blank", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
         new SourcesBase("StonePremSTR", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
                 "recipeFrom": [],
@@ -15667,33 +15819,6 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
-        new SourcesBase("EquipmentPendant33", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
-        new SourcesBase("EquipmentHats122", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
-        new SourcesBase("EquipmentKeychain11", <SourcesModel>{
-                "sources": [
-                    <SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-                    <SourceModel>{"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
-                    <SourceModel>{
-                        "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
-                        "txtName": "Dungeons: Flurbo Shop"
-                    }
-                ],
-                "recipeFrom": [],
-                "questAss": []
-            }),
-        new SourcesBase("GemP35", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
         new SourcesBase("GemP1", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
                 "recipeFrom": [],
@@ -15819,7 +15944,82 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
+        new SourcesBase("Ore1", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore2", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore3", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore4", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore5", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore6", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore7", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore8", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore9", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore10", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore11", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore12", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore13", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore14", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Mining]]", "txtName": "Mining"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
         new SourcesBase("StarfireBar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("MarbleBar", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
                 "recipeFrom": [],
                 "questAss": []
@@ -15829,7 +16029,72 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
-        new SourcesBase("MarbleBar", <SourcesModel>{
+        new SourcesBase("Ore1Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore2Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore3Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore4Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore5Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore6Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore7Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore8Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore9Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore10Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore11Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore12Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore13Bar", <SourcesModel>{
+                "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("Ore14Bar", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Forging]]", "txtName": "Forging"}],
                 "recipeFrom": [],
                 "questAss": []
@@ -16303,6 +16568,17 @@ export const initSourceRepo = () => {
                 "questAss": []
             }),
         new SourcesBase("EquipmentKeychain10", <SourcesModel>{
+                "sources": [
+                    <SourceModel>{"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
+                    <SourceModel>{
+                        "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
+                        "txtName": "Dungeons: Flurbo Shop"
+                    }
+                ],
+                "recipeFrom": [],
+                "questAss": []
+            }),
+        new SourcesBase("EquipmentKeychain11", <SourcesModel>{
                 "sources": [
                     <SourceModel>{"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
                     <SourceModel>{
@@ -17290,16 +17566,6 @@ export const initSourceRepo = () => {
                 "recipeFrom": [],
                 "questAss": []
             }),
-        new SourcesBase("Timecandy0", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
-        new SourcesBase("Timecandy#", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
         new SourcesBase("LootDice", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}],
                 "recipeFrom": [],
@@ -17830,11 +18096,6 @@ export const initSourceRepo = () => {
                 "questAss": []
             }),
         new SourcesBase("EquipmentHats34", <SourcesModel>{
-                "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
-                "recipeFrom": [],
-                "questAss": []
-            }),
-        new SourcesBase("EquipmentHats36", <SourcesModel>{
                 "sources": [<SourceModel>{"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}],
                 "recipeFrom": [],
                 "questAss": []

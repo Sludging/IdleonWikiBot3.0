@@ -47,6 +47,20 @@
             {"source": "Marble", "quantity": 2, "chance": 0},
             {"source": "Godshard", "quantity": 2, "chance": 0},
             {"source": "Prehistrium", "quantity": 2, "chance": 0},
+            {"source": "Ore1", "quantity": 2, "chance": 0},
+            {"source": "Ore2", "quantity": 2, "chance": 0},
+            {"source": "Ore3", "quantity": 2, "chance": 0},
+            {"source": "Ore4", "quantity": 2, "chance": 0},
+            {"source": "Ore5", "quantity": 2, "chance": 0},
+            {"source": "Ore6", "quantity": 2, "chance": 0},
+            {"source": "Ore7", "quantity": 2, "chance": 0},
+            {"source": "Ore8", "quantity": 2, "chance": 0},
+            {"source": "Ore9", "quantity": 2, "chance": 0},
+            {"source": "Ore10", "quantity": 2, "chance": 0},
+            {"source": "Ore11", "quantity": 2, "chance": 0},
+            {"source": "Ore12", "quantity": 2, "chance": 0},
+            {"source": "Ore13", "quantity": 2, "chance": 0},
+            {"source": "Ore14", "quantity": 2, "chance": 0},
             {"source": "Motherlode", "quantity": 2, "chance": 0},
             {"source": "Bug14", "quantity": 2, "chance": 0},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 0},
@@ -57,6 +71,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0},
             {"source": "OakTree", "quantity": 1, "chance": 0},
             {"source": "BirchTree", "quantity": 1, "chance": 0},
@@ -110,6 +125,20 @@
             {"source": "Marble", "quantity": 2, "chance": 0},
             {"source": "Godshard", "quantity": 2, "chance": 0},
             {"source": "Prehistrium", "quantity": 2, "chance": 0},
+            {"source": "Ore1", "quantity": 2, "chance": 0},
+            {"source": "Ore2", "quantity": 2, "chance": 0},
+            {"source": "Ore3", "quantity": 2, "chance": 0},
+            {"source": "Ore4", "quantity": 2, "chance": 0},
+            {"source": "Ore5", "quantity": 2, "chance": 0},
+            {"source": "Ore6", "quantity": 2, "chance": 0},
+            {"source": "Ore7", "quantity": 2, "chance": 0},
+            {"source": "Ore8", "quantity": 2, "chance": 0},
+            {"source": "Ore9", "quantity": 2, "chance": 0},
+            {"source": "Ore10", "quantity": 2, "chance": 0},
+            {"source": "Ore11", "quantity": 2, "chance": 0},
+            {"source": "Ore12", "quantity": 2, "chance": 0},
+            {"source": "Ore13", "quantity": 2, "chance": 0},
+            {"source": "Ore14", "quantity": 2, "chance": 0},
             {"source": "Motherlode", "quantity": 2, "chance": 0},
             {"source": "Bug14", "quantity": 2, "chance": 0},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 0},
@@ -120,6 +149,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0},
             {"source": "OakTree", "quantity": 1, "chance": 0},
             {"source": "BirchTree", "quantity": 1, "chance": 0},
@@ -525,6 +555,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0},
             {"source": "w7b11", "quantity": 1, "chance": 0},
             {"source": "w7b12", "quantity": 1, "chance": 0},
+            {"source": "w7c3", "quantity": 1, "chance": 0},
             {"source": "w7d1", "quantity": 1, "chance": 0},
             {"source": "Crystal6", "quantity": 1, "chance": 0},
             {"source": "w7a1", "quantity": 1, "chance": 0},
@@ -550,6 +581,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0},
             {"source": "w7b11", "quantity": 1, "chance": 0},
             {"source": "w7b12", "quantity": 1, "chance": 0},
+            {"source": "w7c3", "quantity": 1, "chance": 0},
             {"source": "w7d1", "quantity": 1, "chance": 0},
             {"source": "caveD", "quantity": 1, "chance": 0},
             {"source": "frogGG", "quantity": 25000, "chance": 1},
@@ -720,6 +752,7 @@
             {"source": "w7b10", "quantity": 5000000000, "chance": 0.5},
             {"source": "w7b11", "quantity": 500000000, "chance": 0.5},
             {"source": "w7b12", "quantity": 2000000000, "chance": 0.5},
+            {"source": "w7c3", "quantity": 5000000000, "chance": 0.5},
             {"source": "w7d1", "quantity": 65000, "chance": 0.5},
             {"source": "ChestA1", "quantity": 100, "chance": 1},
             {"source": "ChestB1", "quantity": 400, "chance": 1},
@@ -765,6 +798,7 @@
             {"source": "luckEvent1", "quantity": 69, "chance": 0.5},
             {"source": "luckEvent2", "quantity": 69, "chance": 0.5},
             {"source": "anni5Event1", "quantity": 69, "chance": 0.5},
+            {"source": "fallEvent2", "quantity": 69, "chance": 0.5},
             {"source": "Copper", "quantity": 0, "chance": 0},
             {"source": "Iron", "quantity": 0, "chance": 0},
             {"source": "Gold", "quantity": 0, "chance": 0},
@@ -777,6 +811,20 @@
             {"source": "Marble", "quantity": 0, "chance": 0},
             {"source": "Godshard", "quantity": 0, "chance": 0},
             {"source": "Prehistrium", "quantity": 0, "chance": 0},
+            {"source": "Ore1", "quantity": 0, "chance": 0},
+            {"source": "Ore2", "quantity": 0, "chance": 0},
+            {"source": "Ore3", "quantity": 0, "chance": 0},
+            {"source": "Ore4", "quantity": 0, "chance": 0},
+            {"source": "Ore5", "quantity": 0, "chance": 0},
+            {"source": "Ore6", "quantity": 0, "chance": 0},
+            {"source": "Ore7", "quantity": 0, "chance": 0},
+            {"source": "Ore8", "quantity": 0, "chance": 0},
+            {"source": "Ore9", "quantity": 0, "chance": 0},
+            {"source": "Ore10", "quantity": 0, "chance": 0},
+            {"source": "Ore11", "quantity": 0, "chance": 0},
+            {"source": "Ore12", "quantity": 0, "chance": 0},
+            {"source": "Ore13", "quantity": 0, "chance": 0},
+            {"source": "Ore14", "quantity": 0, "chance": 0},
             {"source": "Motherlode", "quantity": 0, "chance": 0},
             {"source": "Bug14", "quantity": 0, "chance": 0},
             {"source": "MotherlodeTREE", "quantity": 0, "chance": 0},
@@ -855,12 +903,14 @@
             {"source": "Spelunking3", "quantity": 0, "chance": 0},
             {"source": "Spelunking4", "quantity": 0, "chance": 0},
             {"source": "Spelunking5", "quantity": 0, "chance": 0},
+            {"source": "Spelunking6", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard0", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard1", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard2", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard3", "quantity": 0, "chance": 0},
             {"source": "SpelunkingCard4", "quantity": 0, "chance": 0},
-            {"source": "SpelunkingCard5", "quantity": 0, "chance": 0}
+            {"source": "SpelunkingCard5", "quantity": 0, "chance": 0},
+            {"source": "SpelunkingCard6", "quantity": 0, "chance": 0}
         ]
     },
     "SmithingRecipes1": {
@@ -1129,6 +1179,7 @@
             {"source": "w7b10", "quantity": 8, "chance": 0.0005},
             {"source": "w7b11", "quantity": 8, "chance": 0.0005},
             {"source": "w7b12", "quantity": 8, "chance": 0.0005},
+            {"source": "w7c3", "quantity": 8, "chance": 0.0005},
             {"source": "w7d1", "quantity": 8, "chance": 0.00125}
         ]
     },
@@ -1193,6 +1244,20 @@
             {"source": "Marble", "quantity": 2, "chance": 8.4e-05},
             {"source": "Godshard", "quantity": 2, "chance": 9e-05},
             {"source": "Prehistrium", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore1", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore2", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore3", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore4", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore5", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore6", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore7", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore8", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore9", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore10", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore11", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore12", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore13", "quantity": 2, "chance": 9e-05},
+            {"source": "Ore14", "quantity": 2, "chance": 9e-05},
             {"source": "Motherlode", "quantity": 2, "chance": 6e-11},
             {"source": "Bug14", "quantity": 2, "chance": 6e-11},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 6e-11},
@@ -1203,6 +1268,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.003},
             {"source": "OakTree", "quantity": 1, "chance": 4.8e-05},
             {"source": "BirchTree", "quantity": 1, "chance": 5.1e-05},
@@ -1399,6 +1465,20 @@
             {"source": "Marble", "quantity": 2, "chance": 0.00042},
             {"source": "Godshard", "quantity": 2, "chance": 0.00045},
             {"source": "Prehistrium", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore1", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore2", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore3", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore4", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore5", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore6", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore7", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore8", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore9", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore10", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore11", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore12", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore13", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore14", "quantity": 2, "chance": 0.00045},
             {"source": "Motherlode", "quantity": 2, "chance": 3e-10},
             {"source": "Bug14", "quantity": 2, "chance": 3e-10},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 3e-10},
@@ -1409,6 +1489,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "ChestA1", "quantity": 1, "chance": 0.09}
         ]
     },
@@ -1427,6 +1508,20 @@
             {"source": "Marble", "quantity": 2, "chance": 0.00042},
             {"source": "Godshard", "quantity": 2, "chance": 0.00045},
             {"source": "Prehistrium", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore1", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore2", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore3", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore4", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore5", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore6", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore7", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore8", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore9", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore10", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore11", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore12", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore13", "quantity": 2, "chance": 0.00045},
+            {"source": "Ore14", "quantity": 2, "chance": 0.00045},
             {"source": "Motherlode", "quantity": 2, "chance": 3e-10},
             {"source": "Bug14", "quantity": 2, "chance": 3e-10},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 3e-10},
@@ -1437,6 +1532,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.015},
             {"source": "OakTree", "quantity": 1, "chance": 0.00024},
             {"source": "BirchTree", "quantity": 1, "chance": 0.000255},
@@ -1467,6 +1563,20 @@
             {"source": "Marble", "quantity": 2, "chance": 1.26e-05},
             {"source": "Godshard", "quantity": 2, "chance": 1.35e-05},
             {"source": "Prehistrium", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore1", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore2", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore3", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore4", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore5", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore6", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore7", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore8", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore9", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore10", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore11", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore12", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore13", "quantity": 2, "chance": 1.35e-05},
+            {"source": "Ore14", "quantity": 2, "chance": 1.35e-05},
             {"source": "Motherlode", "quantity": 2, "chance": 9e-12},
             {"source": "Bug14", "quantity": 2, "chance": 9e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 9e-12},
@@ -1476,7 +1586,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "FoodPotGr1": {
@@ -1494,6 +1605,20 @@
             {"source": "Marble", "quantity": 10, "chance": 0.0028},
             {"source": "Godshard", "quantity": 10, "chance": 0.003},
             {"source": "Prehistrium", "quantity": 10, "chance": 0.003},
+            {"source": "Ore1", "quantity": 10, "chance": 0.003},
+            {"source": "Ore2", "quantity": 10, "chance": 0.003},
+            {"source": "Ore3", "quantity": 10, "chance": 0.003},
+            {"source": "Ore4", "quantity": 10, "chance": 0.003},
+            {"source": "Ore5", "quantity": 10, "chance": 0.003},
+            {"source": "Ore6", "quantity": 10, "chance": 0.003},
+            {"source": "Ore7", "quantity": 10, "chance": 0.003},
+            {"source": "Ore8", "quantity": 10, "chance": 0.003},
+            {"source": "Ore9", "quantity": 10, "chance": 0.003},
+            {"source": "Ore10", "quantity": 10, "chance": 0.003},
+            {"source": "Ore11", "quantity": 10, "chance": 0.003},
+            {"source": "Ore12", "quantity": 10, "chance": 0.003},
+            {"source": "Ore13", "quantity": 10, "chance": 0.003},
+            {"source": "Ore14", "quantity": 10, "chance": 0.003},
             {"source": "Motherlode", "quantity": 10, "chance": 2e-09},
             {"source": "Bug14", "quantity": 10, "chance": 2e-09},
             {"source": "MotherlodeTREE", "quantity": 10, "chance": 2e-09},
@@ -1503,7 +1628,8 @@
             {"source": "Spelunking2", "quantity": 5, "chance": 0},
             {"source": "Spelunking3", "quantity": 5, "chance": 0},
             {"source": "Spelunking4", "quantity": 5, "chance": 0},
-            {"source": "Spelunking5", "quantity": 5, "chance": 0}
+            {"source": "Spelunking5", "quantity": 5, "chance": 0},
+            {"source": "Spelunking6", "quantity": 5, "chance": 0}
         ]
     },
     "StampA13": {
@@ -1521,6 +1647,20 @@
             {"source": "Marble", "quantity": 2, "chance": 2.1e-06},
             {"source": "Godshard", "quantity": 2, "chance": 2.25e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 2.25e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 2.25e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 1.5e-12},
             {"source": "Bug14", "quantity": 2, "chance": 1.5e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.5e-12},
@@ -1530,7 +1670,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "ObolBronze3": {
@@ -1548,6 +1689,20 @@
             {"source": "Marble", "quantity": 2, "chance": 1.617e-05},
             {"source": "Godshard", "quantity": 2, "chance": 1.7325e-05},
             {"source": "Prehistrium", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore1", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore2", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore3", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore4", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore5", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore6", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore7", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore8", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore9", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore10", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore11", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore12", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore13", "quantity": 2, "chance": 1.7325e-05},
+            {"source": "Ore14", "quantity": 2, "chance": 1.7325e-05},
             {"source": "Motherlode", "quantity": 2, "chance": 1.155e-11},
             {"source": "Bug14", "quantity": 2, "chance": 1.155e-11},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.155e-11},
@@ -1557,7 +1712,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "Leaf1": {
@@ -1671,6 +1827,20 @@
             {"source": "Marble", "quantity": 2, "chance": 2.52e-08},
             {"source": "Godshard", "quantity": 2, "chance": 2.7e-08},
             {"source": "Prehistrium", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore1", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore2", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore3", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore4", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore5", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore6", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore7", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore8", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore9", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore10", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore11", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore12", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore13", "quantity": 2, "chance": 2.7e-08},
+            {"source": "Ore14", "quantity": 2, "chance": 2.7e-08},
             {"source": "Motherlode", "quantity": 2, "chance": 1.8e-14},
             {"source": "Bug14", "quantity": 2, "chance": 1.8e-14},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.8e-14},
@@ -1681,6 +1851,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9e-07},
             {"source": "OakTree", "quantity": 1, "chance": 1.44e-08},
             {"source": "BirchTree", "quantity": 1, "chance": 1.53e-08},
@@ -1923,6 +2094,20 @@
             {"source": "Marble", "quantity": 2, "chance": 5.88e-06},
             {"source": "Godshard", "quantity": 2, "chance": 6.3e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 6.3e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 6.3e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 4.2e-12},
             {"source": "Bug14", "quantity": 2, "chance": 4.2e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 4.2e-12},
@@ -1933,6 +2118,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.00021},
             {"source": "OakTree", "quantity": 1, "chance": 3.36e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 3.57e-06},
@@ -2175,6 +2361,20 @@
             {"source": "Marble", "quantity": 7246200, "chance": 8.4e-06},
             {"source": "Godshard", "quantity": 7246200, "chance": 9e-06},
             {"source": "Prehistrium", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore1", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore2", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore3", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore4", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore5", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore6", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore7", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore8", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore9", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore10", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore11", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore12", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore13", "quantity": 7246200, "chance": 9e-06},
+            {"source": "Ore14", "quantity": 7246200, "chance": 9e-06},
             {"source": "Motherlode", "quantity": 7246200, "chance": 6e-12},
             {"source": "Bug14", "quantity": 7246200, "chance": 6e-12},
             {"source": "MotherlodeTREE", "quantity": 7246200, "chance": 6e-12},
@@ -2185,6 +2385,7 @@
             {"source": "Spelunking3", "quantity": 3623100, "chance": 0},
             {"source": "Spelunking4", "quantity": 3623100, "chance": 0},
             {"source": "Spelunking5", "quantity": 3623100, "chance": 0},
+            {"source": "Spelunking6", "quantity": 3623100, "chance": 0},
             {"source": "Crystal0", "quantity": 3623100, "chance": 0.0003},
             {"source": "OakTree", "quantity": 3623100, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 3623100, "chance": 5.1e-06},
@@ -2238,6 +2439,20 @@
             {"source": "Marble", "quantity": 724900, "chance": 8.4e-06},
             {"source": "Godshard", "quantity": 724900, "chance": 9e-06},
             {"source": "Prehistrium", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore1", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore2", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore3", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore4", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore5", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore6", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore7", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore8", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore9", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore10", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore11", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore12", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore13", "quantity": 724900, "chance": 9e-06},
+            {"source": "Ore14", "quantity": 724900, "chance": 9e-06},
             {"source": "Motherlode", "quantity": 724900, "chance": 6e-12},
             {"source": "Bug14", "quantity": 724900, "chance": 6e-12},
             {"source": "MotherlodeTREE", "quantity": 724900, "chance": 6e-12},
@@ -2248,6 +2463,7 @@
             {"source": "Spelunking3", "quantity": 362450, "chance": 0},
             {"source": "Spelunking4", "quantity": 362450, "chance": 0},
             {"source": "Spelunking5", "quantity": 362450, "chance": 0},
+            {"source": "Spelunking6", "quantity": 362450, "chance": 0},
             {"source": "Crystal0", "quantity": 362450, "chance": 0.0003},
             {"source": "OakTree", "quantity": 362450, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 362450, "chance": 5.1e-06},
@@ -2314,6 +2530,20 @@
             {"source": "Marble", "quantity": 2, "chance": 8.4e-06},
             {"source": "Godshard", "quantity": 2, "chance": 9e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 9e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 9e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 6e-12},
             {"source": "Bug14", "quantity": 2, "chance": 6e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 6e-12},
@@ -2324,6 +2554,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.0003},
             {"source": "OakTree", "quantity": 1, "chance": 4.8e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 5.1e-06},
@@ -2532,6 +2763,20 @@
             {"source": "Marble", "quantity": 2, "chance": 4.2e-05},
             {"source": "Godshard", "quantity": 2, "chance": 4.5e-05},
             {"source": "Prehistrium", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore1", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore2", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore3", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore4", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore5", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore6", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore7", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore8", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore9", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore10", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore11", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore12", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore13", "quantity": 2, "chance": 4.5e-05},
+            {"source": "Ore14", "quantity": 2, "chance": 4.5e-05},
             {"source": "Motherlode", "quantity": 2, "chance": 3e-11},
             {"source": "Bug14", "quantity": 2, "chance": 3e-11},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 3e-11},
@@ -2542,6 +2787,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 0.0015},
             {"source": "OakTree", "quantity": 1, "chance": 2.4e-05},
             {"source": "BirchTree", "quantity": 1, "chance": 2.55e-05},
@@ -2600,6 +2846,20 @@
             {"source": "Marble", "quantity": 2, "chance": 2.646e-06},
             {"source": "Godshard", "quantity": 2, "chance": 2.835e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 2.835e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 2.835e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 1.89e-12},
             {"source": "Bug14", "quantity": 2, "chance": 1.89e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.89e-12},
@@ -2610,6 +2870,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.45e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.512e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.6065e-06},
@@ -2667,6 +2928,20 @@
             {"source": "Marble", "quantity": 2, "chance": 2.7342e-06},
             {"source": "Godshard", "quantity": 2, "chance": 2.9295e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 2.9295e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 2.9295e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 1.953e-12},
             {"source": "Bug14", "quantity": 2, "chance": 1.953e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.953e-12},
@@ -2677,6 +2952,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.765e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.5624e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.66005e-06},
@@ -2734,6 +3010,20 @@
             {"source": "Marble", "quantity": 2, "chance": 2.5578e-06},
             {"source": "Godshard", "quantity": 2, "chance": 2.7405e-06},
             {"source": "Prehistrium", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore1", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore2", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore3", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore4", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore5", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore6", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore7", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore8", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore9", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore10", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore11", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore12", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore13", "quantity": 2, "chance": 2.7405e-06},
+            {"source": "Ore14", "quantity": 2, "chance": 2.7405e-06},
             {"source": "Motherlode", "quantity": 2, "chance": 1.827e-12},
             {"source": "Bug14", "quantity": 2, "chance": 1.827e-12},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1.827e-12},
@@ -2744,6 +3034,7 @@
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
             {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0},
             {"source": "Crystal0", "quantity": 1, "chance": 9.135e-05},
             {"source": "OakTree", "quantity": 1, "chance": 1.4616e-06},
             {"source": "BirchTree", "quantity": 1, "chance": 1.55295e-06},
@@ -2801,6 +3092,20 @@
             {"source": "Marble", "quantity": 4, "chance": 7.14e-05},
             {"source": "Godshard", "quantity": 4, "chance": 7.65e-05},
             {"source": "Prehistrium", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore1", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore2", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore3", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore4", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore5", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore6", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore7", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore8", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore9", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore10", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore11", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore12", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore13", "quantity": 4, "chance": 7.65e-05},
+            {"source": "Ore14", "quantity": 4, "chance": 7.65e-05},
             {"source": "Motherlode", "quantity": 4, "chance": 5.1e-11},
             {"source": "Bug14", "quantity": 4, "chance": 5.1e-11},
             {"source": "MotherlodeTREE", "quantity": 4, "chance": 5.1e-11},
@@ -2811,6 +3116,7 @@
             {"source": "Spelunking3", "quantity": 2, "chance": 0},
             {"source": "Spelunking4", "quantity": 2, "chance": 0},
             {"source": "Spelunking5", "quantity": 2, "chance": 0},
+            {"source": "Spelunking6", "quantity": 2, "chance": 0},
             {"source": "Crystal0", "quantity": 2, "chance": 0.00255},
             {"source": "OakTree", "quantity": 2, "chance": 4.08e-05},
             {"source": "BirchTree", "quantity": 2, "chance": 4.335e-05},
@@ -3410,7 +3716,8 @@
             {"source": "anni4Event1", "quantity": 1, "chance": 0.2},
             {"source": "cropfallEvent1", "quantity": 1, "chance": 0.2},
             {"source": "luckEvent1", "quantity": 1, "chance": 0.2},
-            {"source": "anni5Event1", "quantity": 1, "chance": 0.2}
+            {"source": "anni5Event1", "quantity": 1, "chance": 0.2},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.2}
         ]
     },
     "Timecandy1": {
@@ -3917,6 +4224,7 @@
             {"source": "w7b10", "quantity": 3, "chance": 0.0002},
             {"source": "w7b11", "quantity": 3, "chance": 0.0002},
             {"source": "w7b12", "quantity": 3, "chance": 0.0002},
+            {"source": "w7c3", "quantity": 3, "chance": 0.0002},
             {"source": "w7d1", "quantity": 3, "chance": 0.0005},
             {"source": "poopSmall", "quantity": 1, "chance": 0.23},
             {"source": "poopSmall", "quantity": 1, "chance": 0.23},
@@ -5141,6 +5449,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 4e-07},
             {"source": "w7b11", "quantity": 1, "chance": 4e-07},
             {"source": "w7b12", "quantity": 1, "chance": 4e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 4e-07},
             {"source": "w7d1", "quantity": 1, "chance": 1e-06}
         ]
     },
@@ -5170,6 +5479,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 8e-07},
             {"source": "w7b11", "quantity": 1, "chance": 8e-07},
             {"source": "w7b12", "quantity": 1, "chance": 8e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 8e-07},
             {"source": "w7d1", "quantity": 1, "chance": 2e-06}
         ]
     },
@@ -5199,6 +5509,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 5e-06},
             {"source": "w7b11", "quantity": 1, "chance": 5e-06},
             {"source": "w7b12", "quantity": 1, "chance": 5e-06},
+            {"source": "w7c3", "quantity": 1, "chance": 5e-06},
             {"source": "w7d1", "quantity": 1, "chance": 1.25e-05}
         ]
     },
@@ -5228,6 +5539,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 5e-09},
             {"source": "w7b11", "quantity": 1, "chance": 5e-09},
             {"source": "w7b12", "quantity": 1, "chance": 5e-09},
+            {"source": "w7c3", "quantity": 1, "chance": 5e-09},
             {"source": "w7d1", "quantity": 1, "chance": 1.25e-08}
         ]
     },
@@ -5257,6 +5569,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 1e-12},
             {"source": "w7b11", "quantity": 1, "chance": 1e-12},
             {"source": "w7b12", "quantity": 1, "chance": 1e-12},
+            {"source": "w7c3", "quantity": 1, "chance": 1e-12},
             {"source": "w7d1", "quantity": 1, "chance": 2.5e-12}
         ]
     },
@@ -5391,6 +5704,20 @@
             {"source": "Marble", "quantity": 2, "chance": 0.014},
             {"source": "Godshard", "quantity": 2, "chance": 0.015},
             {"source": "Prehistrium", "quantity": 2, "chance": 0.015},
+            {"source": "Ore1", "quantity": 2, "chance": 0.015},
+            {"source": "Ore2", "quantity": 2, "chance": 0.015},
+            {"source": "Ore3", "quantity": 2, "chance": 0.015},
+            {"source": "Ore4", "quantity": 2, "chance": 0.015},
+            {"source": "Ore5", "quantity": 2, "chance": 0.015},
+            {"source": "Ore6", "quantity": 2, "chance": 0.015},
+            {"source": "Ore7", "quantity": 2, "chance": 0.015},
+            {"source": "Ore8", "quantity": 2, "chance": 0.015},
+            {"source": "Ore9", "quantity": 2, "chance": 0.015},
+            {"source": "Ore10", "quantity": 2, "chance": 0.015},
+            {"source": "Ore11", "quantity": 2, "chance": 0.015},
+            {"source": "Ore12", "quantity": 2, "chance": 0.015},
+            {"source": "Ore13", "quantity": 2, "chance": 0.015},
+            {"source": "Ore14", "quantity": 2, "chance": 0.015},
             {"source": "Motherlode", "quantity": 2, "chance": 1e-08},
             {"source": "Bug14", "quantity": 2, "chance": 1e-08},
             {"source": "MotherlodeTREE", "quantity": 2, "chance": 1e-08},
@@ -5400,7 +5727,8 @@
             {"source": "Spelunking2", "quantity": 1, "chance": 0},
             {"source": "Spelunking3", "quantity": 1, "chance": 0},
             {"source": "Spelunking4", "quantity": 1, "chance": 0},
-            {"source": "Spelunking5", "quantity": 1, "chance": 0}
+            {"source": "Spelunking5", "quantity": 1, "chance": 0},
+            {"source": "Spelunking6", "quantity": 1, "chance": 0}
         ]
     },
     "DropTable5": {
@@ -5733,6 +6061,7 @@
             {"source": "w7b10", "quantity": 1, "chance": 0.001},
             {"source": "w7b11", "quantity": 1, "chance": 0.001},
             {"source": "w7b12", "quantity": 1, "chance": 0.001},
+            {"source": "w7c3", "quantity": 1, "chance": 0.001},
             {"source": "w7d1", "quantity": 1, "chance": 0.0025}
         ]
     },
@@ -5776,6 +6105,7 @@
     "Grasslands2": {
         "sources": [
             {"source": "frogG", "quantity": 1, "chance": 0.21},
+            {"source": "w7c3", "quantity": 1, "chance": 0.01},
             {"source": "BugNest1", "quantity": 2, "chance": 0},
             {"source": "BugNest2", "quantity": 2, "chance": 0},
             {"source": "BugNest3", "quantity": 2, "chance": 0},
@@ -7080,7 +7410,8 @@
             {"source": "w7b9", "quantity": 0, "chance": 8e-07},
             {"source": "w7b10", "quantity": 0, "chance": 8e-07},
             {"source": "w7b11", "quantity": 0, "chance": 8e-07},
-            {"source": "w7b12", "quantity": 0, "chance": 8e-07}
+            {"source": "w7b12", "quantity": 0, "chance": 8e-07},
+            {"source": "w7c3", "quantity": 0, "chance": 8e-07}
         ]
     },
     "w7A2": {"sources": [
@@ -7222,14 +7553,23 @@
         {"source": "w7b9", "quantity": 1, "chance": 1.5e-07}
     ]},
     "Coral5": {"sources": [
-        {"source": "w7b9", "quantity": 1, "chance": 2e-09}
+        {"source": "w7b9", "quantity": 1, "chance": 1e-08}
     ]},
     "w7B10": {"sources": [
-        {"source": "w7b10", "quantity": 1, "chance": 0.0001}
+        {"source": "w7b10", "quantity": 1, "chance": 1e-08}
     ]},
-    "CardsJ22": {"sources": [
-        {"source": "w7b10", "quantity": 1, "chance": 1e-07}
-    ]},
+    "CardsJ22": {
+        "sources": [
+            {"source": "w7b10", "quantity": 1, "chance": 1e-07},
+            {"source": "w7c3", "quantity": 1, "chance": 1e-07}
+        ]
+    },
+    "Coral6": {
+        "sources": [
+            {"source": "w7b10", "quantity": 1, "chance": 4e-09},
+            {"source": "w7c3", "quantity": 1, "chance": 4e-09}
+        ]
+    },
     "w7B11": {"sources": [
         {"source": "w7b11", "quantity": 1, "chance": 0.001}
     ]},
@@ -7593,13 +7933,15 @@
     "EquipmentHats88": {
         "sources": [
             {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
-            {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats85": {
         "sources": [
             {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
-            {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats111": {"sources": [
@@ -7736,7 +8078,8 @@
             {"source": "cropfallEvent1", "quantity": 1, "chance": 0},
             {"source": "luckEvent1", "quantity": 1, "chance": 0},
             {"source": "luckEvent2", "quantity": 1, "chance": 0},
-            {"source": "anni5Event1", "quantity": 1, "chance": 0}
+            {"source": "anni5Event1", "quantity": 1, "chance": 0},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0}
         ]
     },
     "Quest71": {"sources": [
@@ -7769,13 +8112,17 @@
     "Timecandy8": {"sources": [
         {"source": "fallEvent1", "quantity": 1, "chance": 0.1}
     ]},
-    "EquipmentHats86": {"sources": [
-        {"source": "fallEvent1", "quantity": 1, "chance": 0.001}
-    ]},
+    "EquipmentHats86": {
+        "sources": [
+            {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+        ]
+    },
     "EquipmentHats87": {
         "sources": [
             {"source": "fallEvent1", "quantity": 1, "chance": 0.001},
-            {"source": "luckEvent1", "quantity": 1, "chance": 0.001}
+            {"source": "luckEvent1", "quantity": 1, "chance": 0.001},
+            {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
     "EquipmentHats31": {"sources": [
@@ -7862,6 +8209,15 @@
     "EquipmentHats80": {"sources": [
         {"source": "anni5Event1", "quantity": 1, "chance": 0.001}
     ]},
+    "EquipmentHats145": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats146": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats36": {"sources": [
+        {"source": "fallEvent2", "quantity": 1, "chance": 0.0005}
+    ]},
     "CardsC1": {"sources": [
         {"source": "Copper", "quantity": 1, "chance": 0.0002}
     ]},
@@ -7903,6 +8259,48 @@
     },
     "CardsF44": {"sources": [
         {"source": "Prehistrium", "quantity": 1, "chance": 1e-06}
+    ]},
+    "CardsK1": {"sources": [
+        {"source": "Ore1", "quantity": 1, "chance": 1e-07}
+    ]},
+    "CardsK2": {"sources": [
+        {"source": "Ore2", "quantity": 1, "chance": 6e-08}
+    ]},
+    "CardsK3": {"sources": [
+        {"source": "Ore3", "quantity": 1, "chance": 4e-08}
+    ]},
+    "CardsK4": {"sources": [
+        {"source": "Ore4", "quantity": 1, "chance": 2e-08}
+    ]},
+    "CardsK5": {"sources": [
+        {"source": "Ore5", "quantity": 1, "chance": 1e-08}
+    ]},
+    "CardsK6": {"sources": [
+        {"source": "Ore6", "quantity": 1, "chance": 5e-09}
+    ]},
+    "CardsK7": {"sources": [
+        {"source": "Ore7", "quantity": 1, "chance": 2e-09}
+    ]},
+    "CardsK8": {"sources": [
+        {"source": "Ore8", "quantity": 1, "chance": 8e-10}
+    ]},
+    "CardsK9": {"sources": [
+        {"source": "Ore9", "quantity": 1, "chance": 5e-10}
+    ]},
+    "CardsK10": {"sources": [
+        {"source": "Ore10", "quantity": 1, "chance": 1e-10}
+    ]},
+    "CardsK11": {"sources": [
+        {"source": "Ore11", "quantity": 1, "chance": 2e-11}
+    ]},
+    "CardsK12": {"sources": [
+        {"source": "Ore12", "quantity": 1, "chance": 1e-11}
+    ]},
+    "CardsK13": {"sources": [
+        {"source": "Ore13", "quantity": 1, "chance": 7e-12}
+    ]},
+    "CardsK14": {"sources": [
+        {"source": "Ore14", "quantity": 1, "chance": 3e-12}
     ]},
     "CardsC4": {"sources": [
         {"source": "OakTree", "quantity": 1, "chance": 0.0004}
@@ -7982,7 +8380,8 @@
             {"source": "SpelunkingCard2", "quantity": 1, "chance": 0},
             {"source": "SpelunkingCard3", "quantity": 1, "chance": 0},
             {"source": "SpelunkingCard4", "quantity": 1, "chance": 0},
-            {"source": "SpelunkingCard5", "quantity": 1, "chance": 0}
+            {"source": "SpelunkingCard5", "quantity": 1, "chance": 0},
+            {"source": "SpelunkingCard6", "quantity": 1, "chance": 0}
         ]
     },
     "CardsD9": {
@@ -8074,6 +8473,9 @@
     "CardsF50": {"sources": [
         {"source": "Spelunking5", "quantity": 1, "chance": 3e-07}
     ]},
+    "CardsF51": {"sources": [
+        {"source": "Spelunking6", "quantity": 1, "chance": 2e-07}
+    ]},
     "Spelunking0": {"sources": [
         {"source": "SpelunkingCard0", "quantity": 1, "chance": 1}
     ]},
@@ -8091,5 +8493,8 @@
     ]},
     "Spelunking5": {"sources": [
         {"source": "SpelunkingCard5", "quantity": 1, "chance": 1}
+    ]},
+    "Spelunking6": {"sources": [
+        {"source": "SpelunkingCard6", "quantity": 1, "chance": 1}
     ]}
 }

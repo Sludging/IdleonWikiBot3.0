@@ -12,7 +12,7 @@ class RandoList2Repo(Repository[RandoList]):
 
 	@classmethod
 	def getSections(cls) -> List[str]:
-		return ["GamingMetadata"]
+		return ["RandoList2"]
 
 	@classmethod
 	def generateRepo(cls) -> None:

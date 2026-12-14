@@ -635,7 +635,7 @@
         "name": "Royal Reverence",
         "costBase": 0.1,
         "costExponent": 100,
-        "resourceType": 23,
+        "resourceType": 22,
         "maxLevel": 20,
         "bonusPerLevel": 1,
         "requiredUpgrades": 2600,
@@ -663,7 +663,7 @@
         "name": "Royal Talent Points II",
         "costBase": 1,
         "costExponent": 1.22,
-        "resourceType": 22,
+        "resourceType": 23,
         "maxLevel": 200,
         "bonusPerLevel": 1,
         "requiredUpgrades": 280,
@@ -691,7 +691,7 @@
         "name": "Royal Talent Points IV",
         "costBase": 1,
         "costExponent": 2,
-        "resourceType": 23,
+        "resourceType": 24,
         "maxLevel": 200,
         "bonusPerLevel": 1,
         "requiredUpgrades": 2100,
@@ -705,7 +705,7 @@
         "name": "Global Decree - OL",
         "costBase": 1,
         "costExponent": 1.95,
-        "resourceType": 23,
+        "resourceType": 24,
         "maxLevel": 100,
         "bonusPerLevel": 1,
         "requiredUpgrades": 480,
@@ -753,7 +753,7 @@
         "requiredUpgrades": 2050,
         "x1": 0,
         "x2": 0,
-        "description": "+{% Collection Rate for every POW 10 'Top of List' Resources you own.   Total Bonus:+{%"
+        "description": "+{% Collection Rate for every POW 10 'Top of List' Resources you own.   Total Bonus:+$%"
     },
     {
         "index": 54,
@@ -1052,7 +1052,7 @@
     {
         "index": 75,
         "displayOrder": 57,
-        "name": "Purity Rank",
+        "name": "Purity Rank 製",
         "costBase": 1,
         "costExponent": 1,
         "resourceType": 9,

@@ -1,0 +1,99 @@
+[
+    {
+        "index": 0,
+        "setIndex": 0,
+        "name": "Mushie",
+        "rarity": 3,
+        "tiers": [
+            {"level": 0, "template": "+{ $", "bonusIndex": 0, "amount": 200, "isDaily": false},
+            {"level": 1, "template": "+{ $", "bonusIndex": 0, "amount": 500, "isDaily": false},
+            {
+                "level": 2,
+                "template": "+{ $ (Daily)",
+                "bonusIndex": 0,
+                "amount": 100,
+                "isDaily": true
+            }
+        ]
+    },
+    {
+        "index": 1,
+        "setIndex": 0,
+        "name": "Shroom",
+        "rarity": 2,
+        "tiers": [
+            {"level": 0, "template": "+{ $", "bonusIndex": 1, "amount": 100, "isDaily": false},
+            {
+                "level": 1,
+                "template": "+{ $ (Daily)",
+                "bonusIndex": 1,
+                "amount": 25,
+                "isDaily": true
+            },
+            {"level": 2, "template": "+{ $", "bonusIndex": 1, "amount": 500, "isDaily": false}
+        ]
+    },
+    {
+        "index": 2,
+        "setIndex": 0,
+        "name": "Coco",
+        "rarity": 2,
+        "tiers": [
+            {"level": 0, "template": "+{ $", "bonusIndex": 2, "amount": 100, "isDaily": false},
+            {
+                "level": 1,
+                "template": "+{ $",
+                "bonusIndex": 2,
+                "amount": 1000,
+                "isDaily": false
+            },
+            {
+                "level": 2,
+                "template": "+{ $",
+                "bonusIndex": 2,
+                "amount": 3000,
+                "isDaily": false
+            }
+        ]
+    },
+    {
+        "index": 3,
+        "setIndex": 0,
+        "name": "Mashed",
+        "rarity": 1,
+        "tiers": [
+            {"level": 0, "template": "+{ $", "bonusIndex": 3, "amount": 25, "isDaily": false},
+            {"level": 1, "template": "+{ $", "bonusIndex": 3, "amount": 100, "isDaily": false},
+            {
+                "level": 2,
+                "template": "+{ $ (Daily)",
+                "bonusIndex": 3,
+                "amount": 10,
+                "isDaily": true
+            }
+        ]
+    },
+    {
+        "index": 4,
+        "setIndex": 0,
+        "name": "Moonmoon",
+        "rarity": 0,
+        "tiers": [
+            {"level": 0, "template": "+{ $", "bonusIndex": 1, "amount": 300, "isDaily": false},
+            {
+                "level": 1,
+                "template": "+{ $",
+                "bonusIndex": 0,
+                "amount": 5000,
+                "isDaily": false
+            },
+            {
+                "level": 2,
+                "template": "All Mining Plushies give 2x Daily Bonus",
+                "bonusIndex": null,
+                "amount": null,
+                "isDaily": false
+            }
+        ]
+    }
+]

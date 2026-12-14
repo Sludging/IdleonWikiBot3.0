@@ -131,6 +131,118 @@ export const initSpecificItemRepo = () => {
                 "Type": "Ore",
                 "description": "Smelt down 20000 Ores into 1 Bar at the Forge. Smelting will take 15000 Seconds per Bar using Forge Slot 1. "
             }),
+        new BaseItemBase("Ore1", <OreItemModel>{
+                "internalName": "Ore1",
+                "displayName": "Sparkie Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 25000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore2", <OreItemModel>{
+                "internalName": "Ore2",
+                "displayName": "Flintil Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 50000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore3", <OreItemModel>{
+                "internalName": "Ore3",
+                "displayName": "Lunarite Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 100000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore4", <OreItemModel>{
+                "internalName": "Ore4",
+                "displayName": "Celestium Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 250000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore5", <OreItemModel>{
+                "internalName": "Ore5",
+                "displayName": "Faberge Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 1000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore6", <OreItemModel>{
+                "internalName": "Ore6",
+                "displayName": "Vampirium Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 2000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore7", <OreItemModel>{
+                "internalName": "Ore7",
+                "displayName": "Glausse Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 5000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore8", <OreItemModel>{
+                "internalName": "Ore8",
+                "displayName": "Evermere Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 10000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore9", <OreItemModel>{
+                "internalName": "Ore9",
+                "displayName": "Molt Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 30000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore10", <OreItemModel>{
+                "internalName": "Ore10",
+                "displayName": "Bauble Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 125000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore11", <OreItemModel>{
+                "internalName": "Ore11",
+                "displayName": "Gemerald Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 250000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore12", <OreItemModel>{
+                "internalName": "Ore12",
+                "displayName": "Topazium Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 800000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore13", <OreItemModel>{
+                "internalName": "Ore13",
+                "displayName": "Quartz Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 1200000000 Seconds per Bar using Forge Slot 1. "
+            }),
+        new BaseItemBase("Ore14", <OreItemModel>{
+                "internalName": "Ore14",
+                "displayName": "Behemoure Ore",
+                "sellPrice": 3,
+                "typeGen": TypeGenEnum.bOre,
+                "Type": "Ore",
+                "description": "Smelt down 2 Ores into 1 Bar at the Forge. Smelting will take 2000000000 Seconds per Bar using Forge Slot 1. "
+            }),
         new BaseItemBase("Motherlode", <DescItemModel>{
                 "internalName": "Motherlode",
                 "displayName": "Motherlode Ore",
@@ -233,6 +345,13 @@ export const initSpecificItemRepo = () => {
                 "typeGen": TypeGenEnum.bBar,
                 "Type": "Bar"
             }),
+        new BaseItemBase("MarbleBar", <BaseItemModel>{
+                "internalName": "MarbleBar",
+                "displayName": "Marble Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
         new BaseItemBase("PrehistriumBar", <BaseItemModel>{
                 "internalName": "PrehistriumBar",
                 "displayName": "Prehistrium Bar",
@@ -240,9 +359,100 @@ export const initSpecificItemRepo = () => {
                 "typeGen": TypeGenEnum.bBar,
                 "Type": "Bar"
             }),
-        new BaseItemBase("MarbleBar", <BaseItemModel>{
-                "internalName": "MarbleBar",
-                "displayName": "Marble Bar",
+        new BaseItemBase("Ore1Bar", <BaseItemModel>{
+                "internalName": "Ore1Bar",
+                "displayName": "Sparkie Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore2Bar", <BaseItemModel>{
+                "internalName": "Ore2Bar",
+                "displayName": "Flintil Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore3Bar", <BaseItemModel>{
+                "internalName": "Ore3Bar",
+                "displayName": "Lunarite Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore4Bar", <BaseItemModel>{
+                "internalName": "Ore4Bar",
+                "displayName": "Celestium Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore5Bar", <BaseItemModel>{
+                "internalName": "Ore5Bar",
+                "displayName": "Faberge Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore6Bar", <BaseItemModel>{
+                "internalName": "Ore6Bar",
+                "displayName": "Vampirium Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore7Bar", <BaseItemModel>{
+                "internalName": "Ore7Bar",
+                "displayName": "Glausse Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore8Bar", <BaseItemModel>{
+                "internalName": "Ore8Bar",
+                "displayName": "Evermere Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore9Bar", <BaseItemModel>{
+                "internalName": "Ore9Bar",
+                "displayName": "Molt Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore10Bar", <BaseItemModel>{
+                "internalName": "Ore10Bar",
+                "displayName": "Bauble Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore11Bar", <BaseItemModel>{
+                "internalName": "Ore11Bar",
+                "displayName": "Gemerald Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore12Bar", <BaseItemModel>{
+                "internalName": "Ore12Bar",
+                "displayName": "Topazium Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore13Bar", <BaseItemModel>{
+                "internalName": "Ore13Bar",
+                "displayName": "Quartz Bar",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.bBar,
+                "Type": "Bar"
+            }),
+        new BaseItemBase("Ore14Bar", <BaseItemModel>{
+                "internalName": "Ore14Bar",
+                "displayName": "Behemoure Bar",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.bBar,
                 "Type": "Bar"
@@ -978,7 +1188,7 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("Spelunking6", <DescItemModel>{
                 "internalName": "Spelunking6",
-                "displayName": "Chapter Seven 'FILLER'",
+                "displayName": "Chapter Seven 'Burning Crusade'",
                 "sellPrice": 70,
                 "typeGen": TypeGenEnum.bCraft,
                 "Type": "Spelunky Page",
@@ -1728,14 +1938,14 @@ export const initSpecificItemRepo = () => {
                 "lvReqToCraft": 5,
                 "lvReqToEquip": 650,
                 "Class": ClassTypeEnum.All,
-                "Weapon_Power": 32,
-                "STR": 140,
-                "AGI": 140,
-                "WIS": 140,
-                "LUK": 140,
-                "Defence": 450,
-                "miscUp1": "25% All Afk Gain",
-                "miscUp2": "30% Class Exp Multi",
+                "Weapon_Power": 50,
+                "STR": 210,
+                "AGI": 210,
+                "WIS": 210,
+                "LUK": 210,
+                "Defence": 600,
+                "miscUp1": "70% Drop Rate",
+                "miscUp2": "50% Class Exp Multi",
                 "Upgrade_Slots_Left": 12,
                 "Skill": "",
                 "Skill_Power": 0
@@ -2225,7 +2435,7 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("EquipmentHats73", <ArmourItemModel>{
                 "internalName": "EquipmentHats73",
-                "displayName": "Real Civil Engineer Helmet",
+                "displayName": "Engineer Helmet",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.aHelmet,
                 "Type": "Helmet",
@@ -2238,7 +2448,7 @@ export const initSpecificItemRepo = () => {
                 "WIS": 4,
                 "LUK": 0,
                 "Defence": 6,
-                "miscUp1": "100% Fellow Engineer",
+                "miscUp1": "100% Orange",
                 "miscUp2": "00",
                 "Upgrade_Slots_Left": 3,
                 "Skill": "",
@@ -2769,6 +2979,27 @@ export const initSpecificItemRepo = () => {
                 "Speed": 10,
                 "Reach": 96
             }),
+        new BaseItemBase("EquipmentPunching13", <WeaponItemModel>{
+                "internalName": "EquipmentPunching13",
+                "displayName": "Brimstone Bruisers",
+                "sellPrice": 7800,
+                "typeGen": TypeGenEnum.aWeapon,
+                "Type": "Fisticuff",
+                "lvReqToCraft": 10,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.Beginner,
+                "Weapon_Power": 135,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 125,
+                "Defence": 0,
+                "miscUp1": "75% Damage Bonus",
+                "miscUp2": "50% Class Exp Multi",
+                "Upgrade_Slots_Left": 7,
+                "Speed": 10,
+                "Reach": 96
+            }),
         new BaseItemBase("TestObj1", <WeaponItemModel>{
                 "internalName": "TestObj1",
                 "displayName": "Wooden Spear",
@@ -3041,6 +3272,27 @@ export const initSpecificItemRepo = () => {
                 "Upgrade_Slots_Left": 7,
                 "Speed": 9,
                 "Reach": 106
+            }),
+        new BaseItemBase("EquipmentSword11", <WeaponItemModel>{
+                "internalName": "EquipmentSword11",
+                "displayName": "Brimstone Warraxe",
+                "sellPrice": 26000,
+                "typeGen": TypeGenEnum.aWeapon,
+                "Type": "Spear",
+                "lvReqToCraft": 50,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.Warrior,
+                "Weapon_Power": 180,
+                "STR": 175,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Damage Bonus",
+                "miscUp2": "40% Class Exp Multi",
+                "Upgrade_Slots_Left": 7,
+                "Speed": 9,
+                "Reach": 112
             }),
         new BaseItemBase("TestObj4", <WeaponItemModel>{
                 "internalName": "TestObj4",
@@ -3483,6 +3735,27 @@ export const initSpecificItemRepo = () => {
                 "Speed": 10,
                 "Reach": 370
             }),
+        new BaseItemBase("EquipmentBows16", <WeaponItemModel>{
+                "internalName": "EquipmentBows16",
+                "displayName": "Brimstone Launcher",
+                "sellPrice": 15000,
+                "typeGen": TypeGenEnum.aWeapon,
+                "Type": "Bow",
+                "lvReqToCraft": 22,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.Archer,
+                "Weapon_Power": 180,
+                "STR": 75,
+                "AGI": 160,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Damage Bonus",
+                "miscUp2": "40% Class Exp Multi",
+                "Upgrade_Slots_Left": 7,
+                "Speed": 10,
+                "Reach": 370
+            }),
         new BaseItemBase("EquipmentWands1", <WeaponItemModel>{
                 "internalName": "EquipmentWands1",
                 "displayName": "Gnarled Wand",
@@ -3752,6 +4025,27 @@ export const initSpecificItemRepo = () => {
                 "Defence": 0,
                 "miscUp1": "30% Damage Bonus",
                 "miscUp2": "25% Class Exp Multi",
+                "Upgrade_Slots_Left": 7,
+                "Speed": 9,
+                "Reach": 80
+            }),
+        new BaseItemBase("EquipmentWands15", <WeaponItemModel>{
+                "internalName": "EquipmentWands15",
+                "displayName": "Brimstone Aegistaff",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aWeapon,
+                "Type": "Wand",
+                "lvReqToCraft": 22,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.Mage,
+                "Weapon_Power": 193,
+                "STR": 0,
+                "AGI": 75,
+                "WIS": 200,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Damage Bonus",
+                "miscUp2": "40% Class Exp Multi",
                 "Upgrade_Slots_Left": 7,
                 "Speed": 9,
                 "Reach": 80
@@ -4638,6 +4932,27 @@ export const initSpecificItemRepo = () => {
                 "Skill": "",
                 "Skill_Power": 0
             }),
+        new BaseItemBase("EquipmentShirts42", <ArmourItemModel>{
+                "internalName": "EquipmentShirts42",
+                "displayName": "Brimstone Armament",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aShirt,
+                "Type": "Shirt",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 40,
+                "STR": 200,
+                "AGI": 200,
+                "WIS": 200,
+                "LUK": 200,
+                "Defence": 500,
+                "miscUp1": "60% Drop Rate",
+                "miscUp2": "40% Class Exp Multi",
+                "Upgrade_Slots_Left": 12,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
         new BaseItemBase("EquipmentPants1", <ArmourItemModel>{
                 "internalName": "EquipmentPants1",
                 "displayName": "Torn Jeans",
@@ -5286,6 +5601,27 @@ export const initSpecificItemRepo = () => {
                 "miscUp1": "15% All Afk Gain",
                 "miscUp2": "20% Class Exp Multi",
                 "Upgrade_Slots_Left": 11,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentPants33", <ArmourItemModel>{
+                "internalName": "EquipmentPants33",
+                "displayName": "Brimstone Stronguards",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aPants,
+                "Type": "Pants",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 30,
+                "STR": 190,
+                "AGI": 190,
+                "WIS": 190,
+                "LUK": 190,
+                "Defence": 375,
+                "miscUp1": "50% Drop Rate",
+                "miscUp2": "30% Class Exp Multi",
+                "Upgrade_Slots_Left": 12,
                 "Skill": "",
                 "Skill_Power": 0
             }),
@@ -6147,6 +6483,27 @@ export const initSpecificItemRepo = () => {
                 "miscUp1": "10% All Afk Gain",
                 "miscUp2": "15% Class Exp Multi",
                 "Upgrade_Slots_Left": 10,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentShoes42", <ArmourItemModel>{
+                "internalName": "EquipmentShoes42",
+                "displayName": "Brimstone Battleboots",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aShoes,
+                "Type": "Shoes",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1000,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 20,
+                "STR": 150,
+                "AGI": 150,
+                "WIS": 150,
+                "LUK": 150,
+                "Defence": 350,
+                "miscUp1": "50% Drop Rate",
+                "miscUp2": "35% Class Exp Multi",
+                "Upgrade_Slots_Left": 11,
                 "Skill": "",
                 "Skill_Power": 0
             }),
@@ -8523,6 +8880,48 @@ export const initSpecificItemRepo = () => {
                 "Skill": "",
                 "Skill_Power": 0
             }),
+        new BaseItemBase("EquipmentCape23", <ArmourItemModel>{
+                "internalName": "EquipmentCape23",
+                "displayName": "Lovely Balloon",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aCape,
+                "Type": "Cape",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 20,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "250% Drop Rate",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentCape24", <ArmourItemModel>{
+                "internalName": "EquipmentCape24",
+                "displayName": "Haven Pickaxe",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aCape,
+                "Type": "Cape",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 10,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "300% Mining Xp Multi",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
         new BaseItemBase("StampA1", <StampItemModel>{
                 "internalName": "StampA1",
                 "displayName": "Sword Stamp",
@@ -9868,7 +10267,7 @@ export const initSpecificItemRepo = () => {
                     "mCostExp": 2,
                     "startingCost": 35000,
                     "cCostExp": 1.4,
-                    "i10": -1,
+                    "i10": 1,
                     "upgradeText": "{} Mining Efficiency",
                     "i12": 0
                 }
@@ -19766,6 +20165,27 @@ export const initSpecificItemRepo = () => {
                 "Skill": "",
                 "Skill_Power": 0
             }),
+        new BaseItemBase("EquipmentGown9", <ArmourItemModel>{
+                "internalName": "EquipmentGown9",
+                "displayName": "Celebration Gown",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aGown,
+                "Type": "Attire",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 25,
+                "STR": 15,
+                "AGI": 15,
+                "WIS": 15,
+                "LUK": 20,
+                "Defence": 20,
+                "miscUp1": "200% Bonus Drop Rate",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
         new BaseItemBase("EquipmentKeychain0", <KeychainItemModel>{
                 "internalName": "EquipmentKeychain0",
                 "displayName": "Simple Key Chain",
@@ -20622,6 +21042,28 @@ export const initSpecificItemRepo = () => {
                 "Skill_Power": 75,
                 "Speed": 8
             }),
+        new BaseItemBase("EquipmentTools17", <ToolItemModel>{
+                "internalName": "EquipmentTools17",
+                "displayName": "Brimstone Pickaxe",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aPick,
+                "Type": "Pickaxe",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 130,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 100,
+                "AGI": 40,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 50,
+                "miscUp1": "75% Mining Efficincy",
+                "miscUp2": "10% Damage Bonus",
+                "Upgrade_Slots_Left": 8,
+                "Skill": "Mining",
+                "Skill_Power": 90,
+                "Speed": 8
+            }),
         new BaseItemBase("EquipmentTools10", <ToolItemModel>{
                 "internalName": "EquipmentTools10",
                 "displayName": "Poopy Pickaxe",
@@ -20996,6 +21438,28 @@ export const initSpecificItemRepo = () => {
                 "Skill_Power": 75,
                 "Speed": 9
             }),
+        new BaseItemBase("EquipmentToolsHatchet14", <ToolItemModel>{
+                "internalName": "EquipmentToolsHatchet14",
+                "displayName": "Brimstone Choppah",
+                "sellPrice": 200,
+                "typeGen": TypeGenEnum.aHatchet,
+                "Type": "Hatchet",
+                "lvReqToCraft": 15,
+                "lvReqToEquip": 130,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 120,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Chop Efficiency",
+                "miscUp2": "10% Damage Bonus",
+                "Upgrade_Slots_Left": 8,
+                "Skill": "Choppin",
+                "Skill_Power": 90,
+                "Speed": 9
+            }),
         new BaseItemBase("FishingRod1", <ToolItemModel>{
                 "internalName": "FishingRod1",
                 "displayName": "Wood Fishing Rod",
@@ -21282,6 +21746,28 @@ export const initSpecificItemRepo = () => {
                 "Skill_Power": 110,
                 "Speed": 8
             }),
+        new BaseItemBase("FishingRod14", <ToolItemModel>{
+                "internalName": "FishingRod14",
+                "displayName": "Brimstone Rod",
+                "sellPrice": 10000,
+                "typeGen": TypeGenEnum.aFishingRod,
+                "Type": "Fishing Rod",
+                "lvReqToCraft": 15,
+                "lvReqToEquip": 130,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 125,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Fishin Efficincy",
+                "miscUp2": "10% Damage Bonus",
+                "Upgrade_Slots_Left": 8,
+                "Skill": "Fishing",
+                "Skill_Power": 140,
+                "Speed": 8
+            }),
         new BaseItemBase("CatchingNet1", <ToolItemModel>{
                 "internalName": "CatchingNet1",
                 "displayName": "Bug Net",
@@ -21563,6 +22049,28 @@ export const initSpecificItemRepo = () => {
                 "Defence": 0,
                 "miscUp1": "25% Catch Efficincy",
                 "miscUp2": "2% Damage Bonus",
+                "Upgrade_Slots_Left": 8,
+                "Skill": "Catching",
+                "Skill_Power": 110,
+                "Speed": 8
+            }),
+        new BaseItemBase("CatchingNet14", <ToolItemModel>{
+                "internalName": "CatchingNet14",
+                "displayName": "Brimstone Netting",
+                "sellPrice": 17000,
+                "typeGen": TypeGenEnum.aBugNet,
+                "Type": "Bug Catching Net",
+                "lvReqToCraft": 1,
+                "lvReqToEquip": 130,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 25,
+                "AGI": 70,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Catch Efficincy",
+                "miscUp2": "10% Damage Bonus",
                 "Upgrade_Slots_Left": 8,
                 "Skill": "Catching",
                 "Skill_Power": 110,
@@ -21910,6 +22418,38 @@ export const initSpecificItemRepo = () => {
                     ]
                 }
             }),
+        new BaseItemBase("TrapBoxSet12", <TrapBoxItemModel>{
+                "internalName": "TrapBoxSet12",
+                "displayName": "Brimstone Traps",
+                "sellPrice": 6,
+                "typeGen": TypeGenEnum.aTrap,
+                "Type": "Trap Box Set",
+                "lvReqToCraft": 1,
+                "lvReqToEquip": 130,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 150,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "10% All Afk Gain",
+                "miscUp2": "20% Damage Bonus",
+                "Upgrade_Slots_Left": 7,
+                "Skill": "Trapping",
+                "Skill_Power": 140,
+                "Speed": 4,
+                "trapBoxData": <TrapBoxModel>{
+                    "times": [
+                        <TrapBoxTimeModel>{"time": 1200, "qtyX": 2, "expX": 0, "shinyX": 4},
+                        <TrapBoxTimeModel>{"time": 3600, "qtyX": 4, "expX": 0, "shinyX": 8},
+                        <TrapBoxTimeModel>{"time": 36000, "qtyX": 21, "expX": 0, "shinyX": 38},
+                        <TrapBoxTimeModel>{"time": 144000, "qtyX": 70, "expX": 0, "shinyX": 125},
+                        <TrapBoxTimeModel>{"time": 576000, "qtyX": 250, "expX": 0, "shinyX": 375},
+                        <TrapBoxTimeModel>{"time": 2419000, "qtyX": 550, "expX": 0, "shinyX": 1150}
+                    ]
+                }
+            }),
         new BaseItemBase("WorshipSkull1", <SkullItemModel>{
                 "internalName": "WorshipSkull1",
                 "displayName": "Wax Skull",
@@ -22183,6 +22723,29 @@ export const initSpecificItemRepo = () => {
                 "Upgrade_Slots_Left": 7,
                 "Skill": "Worship",
                 "Skill_Power": 90,
+                "Speed": 10,
+                "maxCharge": 6000
+            }),
+        new BaseItemBase("WorshipSkull13", <SkullItemModel>{
+                "internalName": "WorshipSkull13",
+                "displayName": "Brimstone Skull",
+                "sellPrice": 100,
+                "typeGen": TypeGenEnum.aSkull,
+                "Type": "Worship Skull",
+                "lvReqToCraft": 6000,
+                "lvReqToEquip": 180,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "10% All Afk Gain",
+                "miscUp2": "20% Damage Bonus",
+                "Upgrade_Slots_Left": 7,
+                "Skill": "Worship",
+                "Skill_Power": 115,
                 "Speed": 10,
                 "maxCharge": 6000
             }),
@@ -23749,11 +24312,11 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("Quest79", <DescItemModel>{
                 "internalName": "Quest79",
-                "displayName": "Falloween Treat",
+                "displayName": "Halloween Treat",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.dQuest,
                 "Type": "Event Box",
-                "description": "Hold to open! Contains a random Falloween Event goodie, including 3 limited time Monster Masks, check Patch Notes in Discord or Steam for info! Also, if you open 500 Treats you'll get the Falloween Event NAMETAG! "
+                "description": "Hold to open! Contains a random Halloween Event goodie, including limited time Monster Masks, and a special WITCH HAT if you open 500 Treats! "
             }),
         new BaseItemBase("Quest80", <DescItemModel>{
                 "internalName": "Quest80",
@@ -24067,6 +24630,14 @@ export const initSpecificItemRepo = () => {
                 "Type": "Currency",
                 "description": "Spend these in the Lil' Orblet Shop, opened by using the Royal Guardian talent! "
             }),
+        new BaseItemBase("CKsing", <DescItemModel>{
+                "internalName": "CKsing",
+                "displayName": "Singularity Spiral",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dQuest,
+                "Type": "Currency",
+                "description": "Give these to the Coral Kid, he wants them real bad... "
+            }),
         new BaseItemBase("EquipmentSmithingTabs2", <DescItemModel>{
                 "internalName": "EquipmentSmithingTabs2",
                 "displayName": "Anvil Tab 2",
@@ -24114,6 +24685,14 @@ export const initSpecificItemRepo = () => {
                 "typeGen": TypeGenEnum.dQuest,
                 "Type": "Anvil Expansion",
                 "description": "Unlocks the 7th tab of craftable items for all anvils! "
+            }),
+        new BaseItemBase("EquipmentSmithingTabs8", <DescItemModel>{
+                "internalName": "EquipmentSmithingTabs8",
+                "displayName": "Anvil Tab 8",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dQuest,
+                "Type": "Anvil Expansion",
+                "description": "Unlocks the 8th tab of craftable items for all anvils! "
             }),
         new BaseItemBase("EquipmentStatues1", <StatueItemModel>{
                 "internalName": "EquipmentStatues1",
@@ -24621,7 +25200,23 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("WWcoin", <DescItemModel>{
                 "internalName": "WWcoin",
-                "displayName": "Commemorative Coin",
+                "displayName": "Medallion",
+                "sellPrice": 50,
+                "typeGen": TypeGenEnum.dQuest,
+                "Type": "Dungeon Evaporate",
+                "description": "You shouldnt be reading this... "
+            }),
+        new BaseItemBase("ArcBallOmega", <DescItemModel>{
+                "internalName": "ArcBallOmega",
+                "displayName": "Omega Arcade Ball",
+                "sellPrice": 50,
+                "typeGen": TypeGenEnum.dQuest,
+                "Type": "Dungeon Evaporate",
+                "description": "You shouldnt be reading this... "
+            }),
+        new BaseItemBase("Quest121", <DescItemModel>{
+                "internalName": "Quest121",
+                "displayName": "Crystal Skull",
                 "sellPrice": 50,
                 "typeGen": TypeGenEnum.dQuest,
                 "Type": "Dungeon Evaporate",
@@ -30400,6 +30995,48 @@ export const initSpecificItemRepo = () => {
                 "Skill": "",
                 "Skill_Power": 0
             }),
+        new BaseItemBase("EquipmentNametag44", <ArmourItemModel>{
+                "internalName": "EquipmentNametag44",
+                "displayName": "Spooky Scary Nametag",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aNametag,
+                "Type": "Nametag",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 1,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "100% Research Exp",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentNametag45", <ArmourItemModel>{
+                "internalName": "EquipmentNametag45",
+                "displayName": "Evermine Nametag",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aNametag,
+                "Type": "Nametag",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "400% Mining Eff Multi",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
         new BaseItemBase("EquipmentNametagReplica0", <ArmourItemModel>{
                 "internalName": "EquipmentNametagReplica0",
                 "displayName": "Replica Nametag",
@@ -31299,6 +31936,69 @@ export const initSpecificItemRepo = () => {
                 "Defence": 0,
                 "miscUp1": "50% Damage Bonus",
                 "miscUp2": "10% Kills In World 7",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentNametagReplica43", <ArmourItemModel>{
+                "internalName": "EquipmentNametagReplica43",
+                "displayName": "Tome Immortal Nametag",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aNametag,
+                "Type": "Replica Nametag",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "100% Best Ever",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentNametagReplica44", <ArmourItemModel>{
+                "internalName": "EquipmentNametagReplica44",
+                "displayName": "Spooky Scary Nametag",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aNametag,
+                "Type": "Replica Nametag",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "100% Research Exp",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 0,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentNametagReplica45", <ArmourItemModel>{
+                "internalName": "EquipmentNametagReplica45",
+                "displayName": "Evermine Nametag",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aNametag,
+                "Type": "Replica Nametag",
+                "lvReqToCraft": 55,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "400% Mining Eff Multi",
+                "miscUp2": "00",
                 "Upgrade_Slots_Left": 0,
                 "Skill": "",
                 "Skill_Power": 0
@@ -32773,6 +33473,90 @@ export const initSpecificItemRepo = () => {
                 "Skill": "",
                 "Skill_Power": 0
             }),
+        new BaseItemBase("EquipmentHats145", <ArmourItemModel>{
+                "internalName": "EquipmentHats145",
+                "displayName": "Witch Hat",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 5,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 1,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "1% Class Exp Multi",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats146", <ArmourItemModel>{
+                "internalName": "EquipmentHats146",
+                "displayName": "Stiltmole Mask",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 5,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 1,
+                "AGI": 1,
+                "WIS": 1,
+                "LUK": 1,
+                "Defence": 0,
+                "miscUp1": "1% Drop Rate",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats147", <ArmourItemModel>{
+                "internalName": "EquipmentHats147",
+                "displayName": "Warlock Hat",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 5,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 5,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "50% Damage Multi",
+                "miscUp2": "50% Class Exp Multi",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats152", <ArmourItemModel>{
+                "internalName": "EquipmentHats152",
+                "displayName": "Diggy Diggy Hat",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 5,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 5,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 0,
+                "Defence": 0,
+                "miscUp1": "400% Extra Mining Eff",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
         new BaseItemBase("EquipmentHats136", <ArmourItemModel>{
                 "internalName": "EquipmentHats136",
                 "displayName": "Bronze Tournament Spike Hat",
@@ -32881,6 +33665,69 @@ export const initSpecificItemRepo = () => {
         new BaseItemBase("EquipmentHats144", <ArmourItemModel>{
                 "internalName": "EquipmentHats144",
                 "displayName": "Gold Tournament Wrapped Hat",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 69420,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 1,
+                "Defence": 0,
+                "miscUp1": "",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats148", <ArmourItemModel>{
+                "internalName": "EquipmentHats148",
+                "displayName": "Bronze Tournament Conehead",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 69420,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 1,
+                "Defence": 0,
+                "miscUp1": "",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats149", <ArmourItemModel>{
+                "internalName": "EquipmentHats149",
+                "displayName": "Silver Tournament Conehead",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.aHelmetMTX,
+                "Type": "Premium Helmet",
+                "lvReqToCraft": 69420,
+                "lvReqToEquip": 1,
+                "Class": ClassTypeEnum.All,
+                "Weapon_Power": 0,
+                "STR": 0,
+                "AGI": 0,
+                "WIS": 0,
+                "LUK": 1,
+                "Defence": 0,
+                "miscUp1": "",
+                "miscUp2": "00",
+                "Upgrade_Slots_Left": 5,
+                "Skill": "",
+                "Skill_Power": 0
+            }),
+        new BaseItemBase("EquipmentHats150", <ArmourItemModel>{
+                "internalName": "EquipmentHats150",
+                "displayName": "Gold Tournament Conehead",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.aHelmetMTX,
                 "Type": "Premium Helmet",
@@ -35051,12 +35898,19 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("CardsF51", <CardItemModel>{
                 "internalName": "CardsF51",
-                "displayName": "FILLER",
+                "displayName": "Burned Tunnel Card",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.dCard,
                 "Type": "Card",
-                "cardData": undefined,
-                "dropChance": 1
+                "cardData": <CardDataModel>{
+                    "cardID": "F51",
+                    "category": "Hard Resources",
+                    "perTier": 4e+06,
+                    "effect": "+{% Spelunking EXP",
+                    "bonus": 30,
+                    "order": 36
+                },
+                "dropChance": 2e-07
             }),
         new BaseItemBase("CardsG1", <CardItemModel>{
                 "internalName": "CardsG1",
@@ -36140,8 +36994,8 @@ export const initSpecificItemRepo = () => {
                     "cardID": "J22",
                     "category": "Shimmerfin Deep",
                     "perTier": 3e+07,
-                    "effect": "+{% Drop Rate Multi",
-                    "bonus": 1,
+                    "effect": "+{% Lumi Hourly Gains (Passive)",
+                    "bonus": 5,
                     "order": 22
                 },
                 "dropChance": 1e-07
@@ -36193,6 +37047,230 @@ export const initSpecificItemRepo = () => {
                     "order": 25
                 },
                 "dropChance": 1e-06
+            }),
+        new BaseItemBase("CardsK1", <CardItemModel>{
+                "internalName": "CardsK1",
+                "displayName": "Sparkie Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K1",
+                    "category": "Extreme Resources",
+                    "perTier": 10000,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 25,
+                    "order": 1
+                },
+                "dropChance": 1e-07
+            }),
+        new BaseItemBase("CardsK2", <CardItemModel>{
+                "internalName": "CardsK2",
+                "displayName": "Flintil Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K2",
+                    "category": "Extreme Resources",
+                    "perTier": 20000,
+                    "effect": "+{% Mining EXP Multi (Passive)",
+                    "bonus": 80,
+                    "order": 2
+                },
+                "dropChance": 6e-08
+            }),
+        new BaseItemBase("CardsK3", <CardItemModel>{
+                "internalName": "CardsK3",
+                "displayName": "Lunarite Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K3",
+                    "category": "Extreme Resources",
+                    "perTier": 50000,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 50,
+                    "order": 3
+                },
+                "dropChance": 4e-08
+            }),
+        new BaseItemBase("CardsK4", <CardItemModel>{
+                "internalName": "CardsK4",
+                "displayName": "Celestium Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K4",
+                    "category": "Extreme Resources",
+                    "perTier": 100000,
+                    "effect": "+{% Multi Ore Drop (Passive)",
+                    "bonus": 5,
+                    "order": 4
+                },
+                "dropChance": 2e-08
+            }),
+        new BaseItemBase("CardsK5", <CardItemModel>{
+                "internalName": "CardsK5",
+                "displayName": "Faberge Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K5",
+                    "category": "Extreme Resources",
+                    "perTier": 200000,
+                    "effect": "+{% Mining EXP Multi (Passive)",
+                    "bonus": 150,
+                    "order": 5
+                },
+                "dropChance": 1e-08
+            }),
+        new BaseItemBase("CardsK6", <CardItemModel>{
+                "internalName": "CardsK6",
+                "displayName": "Vampirium Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K6",
+                    "category": "Extreme Resources",
+                    "perTier": 350000,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 75,
+                    "order": 6
+                },
+                "dropChance": 5e-09
+            }),
+        new BaseItemBase("CardsK7", <CardItemModel>{
+                "internalName": "CardsK7",
+                "displayName": "Glausse Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K7",
+                    "category": "Extreme Resources",
+                    "perTier": 500000,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 100,
+                    "order": 7
+                },
+                "dropChance": 2e-09
+            }),
+        new BaseItemBase("CardsK8", <CardItemModel>{
+                "internalName": "CardsK8",
+                "displayName": "Evermere Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K8",
+                    "category": "Extreme Resources",
+                    "perTier": 1e+06,
+                    "effect": "+{% Mining EXP Multi (Passive)",
+                    "bonus": 250,
+                    "order": 8
+                },
+                "dropChance": 8e-10
+            }),
+        new BaseItemBase("CardsK9", <CardItemModel>{
+                "internalName": "CardsK9",
+                "displayName": "Molt Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K9",
+                    "category": "Extreme Resources",
+                    "perTier": 2e+06,
+                    "effect": "+{% Multi Ore Drop (Passive)",
+                    "bonus": 7,
+                    "order": 9
+                },
+                "dropChance": 5e-10
+            }),
+        new BaseItemBase("CardsK10", <CardItemModel>{
+                "internalName": "CardsK10",
+                "displayName": "Bauble Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K10",
+                    "category": "Extreme Resources",
+                    "perTier": 2.5e+06,
+                    "effect": "+{% Mining EXP Multi (Passive)",
+                    "bonus": 300,
+                    "order": 10
+                },
+                "dropChance": 1e-10
+            }),
+        new BaseItemBase("CardsK11", <CardItemModel>{
+                "internalName": "CardsK11",
+                "displayName": "Gemerald Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K11",
+                    "category": "Extreme Resources",
+                    "perTier": 5e+06,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 150,
+                    "order": 11
+                },
+                "dropChance": 2e-11
+            }),
+        new BaseItemBase("CardsK12", <CardItemModel>{
+                "internalName": "CardsK12",
+                "displayName": "Topazium Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K12",
+                    "category": "Extreme Resources",
+                    "perTier": 1e+07,
+                    "effect": "+{% Mining EXP Multi (Passive)",
+                    "bonus": 500,
+                    "order": 12
+                },
+                "dropChance": 1e-11
+            }),
+        new BaseItemBase("CardsK13", <CardItemModel>{
+                "internalName": "CardsK13",
+                "displayName": "Quartz Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K13",
+                    "category": "Extreme Resources",
+                    "perTier": 2e+07,
+                    "effect": "+{% Mining Effncy Multi (Passive)",
+                    "bonus": 200,
+                    "order": 13
+                },
+                "dropChance": 7e-12
+            }),
+        new BaseItemBase("CardsK14", <CardItemModel>{
+                "internalName": "CardsK14",
+                "displayName": "Behemoure Ore Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "K14",
+                    "category": "Extreme Resources",
+                    "perTier": 3.5e+07,
+                    "effect": "+{% Multi Ore Drop (Passive)",
+                    "bonus": 18,
+                    "order": 14
+                },
+                "dropChance": 3e-12
             }),
         new BaseItemBase("CardsX0", <CardItemModel>{
                 "internalName": "CardsX0",
@@ -36852,7 +37930,7 @@ export const initSpecificItemRepo = () => {
             }),
         new BaseItemBase("CardsY18", <CardItemModel>{
                 "internalName": "CardsY18",
-                "displayName": "Falloween Pumpkin Card",
+                "displayName": "Halloween Pumpkin Card",
                 "sellPrice": 1,
                 "typeGen": TypeGenEnum.dCard,
                 "Type": "Card",
@@ -36959,6 +38037,22 @@ export const initSpecificItemRepo = () => {
                     "effect": "+{% Gold Food Effect (Passive)",
                     "bonus": 5,
                     "order": 25
+                },
+                "dropChance": 1
+            }),
+        new BaseItemBase("CardsY25", <CardItemModel>{
+                "internalName": "CardsY25",
+                "displayName": "Halloween Grave Card",
+                "sellPrice": 1,
+                "typeGen": TypeGenEnum.dCard,
+                "Type": "Card",
+                "cardData": <CardDataModel>{
+                    "cardID": "Y25",
+                    "category": "Event",
+                    "perTier": 5,
+                    "effect": "+{% Total Damage (Passive)",
+                    "bonus": 1,
+                    "order": 26
                 },
                 "dropChance": 1
             }),

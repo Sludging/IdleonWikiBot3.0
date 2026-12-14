@@ -3,6 +3,7 @@ from helpers.CustomTypes import Integer, Numeric
 
 
 class LegendTalent(IdleonModel):
+	talentIndex: Integer
 	name: str
 	maxLevel: Integer
 	bonusValue: Numeric

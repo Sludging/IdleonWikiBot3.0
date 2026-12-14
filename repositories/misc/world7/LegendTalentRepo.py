@@ -17,8 +17,9 @@ class LegendTalentsRepo(Repository[LegendTalent]):
 	@classmethod
 	def generateRepo(cls) -> None:
 		data = getFromSplitArray(cls.getSection())
-		for line in data:
+		for index, line in enumerate(data):
 			toAdd = LegendTalent(
+				talentIndex=index,
 				name=replaceUnderscores(line[0]),
 				maxLevel=line[1],
 				bonusValue=line[2],
@@ -27,4 +28,4 @@ class LegendTalentsRepo(Repository[LegendTalent]):
 				description=replaceUnderscores(line[5]),
 			)
 			cls.addList(toAdd)
-			cls.add(toAdd.name, toAdd)
+			cls.add(str(index), toAdd)

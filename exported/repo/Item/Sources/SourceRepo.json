@@ -3619,7 +3619,6 @@
                 "txtName": "Task Unlocks Tab 5"
             },
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"},
             {
                 "wikiName": "[[Alchemy#Level up Gift|Level up Gift]]",
                 "txtName": "Alchemy: Level up Gift"
@@ -4490,7 +4489,8 @@
             {
                 "wikiName": "[[Dreadnaught Captain|Recipe from Dreadnaught Captain]]",
                 "txtName": "Dreadnaught Captain"
-            }
+            },
+            {"wikiName": "[[Guppy|Recipe from Guppy]]", "txtName": "Guppy"}
         ],
         "recipeFrom": [
             {"wikiName": "[[Equinox Broadbass]]", "txtName": "Equinox Broadbass"},
@@ -4505,7 +4505,8 @@
             {"wikiName": "[[Ancientfish]]", "txtName": "Ancientfish"},
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
-            {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"}
+            {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
         ],
         "questAss": []
     },
@@ -4853,6 +4854,7 @@
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
             {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"},
             {
                 "wikiName": "[[Colosseum/Dewdrop#Bronze Chest(W1)|Dewdrop Bronze Chest(W1)]]",
@@ -4964,12 +4966,13 @@
             {"wikiName": "[[Plasti Doug]]", "txtName": "Plasti Doug"},
             {"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[Potluck]]", "txtName": "Potluck"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {"wikiName": "[[Copper]]", "txtName": "Copper"},
             {"wikiName": "[[Iron]]", "txtName": "Iron"},
             {"wikiName": "[[Gold]]", "txtName": "Gold"},
@@ -4982,6 +4985,20 @@
             {"wikiName": "[[Marble]]", "txtName": "Marble"},
             {"wikiName": "[[Godshard]]", "txtName": "Godshard"},
             {"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+            {"wikiName": "[[Molt]]", "txtName": "Molt"},
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
             {"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
             {"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
             {"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -5060,12 +5077,14 @@
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
             {"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"},
             {"wikiName": "[[Decaying Crevasse]]", "txtName": "Decaying Crevasse"},
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"},
             {"wikiName": "[[DropTable1]]", "txtName": "DropTable1"},
             {"wikiName": "[[DropTable2]]", "txtName": "DropTable2"},
             {"wikiName": "[[DropTable3]]", "txtName": "DropTable3"},
@@ -5342,6 +5361,20 @@
             {"wikiName": "[[Marble]]", "txtName": "Marble"},
             {"wikiName": "[[Godshard]]", "txtName": "Godshard"},
             {"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+            {"wikiName": "[[Molt]]", "txtName": "Molt"},
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
             {"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
             {"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
             {"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -5351,7 +5384,8 @@
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -5809,6 +5843,7 @@
             {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
             {"wikiName": "[[Pirate Deckhand]]", "txtName": "Pirate Deckhand"},
             {"wikiName": "[[Dreadnaught Captain]]", "txtName": "Dreadnaught Captain"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[RIP Tide]]", "txtName": "RIP Tide"}
         ],
         "recipeFrom": [],
@@ -5940,6 +5975,7 @@
     "Grasslands2": {
         "sources": [
             {"wikiName": "[[Frog]]", "txtName": "Frog"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"},
             {"wikiName": "[[Fly Nest]]", "txtName": "Fly Nest"},
             {"wikiName": "[[Butterfly Bar]]", "txtName": "Butterfly Bar"},
             {"wikiName": "[[Sentient Bowl]]", "txtName": "Sentient Bowl"},
@@ -7166,11 +7202,12 @@
             {"wikiName": "[[Chocco Box]]", "txtName": "Chocco Box"},
             {"wikiName": "[[Egg Capsule]]", "txtName": "Egg Capsule"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {
                 "wikiName": "[[Post Office#Simple Shippin|Simple Shippin]]",
                 "txtName": "Post Office: Simple Shippin"
@@ -9651,7 +9688,16 @@
     },
     "CardsJ22": {
         "sources": [
-            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"}
+            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Coral6": {
+        "sources": [
+            {"wikiName": "[[Magni Pufferfin]]", "txtName": "Magni Pufferfin"},
+            {"wikiName": "[[Guppy]]", "txtName": "Guppy"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11024,7 +11070,8 @@
     "EquipmentHats88": {
         "sources": [
             {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11032,7 +11079,8 @@
     "EquipmentHats85": {
         "sources": [
             {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11345,12 +11393,13 @@
         "sources": [
             {"wikiName": "[[Bubbulyte]]", "txtName": "Bubbulyte"},
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[IdleOn 4th Anniversary]]", "txtName": "IdleOn 4th Anniversary"},
             {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
             {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
             {"wikiName": "[[Potluck]]", "txtName": "Potluck"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {"wikiName": "[[2021 Giftmas Box]]", "txtName": "2021 Giftmas Box"},
             {"wikiName": "[[Choco Box]]", "txtName": "Choco Box"}
         ],
@@ -11402,7 +11451,7 @@
     "EquipmentHats32": {
         "sources": [
             {"wikiName": "[[Spring Splendor]]", "txtName": "Spring Splendor"},
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
@@ -11438,7 +11487,7 @@
     },
     "Timecandy8": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {
                 "wikiName": "[[Falloween Pumpkin#The Spookyness|The Spookyness]]",
                 "txtName": "Falloween Pumpkin: The Spookyness"
@@ -11465,22 +11514,24 @@
     },
     "EquipmentHats86": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats87": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
-            {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"}
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
+            {"wikiName": "[[Luckulyte]]", "txtName": "Luckulyte"},
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats31": {
         "sources": [
-            {"wikiName": "[[Falloween Pumpkin]]", "txtName": "Falloween Pumpkin"},
+            {"wikiName": "[[Halloween Pumpkin]]", "txtName": "Halloween Pumpkin"},
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
@@ -11533,7 +11584,8 @@
     },
     "EquipmentNametag12": {
         "sources": [
-            {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"}
+            {"wikiName": "[[Bort The Cornhusk]]", "txtName": "Bort The Cornhusk"},
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11643,6 +11695,28 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "EquipmentHats145": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats146": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats36": {
+        "sources": [
+            {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
+            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "CardsC1": {
         "sources": [
             {"wikiName": "[[Copper]]", "txtName": "Copper"}
@@ -11721,6 +11795,104 @@
     "CardsF44": {
         "sources": [
             {"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK1": {
+        "sources": [
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK2": {
+        "sources": [
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK3": {
+        "sources": [
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK4": {
+        "sources": [
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK5": {
+        "sources": [
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK6": {
+        "sources": [
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK7": {
+        "sources": [
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK8": {
+        "sources": [
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK9": {
+        "sources": [
+            {"wikiName": "[[Molt]]", "txtName": "Molt"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK10": {
+        "sources": [
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK11": {
+        "sources": [
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK12": {
+        "sources": [
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK13": {
+        "sources": [
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK14": {
+        "sources": [
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11887,7 +12059,8 @@
             {"wikiName": "[[Buried Church]]", "txtName": "Buried Church"},
             {"wikiName": "[[One Way Opening]]", "txtName": "One Way Opening"},
             {"wikiName": "[[Plunder Cranny]]", "txtName": "Plunder Cranny"},
-            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+            {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"},
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -12059,6 +12232,13 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "CardsF51": {
+        "sources": [
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "Spelunking0": {
         "sources": [
             {"wikiName": "[[Fearful Tunnel]]", "txtName": "Fearful Tunnel"}
@@ -12097,6 +12277,13 @@
     "Spelunking5": {
         "sources": [
             {"wikiName": "[[Kelp Forest]]", "txtName": "Kelp Forest"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Spelunking6": {
+        "sources": [
+            {"wikiName": "[[Burned Tunnel]]", "txtName": "Burned Tunnel"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -17299,13 +17486,6 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "Blank": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
     "StonePremSTR": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
@@ -17532,39 +17712,6 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "EquipmentPendant33": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentHats122": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentKeychain11": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"},
-            {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
-            {
-                "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
-                "txtName": "Dungeons: Flurbo Shop"
-            }
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "GemP35": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
     "GemP1": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
@@ -17740,7 +17887,112 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "Ore1": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore2": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore3": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore4": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore5": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore6": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore7": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore8": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore9": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore10": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore11": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore12": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore13": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore14": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "StarfireBar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "MarbleBar": {
         "sources": [
             {"wikiName": "[[Forging]]", "txtName": "Forging"}
         ],
@@ -17754,7 +18006,98 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "MarbleBar": {
+    "Ore1Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore2Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore3Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore4Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore5Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore6Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore7Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore8Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore9Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore10Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore11Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore12Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore13Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore14Bar": {
         "sources": [
             {"wikiName": "[[Forging]]", "txtName": "Forging"}
         ],
@@ -18326,6 +18669,17 @@
         "questAss": []
     },
     "EquipmentKeychain10": {
+        "sources": [
+            {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
+            {
+                "wikiName": "[[Dungeons#Loot Rolls|Dungeon Loot Rolls]]",
+                "txtName": "Dungeons: Flurbo Shop"
+            }
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentKeychain11": {
         "sources": [
             {"wikiName": "[[Dungeons#Flurbo Shop|Flurbo Shop]]", "txtName": "Dungeons: Flurbo Shop"},
             {
@@ -19651,20 +20005,6 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "Timecandy0": {
-        "sources": [
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "Timecandy#": {
-        "sources": [
-            {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
     "LootDice": {
         "sources": [
             {"wikiName": "[[Skull Shop]]", "txtName": "Killroy Shop"}
@@ -20265,13 +20605,6 @@
         "questAss": []
     },
     "EquipmentHats34": {
-        "sources": [
-            {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
-        ],
-        "recipeFrom": [],
-        "questAss": []
-    },
-    "EquipmentHats36": {
         "sources": [
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
         ],

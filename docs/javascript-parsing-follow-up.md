@@ -52,6 +52,14 @@ Tree-sitter exposes the source as three distinct arrays: inventory bags, storage
 
 This is an example of a legacy parser bug that could be removed immediately because its only consumer could be migrated without changing the public data.
 
+## Item string escapes
+
+`ItemDetailRepo` decodes double-quoted field literals before applying export-specific normalization. Escaped whitespace must become actual whitespace before comma-separated metadata reaches numeric validation.
+
+In game version 1.24, Cool Diggy Tool Stamp (`StampB10`) contains `\t1` in `desc_line1` field 10. This field becomes `stampData.i10`, which the game uses to index skill levels. Mining uses index `1`. Previously, the parser preserved the backslash and `t`, so numeric validation returned `-1`. Decoding the literal preserves the intended value without a stamp-specific override.
+
+Regression coverage lives in `tests/test_item_string_escapes.py`. Generated files are not part of this parser correction; regenerate them separately when publishing updated static data.
+
 ## Migration acceptance
 
 A JavaScript-faithful follow-up should:

@@ -1,0 +1,102 @@
+{
+    "0": {
+        "index": 0,
+        "x": 241,
+        "y": 614,
+        "mapId": 301,
+        "costCoefficient": 5,
+        "costExponent": 3,
+        "fishOffsetX": 4,
+        "fishOffsetY": 0
+    },
+    "1": {
+        "index": 1,
+        "x": 139,
+        "y": 752,
+        "mapId": 324,
+        "costCoefficient": 5,
+        "costExponent": 20,
+        "fishOffsetX": 5,
+        "fishOffsetY": 0
+    },
+    "2": {
+        "index": 2,
+        "x": 826,
+        "y": 732,
+        "mapId": 305,
+        "costCoefficient": 4,
+        "costExponent": 7,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    },
+    "3": {
+        "index": 3,
+        "x": 1147,
+        "y": 454,
+        "mapId": 303,
+        "costCoefficient": 9,
+        "costExponent": 5,
+        "fishOffsetX": 3,
+        "fishOffsetY": 7
+    },
+    "4": {
+        "index": 4,
+        "x": 450,
+        "y": 318,
+        "mapId": 311,
+        "costCoefficient": 8,
+        "costExponent": 11,
+        "fishOffsetX": 3,
+        "fishOffsetY": 0
+    },
+    "5": {
+        "index": 5,
+        "x": 500,
+        "y": 500,
+        "mapId": 999,
+        "costCoefficient": 5,
+        "costExponent": 4,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    },
+    "6": {
+        "index": 6,
+        "x": 500,
+        "y": 500,
+        "mapId": 999,
+        "costCoefficient": 5,
+        "costExponent": 4,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    },
+    "7": {
+        "index": 7,
+        "x": 500,
+        "y": 500,
+        "mapId": 999,
+        "costCoefficient": 5,
+        "costExponent": 4,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    },
+    "8": {
+        "index": 8,
+        "x": 500,
+        "y": 500,
+        "mapId": 999,
+        "costCoefficient": 5,
+        "costExponent": 4,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    },
+    "9": {
+        "index": 9,
+        "x": 500,
+        "y": 500,
+        "mapId": 999,
+        "costCoefficient": 5,
+        "costExponent": 4,
+        "fishOffsetX": 0,
+        "fishOffsetY": 0
+    }
+}

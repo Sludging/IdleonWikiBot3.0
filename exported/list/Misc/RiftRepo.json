@@ -95,7 +95,8 @@
             {"index": 9, "bonus": "Killroy_Prime"},
             {"index": 10, "bonus": "Sneak_Mastery"},
             {"index": 11, "bonus": "Cooking_Mastery"},
-            {"index": 12, "bonus": "Rift_Guy"}
+            {"index": 12, "bonus": "Celestial_Skulls"},
+            {"index": 13, "bonus": "Rift_Guy"}
         ],
         "targets": [
             {"index": 0, "target": "slimeG"},
@@ -235,11 +236,11 @@
             {"index": 62, "challengeIndex": 3},
             {"index": 63, "challengeIndex": 14},
             {"index": 64, "challengeIndex": 7},
-            {"index": 65, "challengeIndex": 9},
-            {"index": 66, "challengeIndex": 9},
-            {"index": 67, "challengeIndex": 9},
-            {"index": 68, "challengeIndex": 9},
-            {"index": 69, "challengeIndex": 9},
+            {"index": 65, "challengeIndex": 0},
+            {"index": 66, "challengeIndex": 4},
+            {"index": 67, "challengeIndex": 3},
+            {"index": 68, "challengeIndex": 6},
+            {"index": 69, "challengeIndex": 14},
             {"index": 70, "challengeIndex": 9},
             {"index": 71, "challengeIndex": 9},
             {"index": 72, "challengeIndex": 9},

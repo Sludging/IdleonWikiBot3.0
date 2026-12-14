@@ -1,0 +1,29 @@
+{
+    "0": {
+        "index": 0,
+        "initialBaseCost": 25,
+        "initialCostGrowth": 1.8,
+        "refreshedBaseCost": 10,
+        "refreshedCostGrowth": 1.5,
+        "itemId": null,
+        "bookPayload": null
+    },
+    "1": {
+        "index": 1,
+        "initialBaseCost": 10,
+        "initialCostGrowth": 1.6,
+        "refreshedBaseCost": 6,
+        "refreshedCostGrowth": 1.4,
+        "itemId": null,
+        "bookPayload": null
+    },
+    "2": {
+        "index": 2,
+        "initialBaseCost": 200,
+        "initialCostGrowth": null,
+        "refreshedBaseCost": 200,
+        "refreshedCostGrowth": null,
+        "itemId": "TalentBook1",
+        "bookPayload": 3650200
+    }
+}

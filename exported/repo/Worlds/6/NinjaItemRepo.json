@@ -611,6 +611,16 @@
         "desc": "Hold down for a { chance to boost this slot to Lv }. Charms here will then give a $x higher bonus!",
         "bonus": "20"
     },
+    "NjSym3": {
+        "internalId": "NjSym3",
+        "itemTypeId": 5,
+        "itemType": "Symbol",
+        "itemId": 4,
+        "name": "Supra Symbol",
+        "x1": 1,
+        "desc": "Hold down for a { chance to boost this slot to Lv }. Charms here will then give a $x higher bonus!",
+        "bonus": "50"
+    },
     "NjTrP0": {
         "internalId": "NjTrP0",
         "itemTypeId": 3,

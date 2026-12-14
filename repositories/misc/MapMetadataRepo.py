@@ -13,17 +13,19 @@ class MapMetadataRepo(Repository[MapMetadata]):
 
 	@classmethod
 	def getSections(cls) -> List[str]:
-		return ["NonAFKscreens"]
+		return ["NonAFKscreens", "MapMulticharReq"]
 
 	@classmethod
 	def generateRepo(cls) -> None:
-		assignments = re.findall(
-			r"\.h\[\s*(\d+)\s*\]\s*=\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)(?=\s*[,);])",
-			cls.getSection(),
-		)
+		assignmentPattern = r"\.h\[\s*(\d+)\s*\]\s*=\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)(?=\s*[,);])"
+		assignments = re.findall(assignmentPattern, cls.getSection())
+		gateAssignments = re.findall(assignmentPattern, cls.getSection(1))
 		metadata = MapMetadata(
 			nonAfkScreenDestinations = {
 				mapId: int(Decimal(destination)) for mapId, destination in assignments
+			},
+			multiCharacterPortalRequirements = {
+				mapId: int(Decimal(requiredCharacters)) for mapId, requiredCharacters in gateAssignments
 			},
 		)
 		cls.add("metadata", metadata)

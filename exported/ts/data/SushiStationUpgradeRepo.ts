@@ -70,7 +70,7 @@ export const initSushiStationUpgradeRepo = () => {
                 "index": 6,
                 "displayOrder": 7,
                 "name": "Superior Sushi Skillz",
-                "maxLevel": 35,
+                "maxLevel": 45,
                 "costExponent": 3.8,
                 "bonusPerLevel": 1,
                 "costMultiplier": 0.2,
@@ -364,7 +364,7 @@ export const initSushiStationUpgradeRepo = () => {
                 "costExponent": 2,
                 "bonusPerLevel": 1,
                 "costMultiplier": 0,
-                "description": "When a sushi is created, it instantly generates { minute's worth of Bucks!"
+                "description": "When a sushi is created, it instantly generates { minutes worth of Bucks based on its tier!"
             }),
         new SushiStationUpgradeBase(36, <SushiStationUpgradeModel>{
                 "index": 36,

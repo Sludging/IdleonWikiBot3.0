@@ -20,3 +20,5 @@ class Artifact(IdleonModel):
 	omnipotentBonusQty: Optional[Numeric] = None
 	transcendentBonus: Optional[str] = None
 	transcendentBonusQty: Optional[Numeric] = None
+	verisimilitudeBonus: Optional[str] = None
+	verisimilitudeBonusQty: Optional[Numeric] = None

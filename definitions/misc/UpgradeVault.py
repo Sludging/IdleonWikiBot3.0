@@ -12,6 +12,7 @@ class UpgradeVault(IdleonModel):
     unlock_req: Integer  # Field at index 4
     value: Integer
     max_level: Integer
+    eventShopMaxLevelEligible: bool
     description_line1: str  # First line of description
     description_line2: Optional[str]  # Second line of description (optional)
     has_tooltip: bool  # Based on the presence of 製 character and (Tap for Info) text
