@@ -413,4 +413,18 @@ class IdleonReader:
 		self.codeReader.addSection('this._GeneralINFO.push("{%_Total_Damage', "FriendBonusLabels", '"),')
 		self.codeReader.addSection('if ("FriendBonusQTY" == e)', "FriendBonusValues", 'if ("ReliquariumInPosession" == e)')
 
+		# Mining Expansion (v1.26)
+		self.codeReader.addSection("OreMunch = function ()", "OreMunch")
+		self.codeReader.addSection('"RankREQ_forBonus" ==', "OreMunchRankRequirements", '"EXP_perHR" ==')
+		self.codeReader.addSection("ResourceFundInfo = function ()", "ResourceFundInfo")
+		self.codeReader.addSection("ResourceFund = function ()", "ResourceFund")
+		self.codeReader.addSection("GiftsSets = function ()", "GiftsSets")
+		self.codeReader.addSection("GiftsPlushies = function ()", "GiftsPlushies")
+		self.codeReader.addSection("GiftCodes = function ()", "GiftCodes")
+		self.codeReader.addSection('"SetsAvailable" ==', "DailyGiftSetsAvailable", ";")
+		self.codeReader.addSection('"PlushieLvMax" ==', "DailyGiftPlushieLvMax", ";")
+		self.codeReader.addSection('"PlushieLvREQ" ==', "DailyGiftPlushieLvReq", ";")
+		self.codeReader.addSection('"RewardQTY" ==', "DailyGiftRewardQty", ";")
+		self.codeReader.addSection('"RewardOdds" ==', "DailyGiftRewardOdds", ";")
+
 		self.codeReader.readCode()

@@ -35,7 +35,7 @@ class Constants:
 
 	cardNames = ["Blunder Hills", "Yum Yum Desert", "Easy Resources",
 	             "Medium Resources", "Frostbite Tundra", "Hard Resources", "Hyperion Nebula",
-	             "Smolderin' Plateau", "Spirited Valley", "Shimmerfin Deep",
+	             "Smolderin' Plateau", "Spirited Valley", "Shimmerfin Deep", "Extreme Resources",
 	             "Dungeons", "Bosses", "Event"]
 
 	pouches = {

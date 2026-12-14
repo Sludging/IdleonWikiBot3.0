@@ -4985,6 +4985,20 @@
             {"wikiName": "[[Marble]]", "txtName": "Marble"},
             {"wikiName": "[[Godshard]]", "txtName": "Godshard"},
             {"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+            {"wikiName": "[[Molt]]", "txtName": "Molt"},
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
             {"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
             {"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
             {"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -5347,6 +5361,20 @@
             {"wikiName": "[[Marble]]", "txtName": "Marble"},
             {"wikiName": "[[Godshard]]", "txtName": "Godshard"},
             {"wikiName": "[[Prehistrium]]", "txtName": "Prehistrium"},
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"},
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"},
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"},
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"},
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"},
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"},
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"},
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"},
+            {"wikiName": "[[Molt]]", "txtName": "Molt"},
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"},
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"},
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"},
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"},
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"},
             {"wikiName": "[[Motherlode]]", "txtName": "Motherlode"},
             {"wikiName": "[[Fractalfly]]", "txtName": "Fractalfly"},
             {"wikiName": "[[Evertree]]", "txtName": "Evertree"},
@@ -11771,6 +11799,104 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "CardsK1": {
+        "sources": [
+            {"wikiName": "[[Sparkie]]", "txtName": "Sparkie"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK2": {
+        "sources": [
+            {"wikiName": "[[Flintil]]", "txtName": "Flintil"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK3": {
+        "sources": [
+            {"wikiName": "[[Lunarite]]", "txtName": "Lunarite"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK4": {
+        "sources": [
+            {"wikiName": "[[Celestium]]", "txtName": "Celestium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK5": {
+        "sources": [
+            {"wikiName": "[[Faberge]]", "txtName": "Faberge"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK6": {
+        "sources": [
+            {"wikiName": "[[Vampirium]]", "txtName": "Vampirium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK7": {
+        "sources": [
+            {"wikiName": "[[Glausse]]", "txtName": "Glausse"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK8": {
+        "sources": [
+            {"wikiName": "[[Evermere]]", "txtName": "Evermere"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK9": {
+        "sources": [
+            {"wikiName": "[[Molt]]", "txtName": "Molt"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK10": {
+        "sources": [
+            {"wikiName": "[[Bauble]]", "txtName": "Bauble"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK11": {
+        "sources": [
+            {"wikiName": "[[Gemerald]]", "txtName": "Gemerald"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK12": {
+        "sources": [
+            {"wikiName": "[[Topazium]]", "txtName": "Topazium"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK13": {
+        "sources": [
+            {"wikiName": "[[Quartz]]", "txtName": "Quartz"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "CardsK14": {
+        "sources": [
+            {"wikiName": "[[Behemoure]]", "txtName": "Behemoure"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "CardsC4": {
         "sources": [
             {"wikiName": "[[Oak Tree]]", "txtName": "Oak Tree"}
@@ -17761,7 +17887,112 @@
         "recipeFrom": [],
         "questAss": []
     },
+    "Ore1": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore2": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore3": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore4": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore5": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore6": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore7": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore8": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore9": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore10": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore11": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore12": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore13": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore14": {
+        "sources": [
+            {"wikiName": "[[Mining]]", "txtName": "Mining"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
     "StarfireBar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "MarbleBar": {
         "sources": [
             {"wikiName": "[[Forging]]", "txtName": "Forging"}
         ],
@@ -17775,7 +18006,98 @@
         "recipeFrom": [],
         "questAss": []
     },
-    "MarbleBar": {
+    "Ore1Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore2Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore3Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore4Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore5Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore6Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore7Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore8Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore9Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore10Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore11Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore12Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore13Bar": {
+        "sources": [
+            {"wikiName": "[[Forging]]", "txtName": "Forging"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "Ore14Bar": {
         "sources": [
             {"wikiName": "[[Forging]]", "txtName": "Forging"}
         ],

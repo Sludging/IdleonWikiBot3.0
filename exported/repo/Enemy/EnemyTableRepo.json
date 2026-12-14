@@ -2480,6 +2480,104 @@
             {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
         ]
     },
+    "Ore1": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK1", "quantity": 1, "chance": 1e-07, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore2": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK2", "quantity": 1, "chance": 6e-08, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore3": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK3", "quantity": 1, "chance": 4e-08, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore4": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK4", "quantity": 1, "chance": 2e-08, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore5": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK5", "quantity": 1, "chance": 1e-08, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore6": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK6", "quantity": 1, "chance": 5e-09, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore7": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK7", "quantity": 1, "chance": 2e-09, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore8": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK8", "quantity": 1, "chance": 8e-10, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore9": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK9", "quantity": 1, "chance": 5e-10, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore10": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK10", "quantity": 1, "chance": 1e-10, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore11": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK11", "quantity": 1, "chance": 2e-11, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore12": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK12", "quantity": 1, "chance": 1e-11, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore13": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK13", "quantity": 1, "chance": 7e-12, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
+    "Ore14": {
+        "drops": [
+            {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},
+            {"item": "CardsK14", "quantity": 1, "chance": 3e-12, "questLink": "N/A"},
+            {"item": "DropTable4", "quantity": 2, "chance": 0.015, "questLink": "N/A"}
+        ]
+    },
     "Motherlode": {
         "drops": [
             {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},

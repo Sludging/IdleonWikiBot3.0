@@ -31,13 +31,13 @@
     },
     "3": {
         "id": 3,
-        "portalRequirements": [150, 10],
+        "portalRequirements": [100, 10],
         "maxOnScreen": 34,
         "movementDistance": 300,
-        "afkTarget": "JungleZ",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore1",
+        "afkType": "Mining",
+        "x": 381,
+        "y": 244
     },
     "4": {
         "id": 4,
@@ -251,13 +251,13 @@
     },
     "25": {
         "id": 25,
-        "portalRequirements": [0],
-        "maxOnScreen": 0,
+        "portalRequirements": [200],
+        "maxOnScreen": 19,
         "movementDistance": 300,
-        "afkTarget": "Nothing",
-        "afkType": "Nothing",
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore3",
+        "afkType": "Mining",
+        "x": 354,
+        "y": 258
     },
     "26": {
         "id": 26,
@@ -331,33 +331,33 @@
     },
     "33": {
         "id": 33,
-        "portalRequirements": [0],
+        "portalRequirements": [350],
         "maxOnScreen": 0,
         "movementDistance": 999,
-        "afkTarget": "Z",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore5",
+        "afkType": "Mining",
+        "x": 342,
+        "y": 278
     },
     "34": {
         "id": 34,
-        "portalRequirements": [0],
+        "portalRequirements": [500],
         "maxOnScreen": 0,
         "movementDistance": 999,
-        "afkTarget": "Z",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore7",
+        "afkType": "Mining",
+        "x": 307,
+        "y": 290
     },
     "35": {
         "id": 35,
-        "portalRequirements": [0],
+        "portalRequirements": [750],
         "maxOnScreen": 0,
         "movementDistance": 999,
-        "afkTarget": "Z",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore9",
+        "afkType": "Mining",
+        "x": 305,
+        "y": 254
     },
     "36": {
         "id": 36,
@@ -441,23 +441,23 @@
     },
     "44": {
         "id": 44,
-        "portalRequirements": [0],
+        "portalRequirements": [1000],
         "maxOnScreen": 0,
         "movementDistance": 999,
-        "afkTarget": "Z",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore11",
+        "afkType": "Mining",
+        "x": 264,
+        "y": 261
     },
     "45": {
         "id": 45,
-        "portalRequirements": [0],
+        "portalRequirements": [1500],
         "maxOnScreen": 0,
         "movementDistance": 999,
-        "afkTarget": "Z",
-        "afkType": null,
-        "x": 9999,
-        "y": 9999
+        "afkTarget": "Ore13",
+        "afkType": "Mining",
+        "x": 225,
+        "y": 279
     },
     "46": {
         "id": 46,

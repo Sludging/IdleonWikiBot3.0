@@ -179,6 +179,13 @@ from repositories.misc.world7.PoppyUpgradeRepo import PoppyUpgradeRepo
 from repositories.misc.world7.OrionMegafeatherRepo import OrionMegafeatherRepo
 from repositories.misc.world7.PoppyMegafishRepo import PoppyMegafishRepo
 from repositories.misc.world7.GlimboTradeRepo import GlimboTradeRepo
+from repositories.misc.OreMunchRepo import OreMunchRepo
+from repositories.misc.ResourceFundInfoRepo import ResourceFundInfoRepo
+from repositories.misc.ResourceFundRepo import ResourceFundRepo
+from repositories.misc.DailyGiftSetRepo import DailyGiftSetRepo
+from repositories.misc.DailyGiftPlushieRepo import DailyGiftPlushieRepo
+from repositories.misc.DailyGiftCodeRepo import DailyGiftCodeRepo
+from repositories.misc.DailyGiftMetadataRepo import DailyGiftMetadataRepo
 
 AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo, CosmoUpgradeRepo, SpecificItemRepo, EnemyRepo, DropTableRepo, NpcRepo, QuestMetadataRepo, RecipeRepo, BubbleRepo, AlchemyVialRepo, TalentTreeRepo, ClassProgressionRepo,
             UpgradeVaultRepo, GrimoireUpgradeRepo, CompassUpgradeRepo, TesseractUpgradeRepo, EmperorBonusRepo, PostOfficeUpgradesRepo, PostOfficeRepo, VendorRepo, PrayerRepo, GemShopRepo, BuildingRepo, ShrineRepo,
@@ -208,5 +215,7 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             MenagerieMissionRepo, MenagerieUnlockRepo, MenagerieBonusRepo, CoralKidUpgradeRepo, CoralReefFishRepo,
             MenagerieJellyfishRepo,
             EventShopBonusRepo, HoleJarRepo, HoleJarBonusRepo, OrionUpgradeRepo, PoppyUpgradeRepo,
-            OrionMegafeatherRepo, PoppyMegafishRepo, GlimboTradeRepo,
+            OrionMegafeatherRepo, PoppyMegafishRepo, GlimboTradeRepo, RiftRepo,
+            OreMunchRepo, ResourceFundInfoRepo, ResourceFundRepo,
+            DailyGiftSetRepo, DailyGiftPlushieRepo, DailyGiftCodeRepo, DailyGiftMetadataRepo,
             ]

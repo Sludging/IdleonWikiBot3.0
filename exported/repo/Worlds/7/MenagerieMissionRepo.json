@@ -229,5 +229,12 @@
         "label": "total Killroy Prime kills",
         "initialRequirement": 150000,
         "requirementIncrement": 50000
+    },
+    "33": {
+        "index": 33,
+        "description": "Claim { Celestial Skulls from the Rift",
+        "label": "",
+        "initialRequirement": 10,
+        "requirementIncrement": 15
     }
 }

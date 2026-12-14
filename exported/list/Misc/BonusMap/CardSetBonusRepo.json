@@ -11,5 +11,6 @@
     {"id": 9, "bonus": "{%_Crit_Chance"},
     {"id": 10, "bonus": "{%_Fight_AFK_Gain_Rate"},
     {"id": 11, "bonus": "{%_Multikill_Per_Tier"},
-    {"id": 12, "bonus": "{%_Class_Exp_(Multi)"}
+    {"id": 12, "bonus": "{%_Class_Exp_(Multi)"},
+    {"id": 13, "bonus": "{%_Skill_Exp_(Multi)"}
 ]

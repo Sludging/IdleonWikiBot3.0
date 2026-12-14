@@ -666,31 +666,31 @@
         "barType": 49
     },
     "Bonus 74": {
-        "effect": "+{% who knows",
-        "x1": 5,
+        "effect": "}x Mining EXP Gain",
+        "x1": 50,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% who knows",
-        "barType": 42
+        "lvlUpText": "}x Mining EXP",
+        "barType": 21
     },
     "Bonus 75": {
-        "effect": "+{% who knows",
-        "x1": 5,
+        "effect": "}x Mining Efficiency",
+        "x1": 100,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% who knows",
-        "barType": 42
+        "lvlUpText": "}x Mining Eff",
+        "barType": 20
     },
     "Bonus 76": {
-        "effect": "+{% who knows",
-        "x1": 5,
+        "effect": "}x Ore Muncher EXP",
+        "x1": 25,
         "x2": 100,
         "func": "decay",
         "type": "%",
-        "lvlUpText": "+{% who knows",
-        "barType": 42
+        "lvlUpText": "}x Muncher XP",
+        "barType": 39
     },
     "Bonus 77": {
         "effect": "+{% who knows",

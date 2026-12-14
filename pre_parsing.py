@@ -1,6 +1,6 @@
 import re
 
-ver = "1.25"
+ver = "1.26"
 
 re_big_list = re.compile(r'var bigList=\{.*?\},')
 re_parse = re.compile(r"..\.parse\('\{.*?\),")
