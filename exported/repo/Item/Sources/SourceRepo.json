@@ -4973,6 +4973,7 @@
             {"wikiName": "[[Potluck]]", "txtName": "Potluck"},
             {"wikiName": "[[IdleOn 5th Anniversary]]", "txtName": "IdleOn 5th Anniversary"},
             {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"},
             {"wikiName": "[[Copper]]", "txtName": "Copper"},
             {"wikiName": "[[Iron]]", "txtName": "Iron"},
             {"wikiName": "[[Gold]]", "txtName": "Gold"},
@@ -11026,35 +11027,40 @@
     },
     "CardsY21": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentNametag11": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentNametag14": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats125": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
     },
     "EquipmentHats126": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11087,7 +11093,8 @@
     },
     "EquipmentHats111": {
         "sources": [
-            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"}
+            {"wikiName": "[[Big Ol Giftmas Box]]", "txtName": "Big Ol Giftmas Box"},
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []
@@ -11713,6 +11720,20 @@
         "sources": [
             {"wikiName": "[[Halloween Grave]]", "txtName": "Halloween Grave"},
             {"wikiName": "[[Gem Shop]]", "txtName": "Gem Shop"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats153": {
+        "sources": [
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
+        ],
+        "recipeFrom": [],
+        "questAss": []
+    },
+    "EquipmentHats124": {
+        "sources": [
+            {"wikiName": "[[Giftmas Snowman Friend]]", "txtName": "Giftmas Snowman Friend"}
         ],
         "recipeFrom": [],
         "questAss": []

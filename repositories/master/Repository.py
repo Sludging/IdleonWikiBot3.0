@@ -34,11 +34,11 @@ class Repository(Generic[T], ABC):
 			return None
 		cls.initDependencies(log)
 		cls.generateRepo()
-		cls.generateTSRepo()
 		if log:
 			printGreen(f"Generated {cls.__name__}'s repo with {len(cls.repository)} Items")
 
 		if export:
+			cls.generateTSRepo()
 			cls._export()
 
 	@classmethod
