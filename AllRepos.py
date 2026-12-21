@@ -186,6 +186,7 @@ from repositories.misc.DailyGiftSetRepo import DailyGiftSetRepo
 from repositories.misc.DailyGiftPlushieRepo import DailyGiftPlushieRepo
 from repositories.misc.DailyGiftCodeRepo import DailyGiftCodeRepo
 from repositories.misc.DailyGiftMetadataRepo import DailyGiftMetadataRepo
+from repositories.misc.Number2LetterRepo import Number2LetterRepo
 
 AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo, CosmoUpgradeRepo, SpecificItemRepo, EnemyRepo, DropTableRepo, NpcRepo, QuestMetadataRepo, RecipeRepo, BubbleRepo, AlchemyVialRepo, TalentTreeRepo, ClassProgressionRepo,
             UpgradeVaultRepo, GrimoireUpgradeRepo, CompassUpgradeRepo, TesseractUpgradeRepo, EmperorBonusRepo, PostOfficeUpgradesRepo, PostOfficeRepo, VendorRepo, PrayerRepo, GemShopRepo, BuildingRepo, ShrineRepo,
@@ -218,4 +219,5 @@ AllRepos = [*SpelunkingRepos, *MineheadRepos, ItemDetailRepo, EquipmentSetsRepo,
             OrionMegafeatherRepo, PoppyMegafishRepo, GlimboTradeRepo, RiftRepo,
             OreMunchRepo, ResourceFundInfoRepo, ResourceFundRepo,
             DailyGiftSetRepo, DailyGiftPlushieRepo, DailyGiftCodeRepo, DailyGiftMetadataRepo,
+            Number2LetterRepo,
             ]

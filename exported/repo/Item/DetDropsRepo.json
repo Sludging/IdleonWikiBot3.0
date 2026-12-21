@@ -799,6 +799,7 @@
             {"source": "luckEvent2", "quantity": 69, "chance": 0.5},
             {"source": "anni5Event1", "quantity": 69, "chance": 0.5},
             {"source": "fallEvent2", "quantity": 69, "chance": 0.5},
+            {"source": "xmasEvent5", "quantity": 69, "chance": 0.5},
             {"source": "Copper", "quantity": 0, "chance": 0},
             {"source": "Iron", "quantity": 0, "chance": 0},
             {"source": "Gold", "quantity": 0, "chance": 0},
@@ -7912,21 +7913,36 @@
             {"source": "xmasEvent", "quantity": 2, "chance": 0.25}
         ]
     },
-    "CardsY21": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0}
-    ]},
-    "EquipmentNametag11": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
-    ]},
-    "EquipmentNametag14": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
-    ]},
-    "EquipmentHats125": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
-    ]},
-    "EquipmentHats126": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
-    ]},
+    "CardsY21": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0}
+        ]
+    },
+    "EquipmentNametag11": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0.0005}
+        ]
+    },
+    "EquipmentNametag14": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0.0005}
+        ]
+    },
+    "EquipmentHats125": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0.001}
+        ]
+    },
+    "EquipmentHats126": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0.001}
+        ]
+    },
     "EquipmentHats42": {"sources": [
         {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
     ]},
@@ -7944,9 +7960,12 @@
             {"source": "fallEvent2", "quantity": 1, "chance": 0.001}
         ]
     },
-    "EquipmentHats111": {"sources": [
-        {"source": "xmasEvent4", "quantity": 1, "chance": 0.001}
-    ]},
+    "EquipmentHats111": {
+        "sources": [
+            {"source": "xmasEvent4", "quantity": 1, "chance": 0.001},
+            {"source": "xmasEvent5", "quantity": 1, "chance": 0.001}
+        ]
+    },
     "CardsY3": {
         "sources": [
             {"source": "slimeR", "quantity": 1, "chance": 0.085},
@@ -8217,6 +8236,12 @@
     ]},
     "EquipmentHats36": {"sources": [
         {"source": "fallEvent2", "quantity": 1, "chance": 0.0005}
+    ]},
+    "EquipmentHats153": {"sources": [
+        {"source": "xmasEvent5", "quantity": 1, "chance": 0.001}
+    ]},
+    "EquipmentHats124": {"sources": [
+        {"source": "xmasEvent5", "quantity": 1, "chance": 0.001}
     ]},
     "CardsC1": {"sources": [
         {"source": "Copper", "quantity": 1, "chance": 0.0002}

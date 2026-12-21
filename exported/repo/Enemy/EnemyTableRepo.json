@@ -2395,6 +2395,19 @@
             {"item": "EquipmentHats36", "quantity": 1, "chance": 0.0005, "questLink": "N/A"}
         ]
     },
+    "xmasEvent5": {
+        "drops": [
+            {"item": "COIN", "quantity": 69, "chance": 0.5, "questLink": "N/A"},
+            {"item": "CardsY21", "quantity": 1, "chance": 0, "questLink": "N/A"},
+            {"item": "EquipmentNametag11", "quantity": 1, "chance": 0.0005, "questLink": "N/A"},
+            {"item": "EquipmentNametag14", "quantity": 1, "chance": 0.0005, "questLink": "N/A"},
+            {"item": "EquipmentHats153", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats111", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats124", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats125", "quantity": 1, "chance": 0.001, "questLink": "N/A"},
+            {"item": "EquipmentHats126", "quantity": 1, "chance": 0.001, "questLink": "N/A"}
+        ]
+    },
     "Copper": {
         "drops": [
             {"item": "COIN", "quantity": 0, "chance": 0, "questLink": "N/A"},

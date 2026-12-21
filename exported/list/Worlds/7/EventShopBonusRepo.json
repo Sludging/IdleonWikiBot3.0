@@ -198,7 +198,7 @@
     },
     {
         "name": "Golden Registrant",
-        "desc": "Registering for Grand Tournament gives 1000 Gold Balls",
+        "desc": "Registering for Tournament gives 1000 Gold Balls",
         "price": 15
     },
     {"name": "Glass Dice", "desc": "+50% total Crystal Mob Spawn Chance", "price": 35},
@@ -220,7 +220,7 @@
     {
         "name": "Research Registrant",
         "desc": "Registering for Tournament gives 12hrs Research gains",
-        "price": 150
+        "price": 180
     },
     {
         "name": "Monumental Reverence",
@@ -314,5 +314,22 @@
         "name": "Slot of Friendship",
         "desc": "Adds +1 more slot for your Friend Bonuses",
         "price": 200
+    },
+    {"name": "Sharp Pickaxe", "desc": "Boosts Mining Efficiency by 2x", "price": 25},
+    {
+        "name": "Golden Vine",
+        "desc": "+1 Golden Vine slot for the Cape Vine in W4",
+        "price": 60
+    },
+    {"name": "Lil Sack", "desc": "All Ore Muncher costs are reduced by 3x", "price": 70},
+    {
+        "name": "Omega Balls",
+        "desc": "Instantly get +10 Omega Balls for the Arcade",
+        "price": 200
+    },
+    {
+        "name": "Nametag Opus",
+        "desc": "Having 5 of the same nametag now gives 3.00x bonus",
+        "price": 300
     }
 ]
